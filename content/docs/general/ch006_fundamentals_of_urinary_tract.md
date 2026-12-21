@@ -50,7 +50,7 @@ description: "Fundamentals of Urinary Tract Drainage — 導尿管選擇、材�
 
 ### 親水性鍍膜導尿管（Hydrophilic-Coated Catheters）
 
-專為**間歇性導尿（CIC）**設計，與一般無鍍膜導尿管相比：
+專為**間歇性導尿（CIC）** 設計，與一般無鍍膜導尿管相比：
 
 - 舒適度提升
 - 創傷性導尿發生率降低

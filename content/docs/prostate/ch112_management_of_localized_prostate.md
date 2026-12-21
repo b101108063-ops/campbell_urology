@@ -7,7 +7,7 @@ description: "Chapter 112 局部性攝護腺癌之評估、分期、積極監測
 
 ## 📖 導讀
 
-本章節系統性探討**局部性攝護腺癌（Localized Prostate Cancer）**的完整管理策略。隨著**PSA 篩檢（PSA Screening）**的普及，臨床上診斷出更多早期、可治愈的攝護腺癌，但同時也面臨**過度診斷（Overdiagnosis）**與**過度治療（Overtreatment）**的嚴峻挑戰。本章詳細介紹**積極監測（Active Surveillance）**的入選標準與臨床數據、腫瘤特性評估（如 **Gleason 分數、PSA 密度、陽性核心數**等），以及各種治療選擇（根治性切除術、放射治療、積極監測）的適應症與預後比較。
+本章節系統性探討**局部性攝護腺癌（Localized Prostate Cancer）** 的完整管理策略。隨著**PSA 篩檢（PSA Screening）** 的普及，臨床上診斷出更多早期、可治愈的攝護腺癌，但同時也面臨**過度診斷（Overdiagnosis）** 與**過度治療（Overtreatment）** 的嚴峻挑戰。本章詳細介紹**積極監測（Active Surveillance）** 的入選標準與臨床數據、腫瘤特性評估（如 **Gleason 分數、PSA 密度、陽性核心數**等），以及各種治療選擇（根治性切除術、放射治療、積極監測）的適應症與預後比較。
 
 ---
 
@@ -36,8 +36,8 @@ description: "Chapter 112 局部性攝護腺癌之評估、分期、積極監測
 
 > **臨床重點**
 > - 單一變數的統計模型對**個體患者**之預後預測有限制
-> - **Nomograms（如 Partin Table、Makarov 等）**整合多項變數，比單一參數更能預測病理分期與治療結果
-> - 寬大的**信賴區間（Confidence Intervals）**限制了對個別患者決策的精確度
+> - **Nomograms（如 Partin Table、Makarov 等）** 整合多項變數，比單一參數更能預測病理分期與治療結果
+> - 寬大的**信賴區間（Confidence Intervals）** 限制了對個別患者決策的精確度
 
 ---
 
@@ -71,7 +71,7 @@ description: "Chapter 112 局部性攝護腺癌之評估、分期、積極監測
 
 > **臨床重點**
 > - 單株抗體掃描、**正子造影（PET）**、**磁振波譜（MRS）**及**淋巴趨向 MRI** 目前臨床應用有限，但未來可能更具價值
-> - **擴散加權成像（Diffusion-weighted Imaging, DWI）**與**動態對比增強（Dynamic Contrast Enhancement, DCE）**已成為 MRI 評估攝護腺癌的重要工具
+> - **擴散加權成像（Diffusion-weighted Imaging, DWI）** 與**動態對比增強（Dynamic Contrast Enhancement, DCE）** 已成為 MRI 評估攝護腺癌的重要工具
 
 ---
 

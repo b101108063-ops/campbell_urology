@@ -15,7 +15,7 @@ description: "腎臟與輸尿管的手術、放射及內視鏡解剖學，涵蓋
 
 ### 腎臟位置與形態
 
-腎臟位於後腹膜腔，左右各一。由於腎臟緊鄰**腰大肌（psoas muscle）**，腎臟的長軸呈斜向排列，**上極（upper pole）**較內側且偏後，而**下極（lower pole）**則較外側且偏前。右腎因肝臟擠壓通常較左腎略低。
+腎臟位於後腹膜腔，左右各一。由於腎臟緊鄰**腰大肌（psoas muscle）**，腎臟的長軸呈斜向排列，**上極（upper pole）** 較內側且偏後，而**下極（lower pole）** 則較外側且偏前。右腎因肝臟擠壓通常較左腎略低。
 
 **Gerota 筋膜**包裹腎臟及腎上腺，但下方開放，這是腎臟手術時需要注意的解剖特點。
 
@@ -26,7 +26,7 @@ description: "腎臟與輸尿管的手術、放射及內視鏡解剖學，涵蓋
 
 ### 腎竇與腎門結構
 
-腎臟的內側凹陷處為**腎竇（renal sinus）**，血管、神經及**腎盂（renal pelvis）**由此進入腎臟。從前向後，腎門結構依序為：
+腎臟的內側凹陷處為**腎竇（renal sinus）**，血管、神經及**腎盂（renal pelvis）** 由此進入腎臟。從前向後，腎門結構依序為：
 
 | 位置 | 結構 | 記憶口訣 |
 |------|------|----------|
@@ -39,7 +39,7 @@ description: "腎臟與輸尿管的手術、放射及內視鏡解剖學，涵蓋
 
 ### 皮質與髓質
 
-**腎皮質（renal cortex）** 約厚 1 公分，覆蓋各腎錐體（renal pyramid）的底部，並向下延伸形成**Bertin 柱（columns of Bertin）**。**腎髓質（renal medulla）** 由多個腎錐體組成，錐體尖端為**腎乳頭（papilla）**，每個腎乳頭被一個**小盞（minor calyx）**所承接。
+**腎皮質（renal cortex）** 約厚 1 公分，覆蓋各腎錐體（renal pyramid）的底部，並向下延伸形成**Bertin 柱（columns of Bertin）**。**腎髓質（renal medulla）** 由多個腎錐體組成，錐體尖端為**腎乳頭（papilla）**，每個腎乳頭被一個**小盞（minor calyx）** 所承接。
 
 > **臨床重點**
 > - 經皮腎造口術（percutaneous nephrostomy）通常穿刺腎錐體而非 Bertin 柱，以避開較粗的血管
@@ -57,7 +57,7 @@ description: "腎臟與輸尿管的手術、放射及內視鏡解剖學，涵蓋
 1. **腎小球（glomerulus）**：由毛細血管叢構成，外被鮑氏囊（Bowman capsule）
 2. **近曲小管（proximal convoluted tubule）**
 3. **亨利氏環（loop of Henle）**：包括細肢與粗肢
-4. **遠曲小管（distal convoluted tubule）**：與腎小球旁的**緻密斑（macula densa）**相鄰
+4. **遠曲小管（distal convoluted tubule）**：與腎小球旁的**緻密斑（macula densa）** 相鄰
 5. **集合管（collecting tubules）** 及 **Bellini 管**
 
 **腎絲球濾過率（glomerular filtration rate, GFR）** 約為每分鐘 125 mL，是評估腎功能的關鍵指標。

@@ -15,7 +15,7 @@ description: "Chapter 104 良性攝護腺增生（BPH）之評估方法、症狀
 
 ### 初始評估流程
 
-男性**下尿路症狀（Lower Urinary Tract Symptoms, LUTS）**的初始處置包括：
+男性**下尿路症狀（Lower Urinary Tract Symptoms, LUTS）** 的初始處置包括：
 
 | 項目 | 內容 |
 |------|------|
@@ -26,7 +26,7 @@ description: "Chapter 104 良性攝護腺增生（BPH）之評估方法、症狀
 
 ### PSA 檢測的時機
 
-**攝護腺特異性抗原（Prostate-Specific Antigen, PSA）**檢測的適應症包括：
+**攝護腺特異性抗原（Prostate-Specific Antigen, PSA）** 檢測的適應症包括：
 
 1. **預期餘命大於 10 年**，且攝護腺癌的診斷可能改變治療策略者
 2. **有意義之夜尿困擾**需進一步評估
@@ -35,7 +35,7 @@ description: "Chapter 104 良性攝護腺增生（BPH）之評估方法、症狀
 > **臨床重點**
 > - PSA 值在 BPH 與侷限性攝護腺癌之間有顯著重疊，約 **28%** 組織學證實為 BPH 的男性 PSA > 4.0 ng/mL
 > - 服用 **5α-還原酶抑制劑**（如 Finasteride 或 Dutasteride）的患者，PSA 會下降 40-50%，需將數值加倍以正確評估攝護腺癌風險
-> - 服用此類藥物的患者應监测 PSA 是否從**最低值（nadir）**上升
+> - 服用此類藥物的患者應监测 PSA 是否從**最低值（nadir）** 上升
 
 ---
 
@@ -70,7 +70,7 @@ IPSS 是目前**美國與國際標準**的症狀評估工具（與 AUA 症狀指
 
 ### 最大尿流率（Qmax）
 
-**最大尿流率（Maximum Flow Rate, Qmax）**是篩檢**膀胱出口阻塞（Bladder Outlet Obstruction, BOO）**的重要工具。
+**最大尿流率（Maximum Flow Rate, Qmax）** 是篩檢**膀胱出口阻塞（Bladder Outlet Obstruction, BOO）** 的重要工具。
 
 | Qmax 臨床意義 | 說明 |
 |--------------|------|
@@ -85,7 +85,7 @@ IPSS 是目前**美國與國際標準**的症狀評估工具（與 AUA 症狀指
 > **臨床重點**
 > - Qmax 閾值目前尚無共識（常見閾值：10、12、15 mL/sec），需結合臨床情境判讀
 > - 主觀症狀與 Qmax 是**獨立的評估維度**，需合併考量
-> - **壓力-流率研究（Pressure-Flow Studies）**為確診 BOO 的黃金標準
+> - **壓力-流率研究（Pressure-Flow Studies）** 為確診 BOO 的黃金標準
 
 ---
 
@@ -93,7 +93,7 @@ IPSS 是目前**美國與國際標準**的症狀評估工具（與 AUA 症狀指
 
 ### 正常值與臨床意義
 
-**餘尿量（Postvoid Residual, PVR）**是排尿完成後膀胱內殘留的尿液體積。
+**餘尿量（Postvoid Residual, PVR）** 是排尿完成後膀胱內殘留的尿液體積。
 
 | 正常人 PVR | 數值 |
 |-----------|------|
@@ -107,7 +107,7 @@ IPSS 是目前**美國與國際標準**的症狀評估工具（與 AUA 症狀指
 - PVR **與其他 LUTS/BPH 症狀或徵兆相关性不佳**
 - 大量餘尿可能預測**觀察等待策略的失敗率略高**，但具體閾值不確定
 - **目前證據不足以確定 PVR 可預測手術治療結果或即將發生的膀胱/腎臟損害**
-- PVR 可經由**經腹超聲波（Transabdominal Ultrasonography）**準確且非侵入性測量
+- PVR 可經由**經腹超聲波（Transabdominal Ultrasonography）** 準確且非侵入性測量
 
 > **臨床重點**
 > - PVR 測量**對標準患者之實證強度薄弱**（基於專家意見，等級 5/D 建議）

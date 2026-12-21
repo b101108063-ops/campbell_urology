@@ -90,7 +90,7 @@ description: "第七十二章 男性尿失禁之評估與治療，含尿动力�
 ### 尿液分析（Urinalysis）
 
 使用多參數試紙檢測：
-- ** Leukocytes / Nitrites**：感染篩檢
+- **Leukocytes / Nitrites**：感染篩檢
 - **Glucose**：糖尿病篩檢
 - **Blood**：血尿（需進一步安排**柔性膀胱鏡（Flexible Cystoscopy）** 與腎臟超聲波）
 - **Specific Gravity**：評估水化狀態

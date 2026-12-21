@@ -7,7 +7,7 @@ description: "本章系統性整理下泌尿道症狀（LUTS）之藥物治療�
 
 ## 📖 導讀
 
-下泌尿道症狀（Lower Urinary Tract Symptoms, LUTS）涵蓋儲尿期與排尿期功能障礙，為泌尿科門診最常見主訴之一。本章聚焦於藥物治療策略，特別是**抗膽鹼藥物（antimuscarinics）**於**逼尿肌過度活動（DO）**與**膀胱過動症（OAB）**之臨床應用，並說明**蕈毒鹼受體（muscarinic receptors）**（M1-M5）之分布、訊號傳導與藥理學特性。了解藥物之**泌尿選擇性（uroselectivity）**與**器官選擇性（organ selectivity）**差異，為優化治療效果與減少副作用之關鍵。
+下泌尿道症狀（Lower Urinary Tract Symptoms, LUTS）涵蓋儲尿期與排尿期功能障礙，為泌尿科門診最常見主訴之一。本章聚焦於藥物治療策略，特別是**抗膽鹼藥物（antimuscarinics）** 於**逼尿肌過度活動（DO）** 與**膀胱過動症（OAB）** 之臨床應用，並說明**蕈毒鹼受體（muscarinic receptors）**（M1-M5）之分布、訊號傳導與藥理學特性。了解藥物之**泌尿選擇性（uroselectivity）** 與**器官選擇性（organ selectivity）** 差異，為優化治療效果與減少副作用之關鍵。
 
 ---
 
@@ -30,7 +30,7 @@ description: "本章系統性整理下泌尿道症狀（LUTS）之藥物治療�
 | **M2, M4** | Gi/o | 抑制腺苷酸環化酶（adenylate cyclase）活性 |
 
 人類逼尿肌中，M3 受體主要透過以下路徑活化收縮：
-1. **L 型鈣離子通道（L-type calcium channels）**之鈣離子內流（主要途徑）
+1. **L 型鈣離子通道（L-type calcium channels）** 之鈣離子內流（主要途徑）
 2. **Rho 激酶（Rho-kinase）路徑**抑制肌球蛋白輕鏈磷酸酶（myosin light chain phosphatase），增加收縮器械對鈣之敏感性
 
 > **臨床重點**
@@ -108,5 +108,5 @@ description: "本章系統性整理下泌尿道症狀（LUTS）之藥物治療�
 
 - **M3 受體**為人類逼尿肌收縮之主要功能性受體；M2 受體於正常生理之角色尚未完全明確，於病理狀態下可能具有代償作用。
 - 抗膽鹼藥物之臨床效益受限於其**缺乏泌尿選擇性**，導致口乾、便祕、視力障礙、心搏加速及認知功能影響等系統性副作用。
-- **泌尿選擇性（uroselectivity）**與**器官選擇性（organ selectivity）**為發展下一代抗膽鹼藥物之核心目標。
-- LUTS 藥物治療須根據**儲尿期症狀（OAB/DO）**或**排尿期症狀（BOO）**之主客觀表現，選擇適當藥物類別，並個體化調整劑量。
+- **泌尿選擇性（uroselectivity）** 與**器官選擇性（organ selectivity）** 為發展下一代抗膽鹼藥物之核心目標。
+- LUTS 藥物治療須根據**儲尿期症狀（OAB/DO）** 或**排尿期症狀（BOO）** 之主客觀表現，選擇適當藥物類別，並個體化調整劑量。

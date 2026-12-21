@@ -9,7 +9,7 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 
 ## 📖 導讀
 
-本章節聚焦於**陰莖癌（penile cancer）**的**腹股溝淋巴結（inguinal lymph nodes）**管理，特別是**前哨淋巴結切片（Sentinel Lymph Node Biopsy, SLNB）**與**動態前哨淋巴結切片（Dynamic Sentinel Node Biopsy, DSNB）**的技術演進與臨床應用。陰莖癌的淋巴轉移模式遵循由原發腫瘤依序轉移至第一站淋巴結（腹股溝淺層）的規律，約 **20%** 臨床上無明顯淋巴結腫大的患者其實已有隱匿性轉移。本章詳細介紹了 DSNB 的技術細節、影像學超前期篩檢、以及如何降低偽陰性率，為泌尿科醫師提供陰莖癌淋巴結分期的完整參考。
+本章節聚焦於**陰莖癌（penile cancer）** 的**腹股溝淋巴結（inguinal lymph nodes）** 管理，特別是**前哨淋巴結切片（Sentinel Lymph Node Biopsy, SLNB）** 與**動態前哨淋巴結切片（Dynamic Sentinel Node Biopsy, DSNB）** 的技術演進與臨床應用。陰莖癌的淋巴轉移模式遵循由原發腫瘤依序轉移至第一站淋巴結（腹股溝淺層）的規律，約 **20%** 臨床上無明顯淋巴結腫大的患者其實已有隱匿性轉移。本章詳細介紹了 DSNB 的技術細節、影像學超前期篩檢、以及如何降低偽陰性率，為泌尿科醫師提供陰莖癌淋巴結分期的完整參考。
 
 ---
 
@@ -22,7 +22,7 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 | 臨床上無明顯淋巴結腫大的患者中存在隱匿性轉移 | **~20%** | 這意味著80%的患者接受常規雙側IFLND屬於過度治療 |
 | 前哨淋巴結陽性的發現率（有DSNB中心） | **14.6%** | 74/500 個腹股溝窩，59/264 患者 |
 
-> **臨床重點**：對所有陰莖癌患者常規執行**腹股溝淋巴結廓清術（IFLND）**會使80%無轉移的患者承受不必要的併發症。前哨淋巴結評估是解决此臨床困境的關鍵。
+> **臨床重點**：對所有陰莖癌患者常規執行**腹股溝淋巴結廓清術（IFLND）** 會使80%無轉移的患者承受不必要的併發症。前哨淋巴結評估是解决此臨床困境的關鍵。
 
 ---
 

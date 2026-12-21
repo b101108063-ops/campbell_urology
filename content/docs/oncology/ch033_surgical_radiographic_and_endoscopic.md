@@ -46,9 +46,9 @@ description: "Chapter 33 Vascular Biology — 後腹腔解剖、生理與筋膜�
 
 ### 脊椎與脊髓節段對應關係
 
-**脊椎節段與脊髓節段並非一對一對應**，此點在討論**脊髓損傷（spinal cord injury）**時極為重要：
+**脊椎節段與脊髓節段並非一對一對應**，此點在討論**脊髓損傷（spinal cord injury）** 時極為重要：
 
-- 成人**薦髓（sacral spinal cord）**節段通常始於 **T12 至 L1 椎體水準**
+- 成人**薦髓（sacral spinal cord）** 節段通常始於 **T12 至 L1 椎體水準**
 - **胸髓**位於胸椎水準，**腰髓**實際上位於 T10-L1 水準（因脊髓終糸使脊髓在椎管內終於 L1-L2）
 
 | 椎體節段 | 數量 | 特點 |
@@ -79,7 +79,7 @@ description: "Chapter 33 Vascular Biology — 後腹腔解剖、生理與筋膜�
 
 ### 腹橫筋膜與後腎旁隙
 
-**後腎旁隙（Posterior pararenal space）**的邊界：
+**後腎旁隙（Posterior pararenal space）** 的邊界：
 - **前界**：Gerota筋膜後葉（posterior lamina of Gerota fascia）
 - **後界**：腹橫筋膜
 - **內側**：Gerota筋膜後葉與腹橫筋膜融合
@@ -98,7 +98,7 @@ description: "Chapter 33 Vascular Biology — 後腹腔解剖、生理與筋膜�
 | **前葉（Anterior lamina）** | Toldt筋膜/prerenal fascia | 腎臟前方 | 較薄 |
 | **後葉（Posterior lamina）** | Zuckerkandl筋膜/retrorenal fascia | 腎臟後方 | 較厚，影像學更易顯現 |
 
-**腎周隙（Perirenal space）**內容物：
+**腎周隙（Perirenal space）** 內容物：
 - 腎上腺
 - 腎臟
 - 輸尿管
@@ -124,11 +124,11 @@ description: "Chapter 33 Vascular Biology — 後腹腔解剖、生理與筋膜�
 
 ### 前腎旁隙與內層結構
 
-**前腎旁隙（Anterior pararenal space）**邊界：
+**前腎旁隙（Anterior pararenal space）** 邊界：
 - **後界**：腎筋膜前葉
 - **前界**：壁層腹膜後層
 
-> **臨床重點**：臨床上可通過**Toldt白線（White line of Toldt）**進入前腎旁隙到達腎臟前方。Toldt白線為胚胎發育時結腸系膜與後腹膜癒合形成的多層融合筋膜的外側緣。
+> **臨床重點**：臨床上可通過**Toldt白線（White line of Toldt）** 進入前腎旁隙到達腎臟前方。Toldt白線為胚胎發育時結腸系膜與後腹膜癒合形成的多層融合筋膜的外側緣。
 
 ---
 
@@ -145,7 +145,7 @@ description: "Chapter 33 Vascular Biology — 後腹腔解剖、生理與筋膜�
 ### 腎門解剖
 
 **腎門**為腎血管、腎盂進出腎臟的部位，位於：
-- 右側：約 L1 水準，緊鄰**下腔靜脈（IVC）**前外側
+- 右側：約 L1 水準，緊鄰**下腔靜脈（IVC）** 前外側
 - 左側：略高於右側，緊鄰**主動脈**前外側
 
 | 結構 | 位置關係 |

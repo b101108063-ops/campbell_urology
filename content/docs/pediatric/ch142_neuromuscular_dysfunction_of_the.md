@@ -29,7 +29,7 @@ description: "兒童下泌尿道神經肌肉功能障礙的評估與處理，特
 
 幾乎所有MMC新生兒均患有**Arnold-Chiari II型畸形**，其特徵包括：
 
-- **後顱窩（posterior fossa）**变小
+- **後顱窩（posterior fossa）** 变小
 - **小腦扁桃體疝（hindbrain herniation）**：小腦扁桃體向下突入椎管
 - **腦幹異常（brainstem abnormalities）**
 - **靜脈竇畸形（venous sinus malformations）**
@@ -123,7 +123,7 @@ Arnold-Chiari II型畸形與**水腦症（hydrocephalus）**及發育性腦部�
 
 ### 藥物輔助
 
-- **抗膽鹼藥（Antimuscarinics）**：**奧西布寧（oxybutynin）**為最常用，可消除逼尿肌過度收縮、降低排尿壓力、改善順應性
+- **抗膽鹼藥（Antimuscarinics）**：**奧西布寧（oxybutynin）** 為最常用，可消除逼尿肌過度收縮、降低排尿壓力、改善順應性
 - 研究顯示14名DSD兒童中，奧西布寧在2名中消除過度收縮，其餘12名顯著降低收縮峰值壓力；所有12名順應性差患者均見改善
 
 > **臨床重點**

@@ -7,7 +7,7 @@ description: "男性骨盆手術、放射與內視鏡解剖學"
 
 ## 📖 導讀
 
-本章節系統性闡述**男性骨盆**的手術解剖與內視鏡標誌，是執行**根除性前列腺切除術（Radical Prostatectomy）**、**膀胱頸重建**與所有微創泌尿手術的必備基礎。與女性骨盆章節相比，男性特有的結構包括**精索（Spermatic Cord）**、**前列腺被膜（Prostatic Capsule）**、**Denonvilliers 筋膜**以及**男性尿生殖隔（Urogenital Diaphragm）**的特殊構造。
+本章節系統性闡述**男性骨盆**的手術解剖與內視鏡標誌，是執行**根除性前列腺切除術（Radical Prostatectomy）**、**膀胱頸重建**與所有微創泌尿手術的必備基礎。與女性骨盆章節相比，男性特有的結構包括**精索（Spermatic Cord）**、**前列腺被膜（Prostatic Capsule）**、**Denonvilliers 筋膜**以及**男性尿生殖隔（Urogenital Diaphragm）** 的特殊構造。
 
 ---
 
@@ -21,7 +21,7 @@ description: "男性骨盆手術、放射與內視鏡解剖學"
 - 重要解剖點：**弓狀線（Arcuate Line）**：距恥骨聯合至臍連線約 2/3 處，所有腱膜層驟然轉至腹直肌前方，此線以下腹直肌後方僅有**腹横筋膜（Transversalis Fascia）**與**腹膜**
 
 > **臨床重點**
-> - 正中切口中保留神經支配；偏離正中線的切口切斷神經，導致腹直肌萎縮，增加**術後腹壁疝（Ventral Hernia）**風險
+> - 正中切口中保留神經支配；偏離正中線的切口切斷神經，導致腹直肌萎縮，增加**術後腹壁疝（Ventral Hernia）** 風險
 
 ### 腹股溝管（Inguinal Canal）
 
@@ -55,14 +55,14 @@ description: "男性骨盆手術、放射與內視鏡解剖學"
 - 位置：骨盆側壁溝（前列腺與膀胱交界外側）
 
 > **臨床重點**
-> - **背側靜脈複合體（Deep Dorsal Venous Complex）**的側支即在 arcus tendineus fasciae pelvis 深層
+> - **背側靜脈複合體（Deep Dorsal Venous Complex）** 的側支即在 arcus tendineus fasciae pelvis 深層
 > - 根除性前列腺切除術中，**必須在 arcus tendineus fasciae pelvis 的外側**切開 endopelvic fascia，以減少靜脈出血
 
 ### Denonvilliers 筋膜（原 直腸膀胱筋膜）
 
 - 位置：前列腺與直腸之間
 - 功能：前列腺手術中保護直腸前壁
-- 胚胎起源：**腹膜直腸生殖皺褶（Peritoneal Rectogenital Pouch）**的退化殘留
+- 胚胎起源：**腹膜直腸生殖皺褶（Peritoneal Rectogenital Pouch）** 的退化殘留
 
 ---
 
@@ -144,7 +144,7 @@ description: "男性骨盆手術、放射與內視鏡解剖學"
 ### 股神經（Femoral Nerve, L2–L4）
 
 - 路徑：主要行走於**腰大肌內**，於其外側緣離開肌肉
-- 出骨盆：**腹股溝韌帶（Inguinal Ligament）**下方
+- 出骨盆：**腹股溝韌帶（Inguinal Ligament）** 下方
 - 供应：大腿前側感覺、膝伸肌運動
 
 > **臨床重點**

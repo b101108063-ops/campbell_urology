@@ -67,7 +67,7 @@ GnRH 由下視丘**脈衝式（pulsatile）** 分泌，調控腦下垂體前葉�
 
 > **臨床重點**
 > - 正常睪丸溫度比直腸溫度低 **2-4°C**，依賴**蔓狀叢逆流熱交換**維持。
-> - **精索靜脈曲張（Varicocele）**與**隱睪症（Cryptorchidism）**均因失去溫度差異而導致睪丸功能障礙。
+> - **精索靜脈曲張（Varicocele）** 與**隱睪症（Cryptorchidism）** 均因失去溫度差異而導致睪丸功能障礙。
 
 ---
 
@@ -82,7 +82,7 @@ GnRH 由下視丘**脈衝式（pulsatile）** 分泌，調控腦下垂體前葉�
 | 成人主要刺激 | LH |
 | 主要產物 | **睪固酮（Testosterone）** |
 
- LH 刺激萊氏細胞的**腺苷酸環化酶（adenylate cyclase）**，增加細胞內 **cAMP**，進而促進膽固醇轉換為** pregnenolone → 睪固酮**。
+ LH 刺激萊氏細胞的**腺苷酸環化酶（adenylate cyclase）**，增加細胞內 **cAMP**，進而促進膽固醇轉換為 **pregnenolone → 睪固酮**。
 
 ### 塞托利細胞（Sertoli Cells）
 

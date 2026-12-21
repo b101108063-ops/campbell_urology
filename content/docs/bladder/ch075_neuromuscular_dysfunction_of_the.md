@@ -7,7 +7,7 @@ description: "各類神經損傷導致的下尿道功能障礙，包括腦血管
 
 ## 📖 導讀
 
-下泌尿道的正常功能依賴**完整的神經調控路徑**——從大腦皮質、橋腦、脊髓到膀胱與尿道的效應器。神經損傷的位置與程度直接決定了臨床表型：橋腦以上病灶常導致**逼尿肌過動（detrusor overactivity, DO）**，而**薦髓（S2–S4）**或其下方的損傷則導致**逼尿肌失神經（detrusor areflexia）**與**感覺功能障礙**。本章節系統性地依**神經損傷解剖位置**介紹各類神經性膀胱功能障礙，並探討**神經可塑性（plasticity）**在慢性排尿功能障礙中的角色。
+下泌尿道的正常功能依賴**完整的神經調控路徑**——從大腦皮質、橋腦、脊髓到膀胱與尿道的效應器。神經損傷的位置與程度直接決定了臨床表型：橋腦以上病灶常導致**逼尿肌過動（detrusor overactivity, DO）**，而**薦髓（S2–S4）** 或其下方的損傷則導致**逼尿肌失神經（detrusor areflexia）** 與**感覺功能障礙**。本章節系統性地依**神經損傷解剖位置**介紹各類神經性膀胱功能障礙，並探討**神經可塑性（plasticity）** 在慢性排尿功能障礙中的角色。
 
 ---
 
@@ -29,12 +29,12 @@ description: "各類神經損傷導致的下尿道功能障礙，包括腦血管
 
 ### H3 膀胱出口阻塞相關的可塑性變化
 
-長期**膀胱出口阻塞（bladder outlet obstruction）**可導致：
+長期**膀胱出口阻塞（bladder outlet obstruction）** 可導致：
 
 - **逼尿肌肥大（detrusor hypertrophy）**：平滑肌細胞代償性增生
 - **細胞外基質重塑**：**第三型膠原蛋白（type III collagen）**對**第一型膠原蛋白（type I collagen）**比值增加，導致**纖維化（fibrosis）**與**順應性降低（decreased compliance）**
 - **部分去神經（partial denervation）**：壓力與缺血導致膀胱內在神經受損
-- **感覺神經的可塑性（afferent neuroplasticity）**：**神經生長因子（nerve growth factor, NGF）**增加與過度反應
+- **感覺神經的可塑性（afferent neuroplasticity）**：**神經生長因子（nerve growth factor, NGF）** 增加與過度反應
 
 ---
 
@@ -65,7 +65,7 @@ description: "各類神經損傷導致的下尿道功能障礙，包括腦血管
 
 > **臨床重點**
 > - 腦中風後**尿失禁的急性出現（7 天內）**是**死亡與功能依賴**的強烈預測因子，優於意識狀態
-> - **豆狀核-內囊區域（lenticulocapsular area）**中風與**情緒性尿失禁（emotional incontinence）**高度相關（52%），與性別及其他中風特徵無關
+> - **豆狀核-內囊區域（lenticulocapsular area）** 中風與**情緒性尿失禁（emotional incontinence）** 高度相關（52%），與性別及其他中風特徵無關
 > - 康復完成後，**合併糞便與尿失禁**的比例從入院時 33% 降至 15%，顯示功能有相當程度的自然恢復
 
 **軀體 sphincter 功能**：橋腦以上病灶時 sphincter 通常維持協調（coordinated），因此急迫性尿失禁患者若能用力收縮外括約肌（**Kelley 動作**），可抑制逼尿肌收縮，僅留下急迫感與頻尿。
@@ -86,13 +86,13 @@ description: "各類神經損傷導致的下尿道功能障礙，包括腦血管
 
 > **臨床重點**
 > - **S2 以下顯著神經根創傷或疾病**的患者通常**不出現不自主逼尿肌收縮**
-> - 脊髓休克期過後，**持續性逼尿肌失反射（persistent detrusor areflexia）**是最常見的結果
+> - 脊髓休克期過後，**持續性逼尿肌失反射（persistent detrusor areflexia）** 是最常見的結果
 > - **填充期順應性降低**（通常是膀胱壁纖維化所致）可能發生；**平滑肌 sphincter**可能處於開放狀態
 > - **橫紋肌 sphincter** 仍有**靜息張力（residual resting tone）**，但**無法主動控制**（非失弛緩，而是失去自主放鬆能力）
 
 ### H3 周邊神經病變（Peripheral Neuropathy）
 
-影響**周邊反射弧（spine–bladder–urethra coordination）**的病變可造成與遠端脊髓損傷相似的臨床表型：
+影響**周邊反射弧（spine–bladder–urethra coordination）** 的病變可造成與遠端脊髓損傷相似的臨床表型：
 
 | 病變類型 | 臨床影響 |
 |----------|----------|
@@ -102,7 +102,7 @@ description: "各類神經損傷導致的下尿道功能障礙，包括腦血管
 
 > **臨床重點**
 > - **糖尿病性膀胱病變（diabetic cystopathy）**：感覺性周邊神經病變的典型表現，初期為**膀胱感覺減退**、尿量增加，晚期可進展為**逼尿肌無力**與**尿滯留**
-> - 周邊神經病變導致的**逼尿肌失神經（detrusor denervation）**可能是可逆的，但完全纖維化後則不可逆
+> - 周邊神經病變導致的**逼尿肌失神經（detrusor denervation）** 可能是可逆的，但完全纖維化後則不可逆
 
 ---
 

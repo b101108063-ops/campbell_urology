@@ -109,7 +109,7 @@ SNS：體感輸入 → 抑制脊髓傳遞
 
 ### 適應症
 - **脊髓損傷（SCI）** 患者之膀胱功能康復
-- 通常與** Anterior Root Stimulator（ARS）** 植入同時進行
+- 通常與 **Anterior Root Stimulator（ARS）** 植入同時進行
 
 ### 技術要點
 

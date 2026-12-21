@@ -7,7 +7,7 @@ description: "尿失禁之保守治療涵蓋行為治療、骨盆底肌肉訓練
 
 ## 📖 導讀
 
-**尿失禁（urinary incontinence, UI）**為影響各年齡層之常見臨床問題，保守治療（行為治療、生活型態調整、骨盆底肌肉訓練）為多數患者之第一線治療選項，在考慮手術前應優先嘗試。本章說明**膀胱日誌（bladder diary）**之臨床價值、**骨盆底肌肉訓練（pelvic floor muscle training, PFMT）**之生理基礎與執行方式，並引用 **Oxford 實證醫學分級系統**作為治療建議之學術依據。
+**尿失禁（urinary incontinence, UI）** 為影響各年齡層之常見臨床問題，保守治療（行為治療、生活型態調整、骨盆底肌肉訓練）為多數患者之第一線治療選項，在考慮手術前應優先嘗試。本章說明**膀胱日誌（bladder diary）** 之臨床價值、**骨盆底肌肉訓練（pelvic floor muscle training, PFMT）** 之生理基礎與執行方式，並引用 **Oxford 實證醫學分級系統**作為治療建議之學術依據。
 
 ---
 
@@ -48,8 +48,8 @@ description: "尿失禁之保守治療涵蓋行為治療、骨盆底肌肉訓練
 - 功能性膀胱容量之實際估算
 
 > **臨床重點**
-> - 膀胱日誌同時具有**自我監測（self-monitoring）**效果，可增進患者對自身排尿與飲水習慣之覺察，進而提升治療遵從性。
-> - **问卷式排尿日誌（Questionnaire-Based Voiding Diary, QVD）**已獲驗證，可於門診 5-7 分鐘內完成自我評估（Arya et al, 2008）。
+> - 膀胱日誌同時具有**自我監測（self-monitoring）** 效果，可增進患者對自身排尿與飲水習慣之覺察，進而提升治療遵從性。
+> - **问卷式排尿日誌（Questionnaire-Based Voiding Diary, QVD）** 已獲驗證，可於門診 5-7 分鐘內完成自我評估（Arya et al, 2008）。
 
 ### 膀胱日誌之臨床功能
 
@@ -80,7 +80,7 @@ description: "尿失禁之保守治療涵蓋行為治療、骨盆底肌肉訓練
 
 ### 歷史背景
 
-PFMT 最早由 **Margaret Morris（1936）**描述，原為教導患者控制會陰部肌肉以增強其強度並減少應力性尿失禁。**Arnold Kegel（1948）**後續推廣此訓練方法，證實女性可透過 PFMT 有效減少應力性尿失禁。此療法後來結合護理與物理治療原則，發展為**骨盆底康復（pelvic floor rehabilitation）**。
+PFMT 最早由 **Margaret Morris（1936）** 描述，原為教導患者控制會陰部肌肉以增強其強度並減少應力性尿失禁。**Arnold Kegel（1948）** 後續推廣此訓練方法，證實女性可透過 PFMT 有效減少應力性尿失禁。此療法後來結合護理與物理治療原則，發展為**骨盆底康復（pelvic floor rehabilitation）**。
 
 ### 生理作用機制
 

@@ -7,7 +7,7 @@ description: "兒童下泌尿道功能發育與尿路動力學評估"
 
 ## 📖 導讀
 
-本章節系統性介紹**兒童下泌尿道（lower urinary tract, LUT）功能發育**的正常過程。兒童排尿控制並非與生俱來，而是在出生後頭幾年透過複雜的神經系統成熟與學習過程逐步建立。了解**逼尿肌-括約肌協調（detrusor-sphincter coordination）**的發展軌跡，對鑑別生理性排尿模式與病理性排尿障礙至關重要。新生兒與嬰兒的高逼尿肌壓力、排尿頻率變化，以及**暫時性逼尿肌-括約肌失調（transitory detrusor-sphincter discoordination）**皆為正常發育階段的表現，不應過度解讀為病理變化。
+本章節系統性介紹**兒童下泌尿道（lower urinary tract, LUT）功能發育**的正常過程。兒童排尿控制並非與生俱來，而是在出生後頭幾年透過複雜的神經系統成熟與學習過程逐步建立。了解**逼尿肌-括約肌協調（detrusor-sphincter coordination）** 的發展軌跡，對鑑別生理性排尿模式與病理性排尿障礙至關重要。新生兒與嬰兒的高逼尿肌壓力、排尿頻率變化，以及**暫時性逼尿肌-括約肌失調（transitory detrusor-sphincter discoordination）** 皆為正常發育階段的表現，不應過度解讀為病理變化。
 
 ---
 

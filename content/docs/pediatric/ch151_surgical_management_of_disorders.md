@@ -7,7 +7,7 @@ description: "Chapter 151 性發育差異、泄殖腔畸形與無肛畸形的評
 
 ## 📖 導讀
 
-**性發育差異（Disorders of Sex Development, DSD）**與**泄殖腔畸形（Cloacal Anomalies）**代表小兒泌尿生殖系統最複雜的先天異常之一。本章節涵蓋**先天性腎上腺增生（Congenital Adrenal Hyperplasia, CAH）**、**純粹泄殖腔（persistent cloaca）**、**無肛畸形（anorectal malformation）**的評估原則，以及這些疾病在外科重建過程中的倫理與技術考量。早期精確的解剖評估與多專科團隊合作是達到良好長期功能的關鍵。
+**性發育差異（Disorders of Sex Development, DSD）** 與**泄殖腔畸形（Cloacal Anomalies）** 代表小兒泌尿生殖系統最複雜的先天異常之一。本章節涵蓋**先天性腎上腺增生（Congenital Adrenal Hyperplasia, CAH）**、**純粹泄殖腔（persistent cloaca）**、**無肛畸形（anorectal malformation）** 的評估原則，以及這些疾病在外科重建過程中的倫理與技術考量。早期精確的解剖評估與多專科團隊合作是達到良好長期功能的關鍵。
 
 ---
 
@@ -15,7 +15,7 @@ description: "Chapter 151 性發育差異、泄殖腔畸形與無肛畸形的評
 
 ### 定義與分類
 
-DSD 涵蓋所有出生時性腺、內生殖器或外生殖器表現型與核型不一致之情況。**尿生殖竇異常（Urogenital Sinus Anomalies）**可見於四種臨床情境：
+DSD 涵蓋所有出生時性腺、內生殖器或外生殖器表現型與核型不一致之情況。**尿生殖竇異常（Urogenital Sinus Anomalies）** 可見於四種臨床情境：
 
 | 臨床情境 |
 |----------|
@@ -92,7 +92,7 @@ CAH 為**自體隱性遺傳疾病**，最常見的酶缺陷為 **21-羥化酶缺
 
 ### 定義
 
-泄殖腔畸形為直腸與泌尿生殖道共用一個**單一會陰孔（single perineal orifice）**的先天畸形。外生殖器表現從接近正常女性外觀到完全性別置換或所謂「娃娃樣（doll-like）」會陰皆有可能。
+泄殖腔畸形為直腸與泌尿生殖道共用一個**單一會陰孔（single perineal orifice）** 的先天畸形。外生殖器表現從接近正常女性外觀到完全性別置換或所謂「娃娃樣（doll-like）」會陰皆有可能。
 
 ### 術前評估
 
@@ -136,7 +136,7 @@ DSD 手術的時機長期以來是醫學倫理的核心議題：
 
 ### 女性化陰道整形術（Feminizing Genitoplasty）
 
-**陰道整形術（vaginoplasty）**、**陰蒂縮小術（clitoroplasty）**與**陰唇融合修復術（labioplasty）**可達到優異的美容效果。但需注意：
+**陰道整形術（vaginoplasty）**、**陰蒂縮小術（clitoroplasty）** 與**陰唇融合修復術（labioplasty）** 可達到優異的美容效果。但需注意：
 
 - 腦是主宰性取向的最主要器官
 - 早期手術的長期結局需等患者成年後才能確認
