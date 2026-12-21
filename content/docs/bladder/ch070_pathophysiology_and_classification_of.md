@@ -7,7 +7,7 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 
 ## 📖 導讀
 
-本章節系統性地闡述下泌尿道的儲尿與排尿功能之神經調控基礎。排尿反射的協調中樞位於**橋腦排尿中樞（pontine micturition center）**，其正常運作有賴完整的脊髓上行與下行路徑，以及大腦皮質的抑制與促進訊號。本章亦介紹**尿道順應性（urethral compliance）**、**內括約肌缺陷（intrinsic sphincter deficiency, ISD）**與**應力性尿失禁（stress urinary incontinence, SUI）**的病理機轉，並提供實用功能分類系統。
+本章節系統性地闡述下泌尿道的儲尿與排尿功能之神經調控基礎。排尿反射的協調中樞位於**橋腦排尿中樞（pontine micturition center）**，其正常運作有賴完整的脊髓上行與下行路徑，以及大腦皮質的抑制與促進訊號。本章亦介紹**尿道順應性（urethral compliance）**、**內括約肌缺陷（intrinsic sphincter deficiency, ISD）** 與**應力性尿失禁（stress urinary incontinence, SUI）** 的病理機轉，並提供實用功能分類系統。
 
 ---
 
@@ -15,23 +15,23 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 
 ### H3 儲尿期（Storage Phase）
 
-**儲尿（filling/storage）**過程中，膀胱主要透過被動的**彈性（elastic）**與**黏彈性（viscoelastic）**特性來容納增加的尿量，而不需要**副交感神經（parasympathetic）**的興奮輸入。此時**交感神經（sympathetic）**反射活化，透過以下機制促進儲尿：
+**儲尿（filling/storage）** 過程中，膀胱主要透過被動的**彈性（elastic）** 與**黏彈性（viscoelastic）** 特性來容納增加的尿量，而不需要**副交感神經（parasympathetic）** 的興奮輸入。此時**交感神經（sympathetic）** 反射活化，透過以下機制促進儲尿：
 
 - 增加**平滑肌 sphincter** 的張力，提升**出口阻力（outlet resistance）**
 - 抑制**副交感神經節**的活性，抑制**膀胱收縮力（detrusor contractility）**
-- 減少**膀胱體（bladder body）**平滑肌的張力
+- 減少**膀胱體（bladder body）** 平滑肌的張力
 
 同時，**軀體神經（somatic nervous system）**的**外括約肌（striated sphincter）**透過** guarding reflex** 維持收縮，防止漏尿。
 
 ### H3 排尿期（Voiding Phase）
 
-**排尿（micturition/voiding）**可為自願性或非自願性，其神經機轉如下：
+**排尿（micturition/voiding）** 可為自願性或非自願性，其神經機轉如下：
 
 1. **橋腦排尿中樞**啟動排尿序列
 2. **脊髓軀體與交感反射**受到抑制
-3. **副交感神經（pelvic nerve）**活化，支配膀胱逼尿肌收縮
-4. **出口阻力下降**：括約肌放鬆＋**膀胱頸（bladder neck）**結構性塑形（funneling/shaping）
-5. **縱向平滑肌連續性**促進**近端尿道（proximal urethra）**短縮與擴寬
+3. **副交感神經（pelvic nerve）** 活化，支配膀胱逼尿肌收縮
+4. **出口阻力下降**：括約肌放鬆＋**膀胱頸（bladder neck）** 結構性塑形（funneling/shaping）
+5. **縱向平滑肌連續性**促進**近端尿道（proximal urethra）** 短縮與擴寬
 
 > **臨床重點**
 > - 排尿時膀胱內壓上升並不等同於膀胱具有實際排空能力；必須有**協調性神經介導的逼尿肌收縮**才能有效排尿
@@ -40,15 +40,15 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 
 ### H3 腹壓上升時的尿道穩定性
 
-為何在咳嗽或用力時膀胱內壓上升，但不至於漏尿？關鍵在於**壓力傳導（pressure transmission）**機制（Enhörning, 1961）：
+為何在咳嗽或用力時膀胱內壓上升，但不至於漏尿？關鍵在於**壓力傳導（pressure transmission）** 機制（Enhörning, 1961）：
 
-- 當腹壓上升時，**近端尿道（含中段尿道 in women）**必須同時受到相等或更高的壓力傳導
+- 當腹壓上升時，**近端尿道（含中段尿道 in women）** 必須同時受到相等或更高的壓力傳導
 - 若此機制失效，則必然發生**應力性尿失禁（stress urinary incontinence, SUI）**
 
 > **臨床重點**
 > - **尿道功能良好（competent urethra）**的個案中，腹壓增加時**尿道閉合壓（urethral closure pressure）**會反射性上升，顯示**軀體 sphincter** 的主動保護機制
 > - 造成 SUI 的兩大因素：**尿道過度移動（urethral hypermobility）**與**內在括約肌缺陷（intrinsic sphincter deficiency, ISD）**；兩者常同時存在
-> - SUI 的根本原因包括**骨盆底肌肉與神經的損傷**，以及**陰道前壁筋膜（endopelvic fascia）**與**提肛肌（levator ani）**連接的破壞
+> - SUI 的根本原因包括**骨盆底肌肉與神經的損傷**，以及**陰道前壁筋膜（endopelvic fascia）** 與**提肛肌（levator ani）** 連接的破壞
 
 ---
 

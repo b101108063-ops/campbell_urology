@@ -7,7 +7,7 @@ description: "異位輸尿管、輸尿管囊腫與輸尿管異常"
 
 ## 📖 導讀
 
-本章節探討**異位輸尿管（ectopic ureter）**、**輸尿管囊腫（ureterocele）**及其相關發育異常。這些疾病的病理基礎源於**輸尿管-三角區-膀胱（ureterotrigonal）**發育過程中的缺陷，包括**共同腎管（common nephric duct, CND）**的細胞凋亡與重塑過程異常。臨床表現多樣，從產前超聲篩查發現的**腎積水（hydronephrosis）**到術後尿失禁皆可見。了解**威格特-梅耶規則（Weigert-Meyer rule）**與輸尿管囊腫分類系統，對手術策略規劃至關重要。
+本章節探討**異位輸尿管（ectopic ureter）**、**輸尿管囊腫（ureterocele）** 及其相關發育異常。這些疾病的病理基礎源於**輸尿管-三角區-膀胱（ureterotrigonal）** 發育過程中的缺陷，包括**共同腎管（common nephric duct, CND）** 的細胞凋亡與重塑過程異常。臨床表現多樣，從產前超聲篩查發現的**腎積水（hydronephrosis）** 到術後尿失禁皆可見。了解**威格特-梅耶規則（Weigert-Meyer rule）** 與輸尿管囊腫分類系統，對手術策略規劃至關重要。
 
 ---
 
@@ -27,7 +27,7 @@ description: "異位輸尿管、輸尿管囊腫與輸尿管異常"
 #### 輸尿管成熟過程
 
 1. **輸尿管芽**從午非管萌芽
-2. 共同腎管（CND）尾端與**尿生殖竇（urogenital sinus, UGS）**融合
+2. 共同腎管（CND）尾端與**尿生殖竇（urogenital sinus, UGS）** 融合
 3. CND 最遠端開始與UGS融合並發生**細胞凋亡**
 4. 形成由剩餘CND與遠端輸尿管組成的環狀結構
 5. 環狀結構接觸UGS上皮，設定未來輸尿管插入點
@@ -65,10 +65,10 @@ description: "異位輸尿管、輸尿管囊腫與輸尿管異常"
 
 ### 威格特-梅耶規則（Weigert-Meyer Rule）
 
-在**雙套系統（duplex system）**中：
+在**雙套系統（duplex system）** 中：
 - 上極輸尿管（與異位輸尿管或輸尿管囊腫相關）**尾側**插入
 - 下極輸尿管**頭側**插入
-- 兩者呈**交叉（crossover）**關係
+- 兩者呈**交叉（crossover）** 關係
 
 ### 病理生理
 

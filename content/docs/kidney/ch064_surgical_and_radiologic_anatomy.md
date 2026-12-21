@@ -17,7 +17,7 @@ description: "Surgical and Radiologic Anatomy of the Adrenals"
 
 腎上腺與腎臟在胚胎學上來源不同，發育異常彼此獨立。腎上腺皮質與性腺共同起源於**胚上皮柱（coelomic epithelium）**，約於第 3–4 週開始聚集；隨後在未來兩週內增殖並遷移至**中腎（mesonephros）**頭端，形成**腎上腺-性腺脊（adrenogonadal ridge）**——這是腎上腺皮質與未來性腺的共同前驅結構。
 
-約第 8–10 週時，形態分化出現**胎兒區帶（fetal zone）**與**定型區帶（definitive zone）**的區別：
+約第 8–10 週時，形態分化出現**胎兒區帶（fetal zone）** 與**定型區帶（definitive zone）** 的區別：
 - 環繞胎兒皮質的間質細胞形成**腎上腺囊（adrenal capsule）**
 - **神經脊細胞（neural crest cells）**遷移至內側，形成最終的**腎上腺髓質**
 - 血管與神經同步發育
@@ -44,7 +44,7 @@ description: "Surgical and Radiologic Anatomy of the Adrenals"
 | 細胞質 | 富含脂滴，呈空泡狀外觀 |
 | **主要功能** | **合成與分泌醛固酮（aldosterone）** |
 
-醛固酮的合成於**滑面內質網（smooth endoplasmic reticulum）**與**粒線體（mitochondria）**中完成。ZG 細胞的高核質比是其形態學鑑別要點。
+醛固酮的合成於**滑面內質網（smooth endoplasmic reticulum）** 與**粒線體（mitochondria）** 中完成。ZG 細胞的高核質比是其形態學鑑別要點。
 
 ### 束狀帶（Zona Fasciculata, ZF）
 
@@ -69,10 +69,10 @@ description: "Surgical and Radiologic Anatomy of the Adrenals"
 
 ## 腎上腺髓質
 
-腎上腺髓質約佔腺體總量與總重量的 **10%**。髓質由排列成卵圓形細胞群與細胞索的**嗜鉻細胞（chromaffin cells）**組成。
+腎上腺髓質約佔腺體總量與總重量的 **10%**。髓質由排列成卵圓形細胞群與細胞索的**嗜鉻細胞（chromaffin cells）** 組成。
 
 > **臨床重點**
-> 嗜鉻細胞是**節後交感神經元（postganglionic sympathetic neurons）**失去軸突與樹突後的變性結構，屬於交感神經節的同源組織；其分泌的兒茶酚胺（catecholamines）——**腎上腺素（epinephrine）**與**正腎上腺素（norepinephrine）**——是嗜鉻細胞瘤（pheochromocytoma）的病理基礎。
+> 嗜鉻細胞是**節後交感神經元（postganglionic sympathetic neurons）** 失去軸突與樹突後的變性結構，屬於交感神經節的同源組織；其分泌的兒茶酚胺（catecholamines）——**腎上腺素（epinephrine）** 與**正腎上腺素（norepinephrine）**——是嗜鉻細胞瘤（pheochromocytoma）的病理基礎。
 
 | 特徵 | 說明 |
 |------|------|
@@ -99,7 +99,7 @@ description: "Surgical and Radiologic Anatomy of the Adrenals"
 
 | 側別 | 靜脈引流路徑 |
 |------|------------|
-| **右側** | 右腎上腺静脉直接注入**下腔靜脈（IVC）**後壁 |
+| **右側** | 右腎上腺静脉直接注入**下腔靜脈（IVC）** 後壁 |
 | **左側** | 左腎上腺静脉會合**下膈靜脈**後注入**左腎靜脈**頭端 |
 
 > **臨床重點**
@@ -109,7 +109,7 @@ description: "Surgical and Radiologic Anatomy of the Adrenals"
 
 ## 異位腎上腺組織（Adrenal Rests）
 
-**異位腎上腺組織（adrenal rests）**是源自皮質或髓質的異位組織：
+**異位腎上腺組織（adrenal rests）** 是源自皮質或髓質的異位組織：
 
 | 發生率 | 位置 | 臨床意義 |
 |--------|------|---------|
@@ -119,7 +119,7 @@ description: "Surgical and Radiologic Anatomy of the Adrenals"
 異位腎上腺組織的臨床意義包括：
 - 腎上腺切除術後的**代償性肥大**來源
 - 非相關手術中意外切除異位腎上腺組織
-- **腫瘤性轉化（neoplastic transformation）**的潛在風險
+- **腫瘤性轉化（neoplastic transformation）** 的潛在風險
 
 ---
 

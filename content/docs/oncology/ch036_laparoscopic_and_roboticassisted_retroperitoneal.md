@@ -9,7 +9,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 
 ## 📖 導讀
 
-本章節聚焦於**腹腔鏡與機器人輔助後腹腔淋巴結廓清術（L-RPLND / RA-RPLND）**治療睪丸腫瘤的手術技術、適應症及併發症處理。傳統上，**後腹腔淋巴結廓清術（RPLND）**是睪丸非精原細胞瘤（NSGCT）的重要治療手段，微創技術的引入在保持腫瘤控制效果的同時，顯著降低了手術併發症率。本章詳細介紹了手術入路、**神經保留技術（nerve-sparing technique）**及術中血管損傷的處理原則。
+本章節聚焦於**腹腔鏡與機器人輔助後腹腔淋巴結廓清術（L-RPLND / RA-RPLND）** 治療睪丸腫瘤的手術技術、適應症及併發症處理。傳統上，**後腹腔淋巴結廓清術（RPLND）** 是睪丸非精原細胞瘤（NSGCT）的重要治療手段，微創技術的引入在保持腫瘤控制效果的同時，顯著降低了手術併發症率。本章詳細介紹了手術入路、**神經保留技術（nerve-sparing technique）** 及術中血管損傷的處理原則。
 
 ---
 
@@ -24,7 +24,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 | **臨床分期 IIB（CSIIB）** | 後腹腔淋巴結 2-5cm | 需評估 |
 | **化療後殘留病灶** | 化療後小型殘留腫瘤 | 有經驗中心可考慮 |
 
-> **臨床重點**：術前**血清腫瘤標記（serum tumor markers）**陰性是必要條件。如標記升高，應優先考慮化療而非手術。
+> **臨床重點**：術前**血清腫瘤標記（serum tumor markers）** 陰性是必要條件。如標記升高，應優先考慮化療而非手術。
 
 ---
 
@@ -65,7 +65,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 | 項目 | 說明 |
 |------|------|
 | **技術優勢** | 機器人平台提高了複雜腹腔鏡操作的精確度 |
-| **已證實效益** | 增加**部分腎切除術（partial nephrectomy）**使用率（Patel et al, 2013） |
+| **已證實效益** | 增加**部分腎切除術（partial nephrectomy）** 使用率（Patel et al, 2013） |
 | **目前階段** | 小型病例系列，證實安全與可行性 |
 | **主要障礙** | 學習曲線陡峭，需要豐富的腹腔鏡與血管手術經驗 |
 
@@ -84,7 +84,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 | **中轉開放** | 可能因併發症或切除不完全而中轉 |
 | **生育考量** | 有生育需求者術前應諮詢精子庫 |
 
-> **臨床重點**：對有生育意願的患者，術前**精子庫（sperm banking）**諮詢是不可省略的一環。
+> **臨床重點**：對有生育意願的患者，術前**精子庫（sperm banking）** 諮詢是不可省略的一環。
 
 ---
 
@@ -92,7 +92,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 
 | 準備項目 | 理由 |
 |----------|------|
-| **低脂飲食（術前1-2週）** | 減少**乳糜腹（chylous ascites）**風險（證據尚不確定） |
+| **低脂飲食（術前1-2週）** | 減少**乳糜腹（chylous ascites）** 風險（證據尚不確定） |
 | **機械性腸道準備（前日下午）** | 排空腸道 |
 | **術前一晚午夜後禁食** | 減少胃內容物 |
 | **預防性抗生素** | 減少手術部位感染 |
@@ -151,7 +151,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 | 步驟 | 內容 |
 |------|------|
 | **1. 切開覆蓋下腔靜脈的組織** | 啟動「split and roll」 |
-| **2. 十二指腸向內側反折** | 顯露**精索靜脈（spermatic vein）**殘端 |
+| **2. 十二指腸向內側反折** | 顯露**精索靜脈（spermatic vein）** 殘端 |
 | **3. 沿IVC「split」組織** | 向內側滾動，暴露靜脈後方空間 |
 | **4. 辨識並處理腰靜脈** | 夾閉、離斷，允許後方組織分離 |
 | **5. 釋放與脊柱附著** | 將組織從脊柱分離，向外側取出 |
@@ -191,7 +191,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 - **發出點恆定位於腰靜脈附近**，因此處理腰靜脈時需特別小心
 - 神經組織相較淋巴組織更緻密纖維化，有經驗者不難分辨
 
-> **臨床重點**：神經保留技術應在術前（前瞻性）而非術後（回顧性）規劃。術中應系統性辨識並保留這些結構，以維持術後**順行性射精（antegrade ejaculation）**功能。
+> **臨床重點**：神經保留技術應在術前（前瞻性）而非術後（回顧性）規劃。術中應系統性辨識並保留這些結構，以維持術後**順行性射精（antegrade ejaculation）** 功能。
 
 ---
 

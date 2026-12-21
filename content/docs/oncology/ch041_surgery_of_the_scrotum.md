@@ -51,7 +51,7 @@ Nd:YAG雷射光凝療法曾成功執行，但非標準治療選項（Franco de C
 | 適應症 | 說明 |
 |---|---|
 | **Fournier壞疽** | 感染過程需要廣泛切除 |
-| **經陰囊探查、睪丸切除術或切片後** | 病理確診為**非精原細胞瘤生殖細胞腫瘤（nonseminomatous germ cell tumor）**之非陰囊來源的腫瘤 |
+| **經陰囊探查、睪丸切除術或切片後** | 病理確診為**非精原細胞瘤生殖細胞腫瘤（nonseminomatous germ cell tumor）** 之非陰囊來源的腫瘤 |
 
 積極局部切除後，無因陰囊腫瘤汙染而導致局部復發之報告（Johnson and Babaian, 1980; Boileau and Steers, 1984; Leibovitch et al, 1995）。
 
@@ -111,11 +111,11 @@ Nd:YAG雷射光凝療法曾成功執行，但非標準治療選項（Franco de C
 #### 技術要點
 
 - 依據美國泌尿科協會（AUA）2012年指南：**不建议也无需为了组织学确认而切除输精管片段**
-- 输精管之睪丸端与腹部端可使用缝扎、血管夹、内腔电灼或**筋膜间置（fascial interposition）**封闭
+- 输精管之睪丸端与腹部端可使用缝扎、血管夹、内腔电灼或**筋膜间置（fascial interposition）** 封闭
 
 ### 筋膜间置（Fascial Interposition）
 
-為減少**輸精管再接通（recanalization）**最有效之技術。
+為減少**輸精管再接通（recanalization）** 最有效之技術。
 
 ### 開放末端式輸精管切除術（Open-Ended Vasectomy）
 
@@ -190,7 +190,7 @@ Nd:YAG雷射光凝療法曾成功執行，但非標準治療選項（Franco de C
 
 ### 技術考量
 
-執行輸精管切除術時之技術細節，會影響未來（如需要）**顯微手術逆轉（microscopic vasectomy reversal）**之難易度。
+執行輸精管切除術時之技術細節，會影響未來（如需要）**顯微手術逆轉（microscopic vasectomy reversal）** 之難易度。
 
 | 因素 | 對逆轉手術之影響 |
 |---|---|

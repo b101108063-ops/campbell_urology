@@ -9,7 +9,7 @@ description: "Chapter 37 Tumors of the Penis and Scrotal Pathology — 陰莖與
 
 ## 📖 導讀
 
-本章系統整理了**陰莖腫瘤（penile tumors）**的癌前病變、病理分類與治療原則。臨床上，**陰莖癌（penile cancer）**以**鱗狀細胞癌（squamous cell carcinoma, SCC）**最為常見，其發生與**人類乳突病毒（HPV）**感染及慢性發炎性皮膚病變密切相關。本章亦涵蓋**陰莖上皮內瘤變（penile intraepithelial neoplasia, PeIN）**、**尖圭濕疣（condyloma acuminatum）**等HPV相關病變，以及**卡波西氏肉瘤（Kaposi sarcoma）**的臨床處置。早期診斷與適當治療是改善預後的關鍵。
+本章系統整理了**陰莖腫瘤（penile tumors）** 的癌前病變、病理分類與治療原則。臨床上，**陰莖癌（penile cancer）** 以**鱗狀細胞癌（squamous cell carcinoma, SCC）** 最為常見，其發生與**人類乳突病毒（HPV）** 感染及慢性發炎性皮膚病變密切相關。本章亦涵蓋**陰莖上皮內瘤變（penile intraepithelial neoplasia, PeIN）**、**尖圭濕疣（condyloma acuminatum）** 等HPV相關病變，以及**卡波西氏肉瘤（Kaposi sarcoma）** 的臨床處置。早期診斷與適當治療是改善預後的關鍵。
 
 ---
 
@@ -41,7 +41,7 @@ description: "Chapter 37 Tumors of the Penis and Scrotal Pathology — 陰莖與
 | 項目 | 說明 |
 |------|------|
 | **本質** | 罕見，龜頭上的 Mica 狀過度角化生長 |
-| **顯微鏡** | 與**疣狀癌（verrucous carcinoma）**相似 |
+| **顯微鏡** | 與**疣狀癌（verrucous carcinoma）** 相似 |
 | **治療** | 切除、**雷射消融（laser ablation）**或**冷凍治療（cryotherapy）** |
 | **預後** | 易復發，可能是疣狀癌的早期表現 |
 | **特殊注意** | 有報告冷凍治療後發生**陰莖纖維肉瘤（fibrosarcoma）** |

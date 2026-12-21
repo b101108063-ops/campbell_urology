@@ -38,7 +38,7 @@ description: "上泌尿道泌尿上皮癌（UTUC）的流行病學、復發模�
 | 中段輸尿管 | ~25% |
 | 近端輸尿管 | ~5% |
 
-此分布可能與**下游種植（downstream implantation）**現象有關。
+此分布可能與**下游種植（downstream implantation）** 現象有關。
 
 ### 預後影響因子
 

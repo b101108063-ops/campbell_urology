@@ -36,19 +36,19 @@ description: "Chapter 154 Pediatric Genitourinary Trauma"
 | **Grade 1** | 腎挫傷或包膜下血腫 |
 | **Grade 2** | 實質裂傷 <1 cm，無尿液外滲，所有碎片存活 |
 | **Grade 3** | 實質裂傷 >1 cm，無尿液外滲，包含節段性損傷導致失活組織 |
-| **Grade 4** | 裂傷延伸至集尿系統，含失活碎片；**破碎腎（shattered kidney）**及腎盂裂傷屬此級 |
+| **Grade 4** | 裂傷延伸至集尿系統，含失活碎片；**破碎腎（shattered kidney）** 及腎盂裂傷屬此級 |
 | **Grade 5** | 主腎血管損傷（主要腎血管裂傷或撕脫，導致無法控制之出血或主腎靜脈血栓） |
 
 > **臨床重點**
 > - 2011年 Buckley 與 McAninch 將「破碎腎」從 Grade 5 移至 Grade 4，解決文獻分級不一致的問題
-> - 血塊 >2.5 cm 且位於外側時，常需要**血管栓塞術（angiographic embolization）**止血
+> - 血塊 >2.5 cm 且位於外側時，常需要**血管栓塞術（angiographic embolization）** 止血
 > - 血塊位於內側時應懷疑主腎門損傷，可能導致急性血流動力學不穩定
 
 ---
 
 ## 超音波檢查（FAST）
 
-**創傷超音速焦點評估（FAST）**對腎創傷的特異性（specificity）達 95–100%，但靈敏度（sensitivity）變異極大（22–96%），高度依賴操作者經驗。
+**創傷超音速焦點評估（FAST）** 對腎創傷的特異性（specificity）達 95–100%，但靈敏度（sensitivity）變異極大（22–96%），高度依賴操作者經驗。
 
 ### 臨床應用策略
 

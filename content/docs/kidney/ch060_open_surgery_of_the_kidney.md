@@ -7,7 +7,7 @@ description: "Chapter 60 腎臟開放手術，包括各種手術切口入路（�
 
 ## 📖 導讀
 
-**腎臟開放手術**雖然在微創時代的適應症已大幅縮減，但在特定情境下仍是不可取代的手術方式。本章節系統整理各種**開放手術入路（open surgical approaches）**的適應症、患者擺位、標準器械與術前準備，強調**充足的手術暴露（adequate exposure）**為成功開放腎臟手術的核心原則。
+**腎臟開放手術**雖然在微創時代的適應症已大幅縮減，但在特定情境下仍是不可取代的手術方式。本章節系統整理各種**開放手術入路（open surgical approaches）** 的適應症、患者擺位、標準器械與術前準備，強調**充足的手術暴露（adequate exposure）** 為成功開放腎臟手術的核心原則。
 
 ---
 
@@ -64,7 +64,7 @@ description: "Chapter 60 腎臟開放手術，包括各種手術切口入路（�
 **患者擺位**：
 - **側臥位（lateral decubitus position）**
 - 手術床於**髂嵴（iliac crest）與肋緣（costal margin）之間**屈曲
-- **腎墊（kidney bar）**升高，增加肋骨與髂嵴間距
+- **腎墊（kidney bar）** 升高，增加肋骨與髂嵴間距
 
 > ⚠️ **注意事項**：需注意避免傷及先前已修復的對側腎臟。
 
@@ -80,7 +80,7 @@ description: "Chapter 60 腎臟開放手術，包括各種手術切口入路（�
 
 **優化暴露技巧**：
 - 切開胸腰筋膜後角，暴露**骶棘肌（sacrospinalis）**與**腰方肌（quadratus lumborum）**
-- 切斷**肋脊韌帶（costovertebral ligament）**可使第12肋向上牽開，改善上方暴露
+- 切斷**肋脊韌帶（costovertebral ligament）** 可使第12肋向上牽開，改善上方暴露
 
 ---
 
@@ -90,7 +90,7 @@ description: "Chapter 60 腎臟開放手術，包括各種手術切口入路（�
 
 **超越肋骨切口**（第11或第12肋上方）受到許多開放腎臟外科醫師的青睞：
 
-- **腹膜外（extraperitoneal）**、**胸膜外（extrapleural）**入路
+- **腹膜外（extraperitoneal）**、**胸膜外（extrapleural）** 入路
 - 術後併發症較少、恢復較快
 - 最大程度提供**後方暴露**
 - 傷口縫合相對簡單，比經肋骨切除之經肋切口（transcostal incision）微創
@@ -106,7 +106,7 @@ description: "Chapter 60 腎臟開放手術，包括各種手術切口入路（�
 ### 胸膜與橫膈處理
 
 - **胸膜**識別後可向上游離
-- **橫膈腳（crura of the diaphragm）**附著於下肋處可切斷
+- **橫膈腳（crura of the diaphragm）** 附著於下肋處可切斷
 - **腹膜**向內下方推開
 
 ---
@@ -140,7 +140,7 @@ description: "Chapter 60 腎臟開放手術，包括各種手術切口入路（�
 > - 老年患者
 > - **頸椎病變**患者
 > - **胸部創傷後胸壁不穩定**患者
-> - ** thoracic outlet syndrome**患者
+> - **thoracic outlet syndrome**患者
 
 **心血管影響**：胸骨受壓增加 → 縱隔受壓 → 冠狀动脉血流減少 → 靜脈壓上升
 **呼吸影響**：呼吸功增加 → 氣管內管可能移位 → 中心靜脈導管處靜脈空氣栓塞風險增加
@@ -161,7 +161,7 @@ description: "Chapter 60 腎臟開放手術，包括各種手術切口入路（�
 
 ### 技術要點
 
-1. 由**劍突（xiphoid process）**至**恥骨聯合（symphysis pubis）**行正中線皮膚切口
+1. 由**劍突（xiphoid process）** 至**恥骨聯合（symphysis pubis）** 行正中線皮膚切口
 2. 電刀切開皮下組織，尖刃切開**白線（linea alba）**
 3. 暴露**腹膜前脂肪（preperitoneal fat）**與**腹膜（peritoneum）**
 4. 抓起腹膜並切開，進入腹腔
@@ -172,8 +172,8 @@ description: "Chapter 60 腎臟開放手術，包括各種手術切口入路（�
 
 ### 右側腎臟手術
 
-- **肝臟（liver）**、**結腸（colon）**、**十二指腸（duodenum）**為重要解剖標誌
-- 必要時游離**肝臟右三角韌帶（right triangular ligament）**與**冠狀韌帶（coronary ligament）**，將肝右葉向內側及頭側翻轉，暴露**肝後下腔靜脈（retrohepatic IVC）**至橫膈
+- **肝臟（liver）**、**結腸（colon）**、**十二指腸（duodenum）** 為重要解剖標誌
+- 必要時游離**肝臟右三角韌帶（right triangular ligament）** 與**冠狀韌帶（coronary ligament）**，將肝右葉向內側及頭側翻轉，暴露**肝後下腔靜脈（retrohepatic IVC）** 至橫膈
 
 ### 左側腎臟手術
 
@@ -190,6 +190,6 @@ description: "Chapter 60 腎臟開放手術，包括各種手術切口入路（�
 2. **正確的患者擺位**：減少神經、血管、臟器損傷
 3. **選擇最適當之入路**：根據病變位置與患者條件量身定制
 4. **充足的暴露**：減少牽拉傷與手術難度
-5. ** Multidisciplinary 合作**：血管外科、肝膽外科、胰臟外科必要時聯合手術
+5. **Multidisciplinary 合作**：血管外科、肝膽外科、胰臟外科必要時聯合手術
 
 即使在微創泌尿外科高度發展的今日，開放腎臟手術仍是處理複雜案例的最後防線，泌尿科醫師必須扎實掌握各入路之解剖與技術要點。

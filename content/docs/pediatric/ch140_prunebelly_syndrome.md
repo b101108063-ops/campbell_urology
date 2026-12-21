@@ -15,15 +15,15 @@ description: "梅乾腹綜合症（Prune-Belly Syndrome/PBS）為罕見先天性
 
 ### 腹壁缺陷
 
-腹壁肌肉的發育不良為PBS最具代表性的表徵之一。嚴重程度從輕微的**肌肉張力不足（muscular hypoplasia）**到幾近完全缺如不等。腹壁鬆弛導致：
+腹壁肌肉的發育不良為PBS最具代表性的表徵之一。嚴重程度從輕微的**肌肉張力不足（muscular hypoplasia）** 到幾近完全缺如不等。腹壁鬆弛導致：
 - 腹部呈典型的「梅乾」樣外觀
 - **無法有效增加腹內壓**，影響排尿及呼吸功能
 
 ### 腎臟及集尿系統
 
-- **腎發育不良（renal dysplasia）**程度各異
+- **腎發育不良（renal dysplasia）** 程度各異
 - **集尿系統擴張**程度並不與腎發育不良程度成正比
-- **腎盞形態（calyceal morphology）**有時可維持正常，即使輸尿管及腎盂已嚴重擴張
+- **腎盞形態（calyceal morphology）** 有時可維持正常，即使輸尿管及腎盂已嚴重擴張
 - **非阻塞性水腎（nonobstructive hydronephrosis）**為常態；腎功能的主要威脅來自**腎感染**，而非阻塞
 
 > **臨床重點**
@@ -33,7 +33,7 @@ description: "梅乾腹綜合症（Prune-Belly Syndrome/PBS）為罕見先天性
 
 ### 輸尿管異常
 
-- 輸尿管呈**擴張、彎曲及冗長（dilated, tortuous, and redundant）**表現
+- 輸尿管呈**擴張、彎曲及冗長（dilated, tortuous, and redundant）** 表現
 - **遠端**通常比近端異常更顯著（但各段均可能出現嚴重擴張及狹窄）
 - 組織學發現：**平滑肌細胞減少**，**纖維結締組織增加**
 - **近端**平滑肌細胞通常較遠端保留更完整——此點對輸尿管重建手術至關重要
@@ -43,14 +43,14 @@ description: "梅乾腹綜合症（Prune-Belly Syndrome/PBS）為罕見先天性
 ### 膀胱功能
 
 - 膀胱容量通常**增大**
-- **逼尿肌（detrusor）**收縮力可能受損
+- **逼尿肌（detrusor）** 收縮力可能受損
 - 排尿方式可分為：
   - **平衡性排尿（balanced voiding）**：逼尿肌收縮足以克服出口阻力
   - **不平衡性排尿（unbalanced voiding）**：出口阻力過高，無法有效排空
 - 約50%的PBS患者可自發性排尿（壓力正常、流速正常、残餘尿量低）
 
 > **臨床重點**
-> - 術前評估應包括**尿動力學檢查（urodynamics）**以區分平衡與不平衡排尿
+> - 術前評估應包括**尿動力學檢查（urodynamics）** 以區分平衡與不平衡排尿
 > - 術後需定期追蹤，因為平衡性排尿可能隨時間惡化
 
 ---
@@ -90,8 +90,8 @@ description: "梅乾腹綜合症（Prune-Belly Syndrome/PBS）為罕見先天性
 
 ### 射精功能障礙
 
-- **輸精管（vas deferens）**及**精囊（seminal vesicles）**常呈發育不良，但亦可能擴張或增厚
-- **副睪（epididymis）**與睪丸連接可能不良
+- **輸精管（vas deferens）** 及**精囊（seminal vesicles）** 常呈發育不良，但亦可能擴張或增厚
+- **副睪（epididymis）** 與睪丸連接可能不良
 - 射精多為**逆行性（retrograde）**（因膀胱頸功能不全）
 
 ### 前尿道異常
@@ -131,7 +131,7 @@ description: "梅乾腹綜合症（Prune-Belly Syndrome/PBS）為罕見先天性
 
 ### 睪丸組織學
 
-- PBS睪丸的**精原細胞（germ cell）**數量在1歲前與同年齡對照組相似
+- PBS睪丸的**精原細胞（germ cell）** 數量在1歲前與同年齡對照組相似
 - **Ad型精原細胞（Ad spermatogonia）**及**Leydig細胞**數量與非PBS腹腔內睪丸相當
 - 環境因素（腹腔內環境）為影響日後**精子生成潜力**的主要因素
 - 另有研究報告胎兒PBS睪丸即有精原細胞減少及Leydig細胞增生的現象，提示可能有**內在睪丸異常**
@@ -201,4 +201,4 @@ description: "梅乾腹綜合症（Prune-Belly Syndrome/PBS）為罕見先天性
 
 - 發生率至少30%
 - 主要為**中腸旋轉不全（incomplete rotation of midgut）**，導致**腸繫膜寬大**
-- 可能與**臍腸繫膜殘餘（omphalomesenteric remnants）**有關
+- 可能與**臍腸繫膜殘餘（omphalomesenteric remnants）** 有關

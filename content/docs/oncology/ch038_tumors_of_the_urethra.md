@@ -42,7 +42,7 @@ description: "尿道腫瘤之手術治療、化學治療及多模式療法"
 
 ### 部分陰莖切除術（Partial Penectomy）
 
-**部分陰莖切除術保留2公分陰性邊緣**仍為浸潤**海綿體（corpus spongiosum）**且腫瘤限於陰莖遠端一半患者之傳統治療。優異之局部控制率已有文獻記載（Kaplan et al, 1967; Ray et al, 1977; Anderson and McAninch, 1984; Hopkins et al, 1984; Dinney et al, 1994; Gheiler et al, 1998）。
+**部分陰莖切除術保留2公分陰性邊緣**仍為浸潤**海綿體（corpus spongiosum）** 且腫瘤限於陰莖遠端一半患者之傳統治療。優異之局部控制率已有文獻記載（Kaplan et al, 1967; Ray et al, 1977; Anderson and McAninch, 1984; Hopkins et al, 1984; Dinney et al, 1994; Gheiler et al, 1998）。
 
 ### 全陰莖切除術（Total Penectomy）
 
@@ -50,14 +50,14 @@ description: "尿道腫瘤之手術治療、化學治療及多模式療法"
 
 > **臨床重點**
 > - 精確分期至關重要，以避免低估腫瘤之近端侵犯範圍
-> - 根治性陰莖切除術對於**球部尿道（bulbous urethra）**腫瘤並不充分
+> - 根治性陰莖切除術對於**球部尿道（bulbous urethra）** 腫瘤並不充分
 > - 術中冷凍切片病理確認陰性邊緣為標準做法
 
 ---
 
 ## 放射治療之角色
 
-部分早期前尿道病灶可考慮** primary radiation therapy**。但整體而言，放射治療主要保留用於：
+部分早期前尿道病灶可考慮 **primary radiation therapy**。但整體而言，放射治療主要保留用於：
 - 早期（前尿道）病灶之姑息治療
 - 輔助治療（術後）
 - 無法手術之晚期病患
@@ -70,7 +70,7 @@ description: "尿道腫瘤之手術治療、化學治療及多模式療法"
 
 #### M-VAC 化療方案
 
-**M-VAC**（Methotrexate, Vinblastine, Doxorubicin, Cisplatin）對**移形細胞癌（transitional cell carcinoma）**有療效，但對其他組織類型無效（Scher et al, 1988）。
+**M-VAC**（Methotrexate, Vinblastine, Doxorubicin, Cisplatin）對**移形細胞癌（transitional cell carcinoma）** 有療效，但對其他組織類型無效（Scher et al, 1988）。
 
 | 組織類型 | 建議化療方案 |
 |---|---|
@@ -150,9 +150,9 @@ Dinney等人（1994）報告8名轉移性尿道癌患者接受以Cisplatin為基
 ### 修復原則
 
 大範圍會陰部缺損（如全恥骨切除術後）：
-- **網膜（omentum）**動員覆蓋腸道
-- **腹直肌（rectus abdominis）**肌瓣可用於骨盆腔底懸吊
-- **肌皮瓣（myocutaneous flaps）**可用於大範圍全厚度會陰部缺損之閉合
+- **網膜（omentum）** 動員覆蓋腸道
+- **腹直肌（rectus abdominis）** 肌瓣可用於骨盆腔底懸吊
+- **肌皮瓣（myocutaneous flaps）** 可用於大範圍全厚度會陰部缺損之閉合
 
 > **臨床重點**
 > - 後尿道腫瘤單獨手術治療預後較差，多模式治療日益重要

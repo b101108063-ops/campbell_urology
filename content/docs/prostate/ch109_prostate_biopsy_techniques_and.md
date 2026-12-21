@@ -7,7 +7,7 @@ description: "Chapter 109 攝護腺切片技術、超聲波導引切片、經直
 
 ## 📖 導讀
 
-本章節系統性介紹**經直腸超聲波（Transrectal Ultrasonography, TRUS）**導引下**攝護腺切片（Prostate Biopsy）**的標準技術與影像學判讀。TRUS 已成為攝護腺切片、**近接治療（Brachytherapy）**、**冷凍治療（Cryotherapy）**及**高能聚焦超聲波（HIFU）**等微創治療不可或缺的影像導引工具。本章詳述 TRUS 探頭操作技巧、攝護腺體積計算公式，以及不同病理狀態的超聲波特徵。更重要的是，**PSA 篩檢**大幅改變了攝護腺癌的偵測模式，但也同時帶來**過度診斷（Overdiagnosis）**與**過度治療（Overtreatment）**的臨床難題。
+本章節系統性介紹**經直腸超聲波（Transrectal Ultrasonography, TRUS）** 導引下**攝護腺切片（Prostate Biopsy）** 的標準技術與影像學判讀。TRUS 已成為攝護腺切片、**近接治療（Brachytherapy）**、**冷凍治療（Cryotherapy）** 及**高能聚焦超聲波（HIFU）** 等微創治療不可或缺的影像導引工具。本章詳述 TRUS 探頭操作技巧、攝護腺體積計算公式，以及不同病理狀態的超聲波特徵。更重要的是，**PSA 篩檢**大幅改變了攝護腺癌的偵測模式，但也同時帶來**過度診斷（Overdiagnosis）** 與**過度治療（Overtreatment）** 的臨床難題。
 
 ---
 
@@ -17,8 +17,8 @@ description: "Chapter 109 攝護腺切片技術、超聲波導引切片、經直
 
 #### 橫切面成像（Transverse Imaging）
 
-將探頭往**頭側（cephalad）**方向推進：顯現攝護腺底部、**儲精囊（Seminal Vesicles, SVs）**及膀胱頸。
-將探頭往**尾側（caudal）**方向拉向肛門括約肌：顯現攝護腺尖端與近端尿道。
+將探頭往**頭側（cephalad）** 方向推進：顯現攝護腺底部、**儲精囊（Seminal Vesicles, SVs）** 及膀胱頸。
+將探頭往**尾側（caudal）** 方向拉向肛門括約肌：顯現攝護腺尖端與近端尿道。
 
 #### 縱切面成像（Sagittal Imaging）
 
@@ -27,9 +27,9 @@ description: "Chapter 109 攝護腺切片技術、超聲波導引切片、經直
 2. **傾斜探頭**：以肛門括約肌為支點，傾斜向下顯現右側，傾斜向上顯現左側
 
 > **臨床重點**
-> - 操作方式類似於**膀胱鏡（Cystoscope）**操作，可減少患者不適
+> - 操作方式類似於**膀胱鏡（Cystoscope）** 操作，可減少患者不適
 > - 標準區域解剖（Zonal Anatomy）在 TRUS 上**並不直接可見**
-> - 但**周邊區（Peripheral Zone, PZ）**通常可與**過渡區（Transition Zone, TZ）**區分，使切片可精確瞄準癌症好發之 PZ
+> - 但**周邊區（Peripheral Zone, PZ）** 通常可與**過渡區（Transition Zone, TZ）** 區分，使切片可精確瞄準癌症好發之 PZ
 
 ---
 
@@ -91,7 +91,7 @@ description: "Chapter 109 攝護腺切片技術、超聲波導引切片、經直
 
 ### PSA 篩檢與切片時機
 
-傳統上，當血清 PSA > 4.0 ng/mL 即建議切片。然而，**攝護腺癌預防試驗（PCPT）**顯示：
+傳統上，當血清 PSA > 4.0 ng/mL 即建議切片。然而，**攝護腺癌預防試驗（PCPT）** 顯示：
 - **沒有任何 PSA 閾值可完全排除攝護腺癌**
 - PSA ≤ 4.0 ng/mL 的男性中，**15%** 仍被診斷為攝護腺癌
 - 其中近 **15%** 的 **Gleason 分數 ≥ 7**
@@ -149,5 +149,5 @@ description: "Chapter 109 攝護腺切片技術、超聲波導引切片、經直
 
 - **正常術後 TRUS**：膀胱頸平滑向尿道收窄
 - 靜脈化療後局部復發偵測：75-95% 為低迴音性病灶
-- **彩色都卜勒（Color Doppler）**可提高復發偵測敏感度
+- **彩色都卜勒（Color Doppler）** 可提高復發偵測敏感度
 - PSA 復發且無可觸摸結節時，吻合處切片常無助益；但若 TRUS 見到異常，即使 DRE 正常仍可確診復發

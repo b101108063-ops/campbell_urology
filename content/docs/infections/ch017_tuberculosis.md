@@ -150,7 +150,7 @@ description: "泌尿生殖道結核桿菌（Tuberculosis, TB）及寄生蟲感�
 | **抗酸染色（AFB stain）** | 快速但敏感性低 |
 | **分枝桿菌培養** | 金標準；可進行藥物敏感性試驗（DST）；需 2-8 週 |
 | **NAATs / PCR** | 快速確認；GeneXpert MTB/RIF 可同時檢測 rifampicin 抗藥性 |
-| **組織病理學** | 顯示**乾酪樣肉芽腫（caseating granulomas）**可支持診斷 |
+| **組織病理學** | 顯示**乾酪樣肉芽腫（caseating granulomas）** 可支持診斷 |
 
 > **臨床重點**：在已開發國家，GU TB 診斷的首要目標是分離 MTBC 進行藥物敏感性試驗；組織學發現乾酪樣肉芽腫在培養陰性時可支持診斷。
 

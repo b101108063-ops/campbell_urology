@@ -7,7 +7,7 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 
 ## 📖 導讀
 
-本章節聚焦於**骨盆底肌肉系統（Pelvic Floor Muscles, PFM）**的解剖構造，特別是其對**尿失禁（Urinary Incontinence, UI）**與**骨盆器官脫垂（Pelvic Organ Prolapse, POP）**的致病角色。臨床上精確掌握**提肛肌（Levator Ani）**的各組成、**骨盆底筋膜（Pelvic Fascia）**的附著點，以及**神經血管走向**，是執行微創骨盆手術與尿路懸吊術（Urethral Sling）的解剖基礎。
+本章節聚焦於**骨盆底肌肉系統（Pelvic Floor Muscles, PFM）** 的解剖構造，特別是其對**尿失禁（Urinary Incontinence, UI）** 與**骨盆器官脫垂（Pelvic Organ Prolapse, POP）** 的致病角色。臨床上精確掌握**提肛肌（Levator Ani）** 的各組成、**骨盆底筋膜（Pelvic Fascia）** 的附著點，以及**神經血管走向**，是執行微創骨盆手術與尿路懸吊術（Urethral Sling）的解剖基礎。
 
 ---
 
@@ -25,9 +25,9 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 | **坐尾肌（Ischiococcygeus／Coccygeus）** | 坐骨棘 | 尾骨、骶骨 | 骨盆底後緣 |
 
 > **臨床重點**
-> - **恥骨陰道肌（Pubovaginalis）**為恥尾肌的細分，繞行陰道兩側，是**陰道吊帶手術（Mid-urethral Sling）**的目標肌肉
-> - **提肛肌裂孔（Levator Hiatus）**是尿道、陰道、直腸共同的出口，其張力減弱直接導致 POP
-> - **提肛肌板（Levator Plate）**由中線融合的肌肉群形成，提供內臟「擱架式」支撐；肌肉退化使板層下垂，裂孔開大
+> - **恥骨陰道肌（Pubovaginalis）** 為恥尾肌的細分，繞行陰道兩側，是**陰道吊帶手術（Mid-urethral Sling）** 的目標肌肉
+> - **提肛肌裂孔（Levator Hiatus）** 是尿道、陰道、直腸共同的出口，其張力減弱直接導致 POP
+> - **提肛肌板（Levator Plate）** 由中線融合的肌肉群形成，提供內臟「擱架式」支撐；肌肉退化使板層下垂，裂孔開大
 
 ### 肌肉張力與內臟支撐
 
@@ -37,7 +37,7 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 3. 被動控制尿糞禁制
 
 > **臨床重點**
-> - 肌肉或神經損傷導致張力喪失，使**泌尿生殖裂孔（Urogenital Hiatus）**鬆弛、提肛肌板水平方向改變，進而誘發 UI 與 POP
+> - 肌肉或神經損傷導致張力喪失，使**泌尿生殖裂孔（Urogenital Hiatus）** 鬆弛、提肛肌板水平方向改變，進而誘發 UI 與 POP
 
 ---
 
@@ -45,7 +45,7 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 
 ### Douglas 窩（Rectouterine Pouch）
 
-由**直腸陰道皺褶（Rectovaginal Fold）**形成的腹膜陷窩，界線如下：
+由**直腸陰道皺褶（Rectovaginal Fold）** 形成的腹膜陷窩，界線如下：
 - 前界：，子宮後壁、陰道後穹窿
 - 後界：直腸
 - 兩側：骶骨陰道韌帶
@@ -96,7 +96,7 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 
 > **臨床重點**
 > - **膀胱叢**引流至髂内靜脉；術中損傷可致難控出血
-> - **陰部內靜脉（Internal Pudendal Vein）**直接注入髂内靜脉，收集對應动脉供應結構的靜脈血
+> - **陰部內靜脉（Internal Pudendal Vein）** 直接注入髂内靜脉，收集對應动脉供應結構的靜脈血
 
 ---
 
@@ -113,17 +113,17 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 行程特殊，是所有骨盆手術中**最易受損的神經之一**：
 
 1. 穿經**坐骨大切跡**離開骨盆
-2. 繞行**骶棘韌帶（Sacrospinous Ligament）**附着點附近
+2. 繞行**骶棘韌帶（Sacrospinous Ligament）** 附着點附近
 3. 進入**Alcock 管（Lesser Sciatic Foramen）**
 4. 分三支：**肛門下神經（Inferior Rectal N.）**、**會陰神經（Perineal N.）**、**陰蒂背神經（Dorsal N. of Clitoris）**
 
 > **臨床重點**
-> - **骶棘韌帶懸吊術（Sacrospinous Ligament Culdosuspension）**時，陰部神經在坐骨棘附近最易受傷
+> - **骶棘韌帶懸吊術（Sacrospinous Ligament Culdosuspension）** 時，陰部神經在坐骨棘附近最易受傷
 > - **會陰神經**分支支配骨盆底肌肉（提肛肌、外肛門括約肌），損傷直接導致 UI
 
 ### 上腹下叢（Superior Hypogastric Plexus）
 
-- 位置：**主動脈分叉處（L5）**下方
+- 位置：**主動脈分叉處（L5）** 下方
 - 分支：左、右**腹下神經（Hypogastric N.）**，會合**盆臟神經（Pelvic Splanchnic N.）**
 - 功能：**膀胱逼尿肌（Detrusor）**與**內括約肌**的神經支配主體
 

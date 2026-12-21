@@ -60,7 +60,7 @@ description: "Chapter 65 Pathophysiology, Evaluation, and Medical Management of 
 
 ## 腎上腺髓質功能
 
-腎上腺髓質並非典型內分泌器官，而是**神經內分泌（neurocrine）**器官。其分泌的兒茶酚胺（catecholamines，包括腎上腺素與正腎上腺素）由chromaffin cells（嗜鉻細胞）產生，受交感神經節前纖維直接支配。
+腎上腺髓質並非典型內分泌器官，而是**神經內分泌（neurocrine）** 器官。其分泌的兒茶酚胺（catecholamines，包括腎上腺素與正腎上腺素）由chromaffin cells（嗜鉻細胞）產生，受交感神經節前纖維直接支配。
 
 ---
 

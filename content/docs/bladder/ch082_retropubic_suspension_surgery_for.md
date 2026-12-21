@@ -7,7 +7,7 @@ description: "恥骨後懸吊手術（Retropubic Suspension）為治療應力性
 
 ## 📖 導讀
 
-**應力性尿失禁（Stress Urinary Incontinence, SUI）**為女性常見之泌尿婦科問題，當保守治療無效時，手術治療為重要選項。**恥骨後懸吊手術（Retropubic Suspension）**為經恥骨後徑路將陰道前壁或膀胱頸懸吊至骨盆邊緣之各種術式總稱。本章探討不同術式之設計原理、懸吊張力配置與尿道抬高程度之差異，並分析影響手術成功率之關鍵預後因子。
+**應力性尿失禁（Stress Urinary Incontinence, SUI）** 為女性常見之泌尿婦科問題，當保守治療無效時，手術治療為重要選項。**恥骨後懸吊手術（Retropubic Suspension）** 為經恥骨後徑路將陰道前壁或膀胱頸懸吊至骨盆邊緣之各種術式總稱。本章探討不同術式之設計原理、懸吊張力配置與尿道抬高程度之差異，並分析影響手術成功率之關鍵預後因子。
 
 ---
 
@@ -69,7 +69,7 @@ description: "恥骨後懸吊手術（Retropubic Suspension）為治療應力性
 ### 腹脛鏡恥骨後懸吊術（Laparoscopic Retropubic Colposuspension）
 
 - 1990 年代初期引入，以微創方式執行 Burch 懸吊術
-- 可分為**經腹膜（transperitoneal）**與**腹膜外（extraperitoneal）**兩種入路
+- 可分為**經腹膜（transperitoneal）** 與**腹膜外（extraperitoneal）** 兩種入路
 - 技術變異包括：縫線數量與種類、固定位置、是否使用網片或縫合器
 
 > **臨床重點**
@@ -87,7 +87,7 @@ description: "恥骨後懸吊手術（Retropubic Suspension）為治療應力性
 
 ### 內在括約肌缺陷對預後之影響
 
-目前文獻對 ISD 之定義與臨床意義尚無共識。**低漏點壓力（LPP < 60 cm H₂O）**作為 ISD 診斷標準之臨床實用性仍有爭議。
+目前文獻對 ISD 之定義與臨床意義尚無共識。**低漏點壓力（LPP < 60 cm H₂O）** 作為 ISD 診斷標準之臨床實用性仍有爭議。
 
 > **臨床重點**
 > - 大多數 SUI 女性皆有一定程度之 ISD，單純以 ISD 存在與否來排除手術治療並不適當。

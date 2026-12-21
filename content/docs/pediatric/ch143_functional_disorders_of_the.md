@@ -23,8 +23,8 @@ description: "兒童下泌尿道功能障礙（LUTD）的診斷與治療，包�
 
 ### 與泌尿道感染的關聯
 
-- **泌尿道感染（UTI）**與LUTD有明確關聯
-- **尿液滯留（urinary stasis）**是主要危險因子
+- **泌尿道感染（UTI）** 與LUTD有明確關聯
+- **尿液滯留（urinary stasis）** 是主要危險因子
 - 功能障礙導致膀胱排空不完全，增加感染風險
 
 ### 與膀胱輸尿管逆流（VUR）的關聯
@@ -43,7 +43,7 @@ description: "兒童下泌尿道功能障礙（LUTD）的診斷與治療，包�
 
 ### 膀胱過動症（OAB）
 
-- **逼尿肌過度活躍（detrusor overactivity, DO）**為核心機制
+- **逼尿肌過度活躍（detrusor overactivity, DO）** 為核心機制
 - 逼尿肌在膀胱充盈期出現非自主性收縮
 - 臨床表現：尿急（urgency）、頻尿（frequency）、急迫性尿失禁（urge incontinence）
 
@@ -71,7 +71,7 @@ description: "兒童下泌尿道功能障礙（LUTD）的診斷與治療，包�
 
 ### 定義
 
-**BBD**指腸道功能障礙與膀胱功能障礙同時存在的臨床狀態，為**Koff等人（1998）**所提出的「**功能障礙性排泄綜合症（Dysfunctional Elimination Syndrome）**」的核心概念。
+**BBD**指腸道功能障礙與膀胱功能障礙同時存在的臨床狀態，為**Koff等人（1998）** 所提出的「**功能障礙性排泄綜合症（Dysfunctional Elimination Syndrome）**」的核心概念。
 
 ### 流行病學
 
@@ -127,7 +127,7 @@ description: "兒童下泌尿道功能障礙（LUTD）的診斷與治療，包�
 
 - **未經治療的精神共病症**會顯著**干擾LUTD治療成效**
 - ADHD兒童因注意力及衝動控制問題，LUTD治療服藥及行為療法遵從性差
-- **生活壓力事件（stressful life events）**與較高的LUTS評分顯著相關
+- **生活壓力事件（stressful life events）** 與較高的LUTS評分顯著相關
 
 > **臨床重點**
 > - 建議在LUTD評估時常規進行精神共病症篩檢

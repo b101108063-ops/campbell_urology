@@ -15,7 +15,7 @@ description: "Chapter 153 Urologic Considerations in Pediatric Renal Transplanta
 
 ### 病理生理學
 
-末期腎病孩童最常見的膀胱異常為**低容量、高張力（hypertonic）膀胱**，合併**順應性不良（poor compliance）**。此類膀胱在無出口阻塞的情況下仍會對腎臟造成危害，即使沒有**膀胱輸尿管逆流（VUR）**也可能因高儲存壓力而損害移植腎。
+末期腎病孩童最常見的膀胱異常為**低容量、高張力（hypertonic）膀胱**，合併**順應性不良（poor compliance）**。此類膀胱在無出口阻塞的情況下仍會對腎臟造成危害，即使沒有**膀胱輸尿管逆流（VUR）** 也可能因高儲存壓力而損害移植腎。
 
 > **臨床重點**
 > - **高張力膀胱**是最危險的動態模式，即使無逆流也會造成腎臟出口阻塞
@@ -24,7 +24,7 @@ description: "Chapter 153 Urologic Considerations in Pediatric Renal Transplanta
 
 ### 藥物治療
 
-**抗膽鹼藥物（Anticholinergics）**為第一線治療，以漸進式劑量調整，並監測導尿量、漏尿情況及**腎盂積水（hydronephrosis）**的變化。**尿動力學檢查（Urodynamic evaluation）**可精確評估療效。
+**抗膽鹼藥物（Anticholinergics）** 為第一線治療，以漸進式劑量調整，並監測導尿量、漏尿情況及**腎盂積水（hydronephrosis）** 的變化。**尿動力學檢查（Urodynamic evaluation）** 可精確評估療效。
 
 ### 間歇性導尿（CIC）的角色
 
@@ -38,7 +38,7 @@ description: "Chapter 153 Urologic Considerations in Pediatric Renal Transplanta
 
 ### 定義與成因
 
-長期無排尿或無功能之膀胱，常見於未持續追蹤的**神經性膀胱（neurogenic bladder）**或**後尿道瓣膜（posterior urethral valves）**患者。
+長期無排尿或無功能之膀胱，常見於未持續追蹤的**神經性膀胱（neurogenic bladder）** 或**後尿道瓣膜（posterior urethral valves）** 患者。
 
 ### 膀胱cycling 復健方案
 
@@ -72,7 +72,7 @@ description: "Chapter 153 Urologic Considerations in Pediatric Renal Transplanta
 > **臨床重點**
 > - 沒有證據顯示膀胱擴大術會增加移植失敗的風險
 > - 術前積極內科治療失敗後，才考慮腸道膀胱擴大術
-> - **輸尿管膀胱擴大術（ureterocystoplasty）**可考慮用於有擴張輸尿管的個案，但文獻結果不一致
+> - **輸尿管膀胱擴大術（ureterocystoplasty）** 可考慮用於有擴張輸尿管的個案，但文獻結果不一致
 
 ---
 
@@ -90,7 +90,7 @@ description: "Chapter 153 Urologic Considerations in Pediatric Renal Transplanta
 
 ### 感染預防策略
 
-免疫抑制狀態下的**泌尿道感染（UTI）**對移植腎危害極大。主動預防的適應症包括：
+免疫抑制狀態下的**泌尿道感染（UTI）** 對移植腎危害極大。主動預防的適應症包括：
 - 高grade逆流
 - 持續性**腎盂積水**（有或無逆流）
 - 需長期間歇性導尿的患者（常有**菌尿 colonization**）
@@ -103,7 +103,7 @@ description: "Chapter 153 Urologic Considerations in Pediatric Renal Transplanta
 
 - 主要泌尿重建手術應在預定移植前完成
 - 腹膜透析患者接受腹腔內手術時，需暫時轉換為**血液透析**
-- **膀胱擴大術**或**可控式導尿口（continent catheterizable stoma）**的規劃應一併考量
+- **膀胱擴大術**或**可控式導尿口（continent catheterizable stoma）** 的規劃應一併考量
 
 ### 膀胱是否需要可控式導尿口的判定
 

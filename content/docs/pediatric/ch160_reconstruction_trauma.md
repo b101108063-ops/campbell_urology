@@ -37,7 +37,7 @@ section: "pediatric"
 |---|---|
 | **先前手術失敗** | 多次修補失敗者，局部組織不足，需使用**游離黏膜移植（free mucosal graft）**或**組織工程材料** |
 | **複雜型尿道下裂** | 陰囊型、會陰型可能需要**分階段手術（staged repair）** |
-| **組織不足** | **口腔黏膜（buccal mucosa）**或**舌黏膜（tongue mucosa）**移植 |
+| **組織不足** | **口腔黏膜（buccal mucosa）** 或**舌黏膜（tongue mucosa）** 移植 |
 
 ### 1.3 腎臟手術
 
@@ -59,7 +59,7 @@ section: "pediatric"
 
 ### 2.1 輸尿管狹窄重建
 
-**輸尿管狹窄（Ureteral stricture）**可因創傷、結石手術、發炎或缺血導致。
+**輸尿管狹窄（Ureteral stricture）** 可因創傷、結石手術、發炎或缺血導致。
 
 | 狹窄位置/長度 | 推薦重建方式 |
 |---|---|

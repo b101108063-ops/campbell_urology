@@ -7,7 +7,7 @@ description: "Chapter 56 良性腎臟腫瘤，包括腎囊腫（腎囊泡疾病�
 
 ## 📖 導讀
 
-**良性腎臟腫瘤**涵蓋一大類從常見的**腎囊腫（renal cyst）**到罕見的**腎胚胎瘤（metanephric adenoma）**的病變。雖然多數為偶然發現（incidental finding），但正確區分良性與惡性病灶對於臨床決策至關重要。本章節系統整理**腎囊泡疾病（cystic renal disease）**、**乳頭狀腺瘤（papillary adenoma）**、**腎胚胎瘤**及**嗜酸細胞瘤（oncocytoma）**的診斷與治療原則。
+**良性腎臟腫瘤**涵蓋一大類從常見的**腎囊腫（renal cyst）** 到罕見的**腎胚胎瘤（metanephric adenoma）** 的病變。雖然多數為偶然發現（incidental finding），但正確區分良性與惡性病灶對於臨床決策至關重要。本章節系統整理**腎囊泡疾病（cystic renal disease）**、**乳頭狀腺瘤（papillary adenoma）**、**腎胚胎瘤**及**嗜酸細胞瘤（oncocytoma）** 的診斷與治療原則。
 
 ---
 
@@ -15,7 +15,7 @@ description: "Chapter 56 良性腎臟腫瘤，包括腎囊腫（腎囊泡疾病�
 
 ### 流行病學
 
-**腎囊腫**是臨床上最常見的良性腎臟病灶，占所有**無症狀腎臟腫塊（asymptomatic renal mass）**的 **70% 以上**。其發生與以下風險因子密切相關：
+**腎囊腫**是臨床上最常見的良性腎臟病灶，占所有**無症狀腎臟腫塊（asymptomatic renal mass）** 的 **70% 以上**。其發生與以下風險因子密切相關：
 
 - **年齡增加**
 - **男性**
@@ -127,7 +127,7 @@ description: "Chapter 56 良性腎臟腫瘤，包括腎囊腫（腎囊泡疾病�
 ### 臨床管理
 
 - **大多數無症狀**，因腫瘤較小（<1 cm）影像學無法偵測
-- **主要發生於老年男性**，與**後天腎囊泡病（ARCD）**有顯著關聯
+- **主要發生於老年男性**，與**後天腎囊泡病（ARCD）** 有顯著關聯
 - 直徑 ≥1 cm 者，建議考慮手術切除或積極追蹤
 
 ---
@@ -172,7 +172,7 @@ description: "Chapter 56 良性腎臟腫瘤，包括腎囊腫（腎囊泡疾病�
 - 部分病例顯示**第7與第17染色體獲得（gain）**，與乳頭狀 RCC 相似
 - Szponar 等人（2010）array CGH 研究：6 例均無 DNA 拷貝數變化
 - Pan 與 Epstein（2010）：9 例中 5 例有**第19染色體獲得**
-- Arroyo 等人（2001）認為腎胚胎瘤與**腎源性間質腫瘤（metanephric stromal tumor）**、**腎源性腺纖維瘤（metanephric adenofibroma）**及 **Wilms 瘤**構成同一系列腫瘤
+- Arroyo 等人（2001）認為腎胚胎瘤與**腎源性間質腫瘤（metanephric stromal tumor）**、**腎源性腺纖維瘤（metanephric adenofibroma）** 及 **Wilms 瘤**構成同一系列腫瘤
 
 ---
 
@@ -180,13 +180,13 @@ description: "Chapter 56 良性腎臟腫瘤，包括腎囊腫（腎囊泡疾病�
 
 ### 流行病學
 
-**嗜酸細胞瘤**約占所有腎臟腫瘤的 **3-7%**，多為**單一性（solitary）**、**單側（unilateral）**生長，男女發病率相近（少數研究顯示男性略多）。
+**嗜酸細胞瘤**約占所有腎臟腫瘤的 **3-7%**，多為**單一性（solitary）**、**單側（unilateral）** 生長，男女發病率相近（少數研究顯示男性略多）。
 
 ### 病理學
 
-- 大體外觀：呈現特徵性**棕褐色（mahogany brown）**外觀，界線清楚，**無出血或壞死**區域
+- 大體外觀：呈現特徵性**棕褐色（mahogany brown）** 外觀，界線清楚，**無出血或壞死**區域
 - 組織學：由富含嗜酸性（eosinophilic）、粒線體密集的細胞組成
-- 排列方式：可呈**瀰漫性（diffuse）**、**腺泡狀（acinar）**、**管狀（tubular）**或**乳頭狀（papillary）**生長模式
+- 排列方式：可呈**瀰漫性（diffuse）**、**腺泡狀（acinar）**、**管狀（tubular）** 或**乳頭狀（papillary）** 生長模式
 
 ### 細胞遺傳學
 
