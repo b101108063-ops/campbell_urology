@@ -1,22 +1,17 @@
+{{ define "tools" }}{{ if .File }}{{ if partialCached "current.html" . .RelPermalink }}<button type="button" id="toc-btn" aria-expanded="false" aria-controls="toc">目錄</button>{{ end }}{{ end }}{{ end }}
+{{ define "title" }}{{ $t := .Title }}{{ if .File }}{{ with partialCached "current.html" . .RelPermalink }}{{ $t = .m.title }}{{ end }}{{ end }}{{ $t }} | {{ (partial "book-data.html" .).title }}{{ end }}
 {{ define "main" }}
-<section style="max-width:900px;margin:0 auto;padding:2rem 1rem;">
-  <h1 style="font-size:1.8em;border:none;margin-bottom:0.3em;">{{ .Title }}</h1>
-  {{ if .Params.description }}<p style="color:#64748b;font-size:0.95em;margin-bottom:1.5em;">{{ .Params.description }}</p>{{ end }}
-  {{ .Content }}
-
-  <div style="display:grid;gap:8px;margin-top:1em;">
-    {{ range .Pages.ByWeight }}
-    {{ $ch := .Weight }}
-    {{ $title := .Title }}
-    {{ $topic := $title }}
-    {{ if hasPrefix $title (printf "Chapter %d " $ch) }}
-      {{ $topic = substr $title (add (len (printf "Chapter %d " $ch)) 0) }}
-    {{ end }}
-    <a href="{{ .Permalink }}" style="display:flex;align-items:center;padding:12px 16px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;text-decoration:none;color:#1e293b;transition:all 0.2s;" onmouseover="this.style.borderColor='#60a5fa';this.style.background='#f0f9ff';this.style.transform='translateX(4px)'" onmouseout="this.style.borderColor='#e2e8f0';this.style.background='#f8fafc';this.style.transform='translateX(0)'">
-      <span style="background:#dbeafe;color:#1d4ed8;border-radius:6px;padding:3px 8px;font-size:0.8em;font-weight:700;margin-right:14px;min-width:42px;text-align:center;white-space:nowrap;">CH{{ $ch }}</span>
-      <span style="font-size:0.97em;line-height:1.4;">{{ $topic }}</span>
-    </a>
-    {{ end }}
-  </div>
-</section>
+{{ $cur := false }}{{ $key := "" }}{{ if .File }}{{ $cur = partialCached "current.html" . .RelPermalink }}{{ $key = strings.TrimSuffix "/" .File.Dir }}{{ end }}
+{{ if $cur }}{{ partial "chapter.html" (dict "page" . "cur" $cur) }}
+{{ else }}
+<main id="main" class="home">
+  <h1>{{ .Title }}</h1>
+  {{ if in (slice "taxonomy" "term") .Kind }}<ul class="plain-list">{{ range .Pages }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+  {{ else }}
+  {{ $hit := false }}{{ range (partialCached "book.html" site "book").groups }}{{ if and $key (eq .key $key) }}{{ $hit = true }}{{ end }}{{ end }}
+  {{ partial "chapters.html" (dict "only" (cond $hit $key "")) }}
+  {{ end }}
+</main>
 {{ end }}
+{{ end }}
+{{ define "scripts" }}{{ if .File }}{{ if partialCached "current.html" . .RelPermalink }}{{ partial "toc-js.html" . }}{{ end }}{{ end }}{{ end }}
