@@ -1,0 +1,14 @@
+# 網站設定：書名、首頁分組（只供瀏覽）。新增的章節會自動列入；沒對到分組的會列在「其他」。
+title: Campbell 泌尿科學
+sub: Campbell-Walsh Urology 繁體中文讀書筆記
+hint: 搜尋疾病、手術或藥名
+example: BPH alpha-blocker
+order: num
+groups:
+- {name: 一般原則, key: docs/general}
+- {name: 感染與發炎, key: docs/infections}
+- {name: 腫瘤與男性生殖, key: docs/oncology}
+- {name: 腎臟, key: docs/kidney}
+- {name: 膀胱, key: docs/bladder}
+- {name: 攝護腺, key: docs/prostate}
+- {name: 小兒泌尿, key: docs/pediatric}
