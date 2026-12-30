@@ -64,7 +64,7 @@ description: "攝護腺癌診斷（Prostate Cancer Diagnosis）—涵蓋 PSA 系
 $$\phi = \frac{[-2]\text{proPSA}}{\text{fPSA}} \times \sqrt{\text{tPSA}}$$
 
 - FDA 核准的組合檢測
-- 在 PSA 2–10 ng/mL 區間，Phi 偵測攝護腺癌及高分级癌症的準確率**優於** tPSA 或 %fPSA
+- 在 PSA 2–10 ng/mL 區間，Phi 偵測攝護腺癌及高分級癌症的準確率**優於** tPSA 或 %fPSA
 
 ### PSA 同源異構體（Isoforms）
 
@@ -77,7 +77,7 @@ $$\phi = \frac{[-2]\text{proPSA}}{\text{fPSA}} \times \sqrt{\text{tPSA}}$$
 ### human kallikrein 2（hK2）
 
 - 與 PSA 同源的絲氨酸蛋白酶
-- 表達量與**肿瘤分级及體積**正相關
+- 表達量與**腫瘤分級及體積**正相關
 - hK2/fPSA 比值在部分研究顯示可改進癌症偵測，但結果不一致
 
 ### 尿液生物標記
@@ -118,7 +118,7 @@ $$\phi = \frac{[-2]\text{proPSA}}{\text{fPSA}} \times \sqrt{\text{tPSA}}$$
 
 ## 📌 切片觸發時機的臨床考量
 
-> **「是否切片」的決定應综合以下因素**：
+> **「是否切片」的決定應綜合以下因素**：
 > - PSA 數值與其趨勢（時間變化）
 > - %fPSA、Phi、PSAD 等輔助指標
 > - DRE 結果（是否有可疑結節）
@@ -126,4 +126,4 @@ $$\phi = \frac{[-2]\text{proPSA}}{\text{fPSA}} \times \sqrt{\text{tPSA}}$$
 > - 年齡與整體健康狀況
 > - 家族史（尤其 BRCA1/2 攜帶者）
 
-**PSA 閾值 4 ng/mL 的歷史背景**：為 FDA 1994 年核准篩檢時設定，但此閾值並非最佳平衡靈敏度與特異性的唯一標準。临床实践中医師应根据个别患者情况调整建议切片的 PSA 阈值。
+**PSA 閾值 4 ng/mL 的歷史背景**：為 FDA 1994 年核准篩檢時設定，但此閾值並非最佳平衡靈敏度與特異性的唯一標準。臨床實踐中醫師應根据個別患者情況調整建議切片的 PSA 閾值。

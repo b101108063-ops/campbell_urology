@@ -26,7 +26,7 @@ section: "pediatric"
 
 **診斷**：
 - **身體檢查**：外生殖器正常，陰道短淺或缺如
-- **超音超**：確認無子宫或子宫發育不良
+- **超音波**：確認無子宮或子宮發育不良
 - **MRI**：詳細評估骨盆腔結構
 
 **治療**：
@@ -44,14 +44,14 @@ section: "pediatric"
 | 分類（VFAC分類） | 類型 | 說明 |
 |---|---|---|
 | **Class I** | 子宮發育不全（Agenesis/hypoplasia） | 子宮缺如或極小 |
-| **Class II** | 單角子宫（Unicornuate uterus） | 一側 Müllerian duct 發育不全 |
-| **Class III** | 雙角子宫（Bicornuate uterus） | 子宮底部凹陷 >1 cm |
-| **Class IV** | 隔膜子宫（Septate uterus） | 子宮內有縱隔，由纖維或肌肉組成 |
-| **Class V** | 雙子宫（Didelphys uterus） | 雙側 Müllerian duct 完全未融合 |
+| **Class II** | 單角子宮（Unicornuate uterus） | 一側 Müllerian duct 發育不全 |
+| **Class III** | 雙角子宮（Bicornuate uterus） | 子宮底部凹陷 >1 cm |
+| **Class IV** | 隔膜子宮（Septate uterus） | 子宮內有縱隔，由纖維或肌肉組成 |
+| **Class V** | 雙子宮（Didelphys uterus） | 雙側 Müllerian duct 完全未融合 |
 
 **臨床意義**：
-- **生育影響**：隔膜子宫（Class IV）流產率最高，可考慮手術切除縱隔（metroplasty）
-- **雙角子宫（Class III）**：孕期流產率升高，但手術修復仍有爭議
+- **生育影響**：隔膜子宮（Class IV）流產率最高，可考慮手術切除縱隔（metroplasty）
+- **雙角子宮（Class III）**：孕期流產率升高，但手術修復仍有爭議
 
 ---
 
@@ -75,7 +75,7 @@ section: "pediatric"
 
 **診斷**：
 - 身體檢查（陰道短淺或見盲端）
-- 超音超（陰道近端積血）
+- 超音波（陰道近端積血）
 - MRI（確認隔膜位置與厚度）
 
 **治療**：
@@ -86,7 +86,7 @@ section: "pediatric"
 
 | 項目 | 說明 |
 |---|---|
-| **病因** | 常與雙子宫（didelphys）或雙角子宫（bicornuate）共存 |
+| **病因** | 常與雙子宮（didelphys）或雙角子宮（bicornuate）共存 |
 | **臨床表現** | 通常無症狀，可能導致性交困難或衛生棉使用不便 |
 | **治療** | 無症狀者不需治療；有症狀者可手術切除隔膜 |
 
@@ -107,12 +107,12 @@ section: "pediatric"
 |---|---|
 | 藍紫色陰道膨出（blue dome cyst） | 經血積聚於陰道內 |
 | 陰道積血（hematocolpos） | 陰道內充滿陳舊性血液 |
-| 子宮積血（hematometra） | 血液逆流至子宫 |
+| 子宮積血（hematometra） | 血液逆流至子宮 |
 | 腹痛、便秘 | 骨盆腔腫塊壓迫 |
 
 **診斷**：
 - 身體檢查（見藍紫色處女膜膨出）
-- 超音超（確認陰道、子宮積血，排除其他異常）
+- 超音波（確認陰道、子宮積血，排除其他異常）
 
 **治療**：
 - **手術切開（hymenotomy）**：十字切開或環形切除處女膜組織

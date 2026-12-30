@@ -73,7 +73,7 @@ Shimada 分級系統可獨立預測預後（Shimada et al, 1984）。
 
 > **臨床重點**
 > - **Opsoclonus-myoclonus** 雖然 oncologic 預後佳，但 70–80% 的孩童會有長期神經功能損傷，包括學習障礙及發育遲緩
-> - ACTH 或類固醇為主要治療，可选 IVIG 或 cyclophosphamide
+> - ACTH 或類固醇為主要治療，可選 IVIG 或 cyclophosphamide
 
 ---
 
