@@ -77,7 +77,7 @@ description: "實證醫學原則與泌尿科結果研究"
 
 ### 美國泌尿科疾病資料庫（Urologic Diseases in America）
 
-由 **NIDDK** 資助的「Urologic Diseases in America」計畫，系统性記錄：
+由 **NIDDK** 資助的「Urologic Diseases in America」計畫，系統性記錄：
 
 - 資源使用趨勢
 - 照護模式

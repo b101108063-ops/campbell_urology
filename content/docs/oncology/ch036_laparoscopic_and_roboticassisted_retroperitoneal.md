@@ -39,7 +39,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 | **理論基礎** | 認為主血管後方不存在孤立性陽性淋巴結 |
 | **批評** | 繪圖研究顯示淋巴結轉移具有多灶性與對側性（Ray et al, 1974; Donohue et al, 1982） |
 
-> **臨床重點**：「分期性L-RPLND」因可能导致过度化疗及忽略多灶性疾病，已被有經驗中心放棄。
+> **臨床重點**：「分期性L-RPLND」因可能導致過度化療及忽略多灶性疾病，已被有經驗中心放棄。
 
 ---
 
@@ -54,7 +54,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 | **雙側廓清** | 部分中心常規執行，部分中心僅在淋巴結陽性時執行 |
 | **腫瘤學原則優先** | 不因減少併發症或保留射精功能而犧牲腫瘤切除完整性 |
 
-> **臨床重點**：的手術模板應根據腫瘤側別與術中發現調整，切緣不應因技術限制而妥协。
+> **臨床重點**：的手術模板應根據腫瘤側別與術中發現調整，切緣不應因技術限制而妥協。
 
 ---
 
@@ -136,7 +136,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 | **腹腔鏡撐開器（paddle retractor）** | 內側牽拉腸道 |
 | **止血夾（Hem-o-lok）** | 不透射線，減少術後影像偽影 |
 | **凝血酶膠（FLoSeal）** | 血管損傷輔助止血 |
-| **氧化纖維素（Surgicel）** | 淋巴管渗漏填塞 |
+| **氧化纖維素（Surgicel）** | 淋巴管滲漏填塞 |
 
 > **臨床重點**：**超聲波超聲刀與雙極電燒**在密封大的淋巴管時可能不夠可靠，應謹慎使用。
 

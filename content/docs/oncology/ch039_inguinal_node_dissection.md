@@ -22,7 +22,7 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 | 臨床上無明顯淋巴結腫大的患者中存在隱匿性轉移 | **~20%** | 這意味著80%的患者接受常規雙側IFLND屬於過度治療 |
 | 前哨淋巴結陽性的發現率（有DSNB中心） | **14.6%** | 74/500 個腹股溝窩，59/264 患者 |
 
-> **臨床重點**：對所有陰莖癌患者常規執行**腹股溝淋巴結廓清術（IFLND）** 會使80%無轉移的患者承受不必要的併發症。前哨淋巴結評估是解决此臨床困境的關鍵。
+> **臨床重點**：對所有陰莖癌患者常規執行**腹股溝淋巴結廓清術（IFLND）** 會使80%無轉移的患者承受不必要的併發症。前哨淋巴結評估是解決此臨床困境的關鍵。
 
 ---
 
@@ -34,7 +34,7 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 | **改進的影像學技術** | 超音波導引細針穿刺細胞學（FNA） |
 | **第一站淋巴結病理取樣** | DSNB / SLNB |
 
-> **臨床重點**：目前 DSNB 已被**2009年歐洲泌尿科醫學會（EAU）指南**纳入為陰莖癌淋巴結分期的建議方法。
+> **臨床重點**：目前 DSNB 已被**2009年歐洲泌尿科醫學會（EAU）指南**納入為陰莖癌淋巴結分期的建議方法。
 
 ---
 
@@ -87,8 +87,8 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 
 | 步驟 | 內容 |
 |------|------|
-| **術前腹股溝超音超檢查** | 所有候選患者術前行腹股溝超音超 |
-| **FNA 對象** | 超音超顯示可疑淋巴結者 |
+| **術前腹股溝超音波檢查** | 所有候選患者術前行腹股溝超音波 |
+| **FNA 對象** | 超音波顯示可疑淋巴結者 |
 | **FNA 陽性** | 直接進入 IFLND，跳過 DSNB |
 | **FNA 陰性** | 繼續 DSNB 流程 |
 
@@ -125,7 +125,7 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 
 ## 超音波的可疑發現（指導 FNA 時機）
 
-以下超音超發現可提示淋巴結需要進一步 FNA 評估（Box 39-1 要點）：
+以下超音波發現可提示淋巴結需要進一步 FNA 評估（Box 39-1 要點）：
 
 | 超音波特徵 | 臨床意義 |
 |-----------|----------|
@@ -210,7 +210,7 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 |------|------|
 | **目標偽陰性率** | **≤ 5%** |
 | **必要元素** | 超音波 + FNA + 放射性追蹤劑 + 藍染料 + γ探頭導引 + 全節點 IHC |
-| **術前超音超** | 所有候選患者均應執行 |
+| **術前超音波** | 所有候選患者均應執行 |
 | **FNA 陽性** | 直接行 IFLND，不進入 DSNB 流程 |
 | **技術標準化** | 全節點 2mm 間隔切片 + IHC |
 | **追蹤期** | 至少15個月的密集追蹤 |

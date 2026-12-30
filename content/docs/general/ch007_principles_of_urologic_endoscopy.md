@@ -136,7 +136,7 @@ description: "泌尿科內視鏡學原理與臨床應用"
 - **精阜**（verumontanum）與**攝護腺**大小
 - **輸尿管間脊**（interureteric ridge）
 - **膀胱三角區**（trigone）
-- 膀胱黏膜完整性与血管分佈
+- 膀胱黏膜完整性與血管分佈
 
 ---
 

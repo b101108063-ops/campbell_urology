@@ -20,7 +20,7 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 | 肌肉組成 | 起點 | 止點 | 主要功能 |
 |---|---|---|---|
 | **恥尾肌（Pubococcygeus）** | 恥骨後面、弓狀腱（Arcus Tendineus） | 內臟器官、肛尾縫 | 主動控制內臟；形成尿道與陰道周圍吊帶 |
-| **恥骨直腸肌（Puborectalis）** | 恥骨 | 繞過陰道、直腸、会陰體 | 維持肛腸角；協助糞便控制 |
+| **恥骨直腸肌（Puborectalis）** | 恥骨 | 繞過陰道、直腸、會陰體 | 維持肛腸角；協助糞便控制 |
 | **髂尾肌（Iliococcygeus）** | 閉孔筋膜、坐骨棘 | 中線會合至肛尾韌帶 | 骨盆底後部支撐 |
 | **坐尾肌（Ischiococcygeus／Coccygeus）** | 坐骨棘 | 尾骨、骶骨 | 骨盆底後緣 |
 
@@ -77,26 +77,26 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 
 ## 骨盆血管系統
 
-### 动脉系统
+### 動脈系統
 
-| 动脉 | 起源 | 分布 |
+| 動脈 | 起源 | 分布 |
 |---|---|---|
-| **髂内动脉（Internal Iliac / Hypogastric Artery）** | 髂總动脉分叉 | 分前後幹；膀胱、子宮、直腸 |
-| **膀胱上动脉（Superior Vesical Artery）** | 髂内动脉前幹 | 膀胱頂部 |
-| **膀胱下动脉（Inferior Vesical Artery）** | 髂内动脉前幹 | 膀胱底、前列腺 |
-| **閉孔动脉（Obturator Artery）** | 變異大 | 內收肌群 |
+| **髂內動脈（Internal Iliac / Hypogastric Artery）** | 髂總動脈分叉 | 分前後幹；膀胱、子宮、直腸 |
+| **膀胱上動脈（Superior Vesical Artery）** | 髂內動脈前幹 | 膀胱頂部 |
+| **膀胱下動脈（Inferior Vesical Artery）** | 髂內動脈前幹 | 膀胱底、前列腺 |
+| **閉孔動脈（Obturator Artery）** | 變異大 | 內收肌群 |
 
-### 静脈回流
+### 靜脈回流
 
-靜脈分布與动脉並行，並形成多個**靜脈叢（Venous Plexuses）**：
+靜脈分布與動脈並行，並形成多個**靜脈叢（Venous Plexuses）**：
 
 - **膀胱叢（Vesical Plexus）**：膀胱前部，會合、子宮叢
 - **恥骨後叢（Retropubic Plexus）**：引流陰蒂與外生殖器
 - **直腸靜脈叢（Rectal Venous Plexus）**：連接門靜脈與腔靜脈系統
 
 > **臨床重點**
-> - **膀胱叢**引流至髂内靜脉；術中損傷可致難控出血
-> - **陰部內靜脉（Internal Pudendal Vein）** 直接注入髂内靜脉，收集對應动脉供應結構的靜脈血
+> - **膀胱叢**引流至髂內靜脈；術中損傷可致難控出血
+> - **陰部內靜脈（Internal Pudendal Vein）** 直接注入髂內靜脈，收集對應動脈供應結構的靜脈血
 
 ---
 
@@ -104,8 +104,8 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 
 ### 骶神經叢（Sacral Plexus）
 
-- 组成：**L4–L5** 及 **S1–S3** 腹侧支
-- 位置：梨狀肌表面，endopelvic fascia 深層，髂内血管後方
+- 組成：**L4–L5** 及 **S1–S3** 腹側支
+- 位置：梨狀肌表面，endopelvic fascia 深層，髂內血管後方
 - 出口：經**坐骨大孔**離開骨盆
 
 ### 陰部神經（Pudendal Nerve, S2–S4）
@@ -154,8 +154,8 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 
 | 淋巴結群 | 引流區域 |
 |---|---|
-| **髂内淋巴結（Internal Iliac Nodes）** | 膀胱、子宮、直腸 |
+| **髂內淋巴結（Internal Iliac Nodes）** | 膀胱、子宮、直腸 |
 | **髂外淋巴結（External Iliac Nodes）** | 膀胱頸、尿道、陰蒂 |
 | **腹股溝淺深淋巴結** | 外生殖器、腹壁 |
 
-膀胱、子宮、陰道主要經由**髂内淋巴結**回流至**髂總淋巴結**。
+膀胱、子宮、陰道主要經由**髂內淋巴結**回流至**髂總淋巴結**。

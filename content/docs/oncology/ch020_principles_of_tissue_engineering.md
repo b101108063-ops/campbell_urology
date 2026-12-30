@@ -35,7 +35,7 @@ description: "Principles of Tissue Engineering — 胚胎幹細胞、體細胞�
 |---|---|
 | **單細胞胚胎切片（Single-cell embryo biopsy）** | 取自八細胞期的單一分裂球（blastomere）而非囊胚，胚胎仍可發育為足月個體 |
 | **停滯胚胎來源（Arrested embryos）** | 體外受精中過半數胚胎停止分裂（停滯胚胎），其內並非所有細胞皆異常，可作為 hESC 來源 |
-| **改變核轉移（Altered nuclear transfer, ANT）** | 转入携带故意基因缺陷的核，胚胎可發育至囊胚但無法著床，避免破壞可存活胚胎 |
+| **改變核轉移（Altered nuclear transfer, ANT）** | 轉入攜帶故意基因缺陷的核，胚胎可發育至囊胚但無法著床，避免破壞可存活胚胎 |
 
 ---
 

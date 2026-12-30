@@ -58,7 +58,7 @@ weight: 145
 
 > **臨床重點**
 > - 術前應確認病人可成功執行**間歇性導尿**（CIC），包括經尿道與經膀胱造口兩種途徑；研究顯示大多數病人偏好**腹部造口**（abdominal wall stoma）而非經尿道導尿。
-> - 術前尿動力學若有**高壓儲尿**（high pressure storage），術中應考虑同期進行**膀胱擴大術**（augmentation cystoplasty）。
+> - 術前尿動力學若有**高壓儲尿**（high pressure storage），術中應考慮同期進行**膀胱擴大術**（augmentation cystoplasty）。
 > - **腎功能受損**（creatinine elevated）患者術前應謹慎評估，因腸道段對氯離子與酸的吸收會加重**代謝性酸中毒**（metabolic acidosis）。
 
 ---

@@ -25,7 +25,7 @@ description: "第八十三章 骨盆器官脫垂（Pelvic Organ Prolapse, POP）
 
 > **臨床重點**
 > - LAM之損傷（如分娩、衰老、神經支配受損）為POP之主要原因
-> - MRI研究顯示POP患者之LAM與耻骨直腸肌間存在明顯功能差異
+> - MRI研究顯示POP患者之LAM與恥骨直腸肌間存在明顯功能差異
 
 ### 會陰膜（Perineal Membrane）
 

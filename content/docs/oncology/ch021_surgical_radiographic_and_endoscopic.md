@@ -15,7 +15,7 @@ description: "Surgical, Radiographic, and Endoscopic Anatomy of the Male Reprodu
 
 ### 睪丸動脈（Testicular Artery）
 
-睪丸动脉起源于**腹主動脈**，下行經由後腹膜中間層，穿過腰肌與輸尿管後進入內鼠蹊環，成為精索的一部分。
+睪丸動脈起源於**腹主動脈**，下行經由後腹膜中間層，穿過腰肌與輸尿管後進入內鼠蹊環，成為精索的一部分。
 
 | 分支層面 | 描述 |
 |---|---|
@@ -30,10 +30,10 @@ description: "Surgical, Radiographic, and Endoscopic Anatomy of the Male Reprodu
 
 | 血管 | 起源 | 主要供應區域 |
 |---|---|---|
-| **輸出小管动脉（Deferential artery）** | 內腸骨动脉或膀胱上动脉 | 副睪尾、輸精管 |
-| **提睪肌动脉（Cremasteric artery）** | 腹壁下动脉 | 鞘膜，主要為睪丸分支 |
+| **輸出小管動脈（Deferential artery）** | 內腸骨動脈或膀胱上動脈 | 副睪尾、輸精管 |
+| **提睪肌動脈（Cremasteric artery）** | 腹壁下動脈 | 鞘膜，主要為睪丸分支 |
 
-各血管間於**副睪頭**與**副睪尾**分別有豐富的**動脈吻合（arterial anastomosis）**，即使結扎睪丸动脉，其他血管亦可提供側支循環。
+各血管間於**副睪頭**與**副睪尾**分別有豐富的**動脈吻合（arterial anastomosis）**，即使結扎睪丸動脈，其他血管亦可提供側支循環。
 
 ---
 
@@ -41,10 +41,10 @@ description: "Surgical, Radiographic, and Endoscopic Anatomy of the Male Reprodu
 
 ### 解剖學基礎
 
-睪丸輸出小管與睪丸內的液體成分與血漿或淋巴有顯著差異，表明化合物無法自由擴散。**塞尔托利氏细胞（Sertoli cells）**之間的緊密連接（tight junction）形成細胞內屏障，使精子發生（spermatogenesis）在**免疫特權部位（immune-privileged site）** 進行。
+睪丸輸出小管與睪丸內的液體成分與血漿或淋巴有顯著差異，表明化合物無法自由擴散。**塞爾托利氏細胞（Sertoli cells）**之間的緊密連接（tight junction）形成細胞內屏障，使精子發生（spermatogenesis）在**免疫特權部位（immune-privileged site）** 進行。
 
 > **臨床重點**
-> - 血-睪屏障之**解剖組件**為塞尔托利氏细胞緊密連接
+> - 血-睪屏障之**解剖組件**為塞爾托利氏細胞緊密連接
 > - 免疫隔離機制說明精子自體抗原何以不引發自體免疫反應
 > - 血-睪屏障功能組件於第22章進一步探討
 
@@ -58,7 +58,7 @@ description: "Surgical, Radiographic, and Endoscopic Anatomy of the Male Reprodu
 
 | 區段 | 英文 | 特性 |
 |---|---|---|
-| **頭部** | Caput（Head） | 微血管密度最高，由睪丸动脉分支供血 |
+| **頭部** | Caput（Head） | 微血管密度最高，由睪丸動脈分支供血 |
 | **體部** | Corpus（Body） | 介於頭尾之間 |
 | **尾部** | Cauda（Tail） | 平滑肌最厚，連接輸精管 |
 
@@ -85,8 +85,8 @@ description: "Surgical, Radiographic, and Endoscopic Anatomy of the Male Reprodu
 
 | 神經 | 起源 | 功能 |
 |---|---|---|
-| **提睪肌神经（Genital branch of genitofemoral nerve）** | 生殖股神經 | 支配鞘膜臟層與壁層感覺及陰囊感覺 |
-| **精索神經（Spermatic nerves）** | 上腹下叢與骨盆叢 | 伴隨睪丸动脉行走，分布於睪丸白膜但不進入細精管 |
+| **提睪肌神經（Genital branch of genitofemoral nerve）** | 生殖股神經 | 支配鞘膜臟層與壁層感覺及陰囊感覺 |
+| **精索神經（Spermatic nerves）** | 上腹下叢與骨盆叢 | 伴隨睪丸動脈行走，分布於睪丸白膜但不進入細精管 |
 
 **精索內含三組不同神經分布**，被認為是慢性睪丸疼痛的主要來源：
 1. 血管周圍複合體（Perivasal complex）

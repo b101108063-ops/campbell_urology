@@ -2,12 +2,12 @@
 title: "Chapter 72 Evaluation and Management of Men with Urinary Incontinence"
 weight: 72
 section: "Bladder"
-description: "第七十二章 男性尿失禁之評估與治療，含尿动力学檢查、保存性治療與藥物治療"
+description: "第七十二章 男性尿失禁之評估與治療，含尿動力學檢查、保存性治療與藥物治療"
 ---
 
 ## 📖 導讀
 
-本章聚焦於**男性尿失禁（Urinary Incontinence, UI）** 之完整評估與治療架構。臨床上男性尿失禁常見於**前列腺手術**（尤其是根除性前列腺切除術）後，其病因多元，從**壓力性尿失禁（Stress Urinary Incontinence, SUI）** 到**急迫性尿失禁（Urge Urinary Incontinence, UUI）** 皆有可能。完整的病史詢問、身體檢查、**尿动力学檢查（Urodynamics, UDS）** 及**膀胱日記（Bladder Diary）** 是確立診斷與制定治療策略的基石。本章並系統性整理了從保守治療、藥物治療到微創手術（如**肉毒桿菌毒素A（Botulinum Toxin A）** 注射、**薦神經刺激（Sacral Nerve Stimulation, SNS）** 等）的階梯式治療流程。
+本章聚焦於**男性尿失禁（Urinary Incontinence, UI）** 之完整評估與治療架構。臨床上男性尿失禁常見於**前列腺手術**（尤其是根除性前列腺切除術）後，其病因多元，從**壓力性尿失禁（Stress Urinary Incontinence, SUI）** 到**急迫性尿失禁（Urge Urinary Incontinence, UUI）** 皆有可能。完整的病史詢問、身體檢查、**尿動力學檢查（Urodynamics, UDS）** 及**膀胱日記（Bladder Diary）** 是確立診斷與制定治療策略的基石。本章並系統性整理了從保守治療、藥物治療到微創手術（如**肉毒桿菌毒素A（Botulinum Toxin A）** 注射、**薦神經刺激（Sacral Nerve Stimulation, SNS）** 等）的階梯式治療流程。
 
 ---
 
@@ -120,7 +120,7 @@ description: "第七十二章 男性尿失禁之評估與治療，含尿动力�
 
 ---
 
-## 尿动力学檢查（Urodynamics, UDS）
+## 尿動力學檢查（Urodynamics, UDS）
 
 ### 適應症
 
@@ -163,7 +163,7 @@ description: "第七十二章 男性尿失禁之評估與治療，含尿动力�
 - **術前**執行PFMT可降低根除性前列腺切除術後尿失禁發生率與嚴重程度
 
 **行為治療**
-- 定时排尿（Scheduled Voiding / Bladder Training）
+- 定時排尿（Scheduled Voiding / Bladder Training）
 
 **藥物治療**
 

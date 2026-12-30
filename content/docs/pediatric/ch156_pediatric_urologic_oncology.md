@@ -18,7 +18,7 @@ section: "Pediatric Urology"
 
 ### 病理學
 
-- 起源於腎臟胚胎性間葉細胞，属**腎胚細胞瘤**（nephroblastoma）家族
+- 起源於腎臟胚胎性間葉細胞，屬**腎胚細胞瘤**（nephroblastoma）家族
 - 約 5-10% 與先天性異常相關，如 **WAGR syndrome**（Wilms tumor, Aniridia, Genitourinary anomalies, mental Retardation）、**Beckwith-Wiedemann syndrome**、**Denys-Drash syndrome**
 - 最常見的組織學類型為**favorable histology**（好預後型），預後佳；**anaplastic histology**（間變型）預後較差
 
@@ -59,7 +59,7 @@ section: "Pediatric Urology"
 
 ### 起源與分布
 
-- **肾上腺髓質**（50%）
+- **腎上腺髓質**（50%）
 - **後腹膜交感神經節**（25%）
 - **縱隔**（20%）
 - **頸部、交感神經鏈**（5%）
@@ -103,7 +103,7 @@ section: "Pediatric Urology"
 
 ## 3. Rhabdomyosarcoma（橫紋肌肉瘤）
 
-**Rhabdomyosarcoma**是起源于**橫紋肌母細胞**的軟組織肉瘤，為小兒泌尿生殖道最常見的軟組織肉瘤，佔所有兒童軟組織肉瘤的 5-8%。
+**Rhabdomyosarcoma**是起源於**橫紋肌母細胞**的軟組織肉瘤，為小兒泌尿生殖道最常見的軟組織肉瘤，佔所有兒童軟組織肉瘤的 5-8%。
 
 ### 好發部位
 
@@ -152,7 +152,7 @@ section: "Pediatric Urology"
 | 腫瘤 | 首選手術 | 化療藥物 | 放療角色 | 五年存活率 |
 |---|---|---|---|---|
 | Wilms tumor | 根治性腎切除 | Vincristine, Actinomycin D, Doxorubicin | 輔助（Stage III+） | 90%（早期） |
-| Neuroblastoma | 盡量切除 | Cyclophosphamide, Doxorubicin, Cisplatin | 姑息/残留 | 50-70%（整體） |
+| Neuroblastoma | 盡量切除 | Cyclophosphamide, Doxorubicin, Cisplatin | 姑息/殘留 | 50-70%（整體） |
 | Rhabdomyosarcoma | 廣泛切除（盡量保留器官） | VAC regimen | 局部控制 | 60-80% |
 
 ---
@@ -160,5 +160,5 @@ section: "Pediatric Urology"
 ## 重點摘要
 
 - **Wilms tumor**：最常見小兒腎臟腫瘤，典型無痛性腹部腫塊，手術+化療為主
-- **Neuroblastoma**：交感神經系統胚胎瘤，尿中 VMA/HVA 升高，婴儿型有自發退化可能
+- **Neuroblastoma**：交感神經系統胚胎瘤，尿中 VMA/HVA 升高，嬰兒型有自發退化可能
 - **Rhabdomyosarcoma**：泌尿生殖道最常見軟組織肉瘤，胚胎型預後較好，治療強調保留器官功能
