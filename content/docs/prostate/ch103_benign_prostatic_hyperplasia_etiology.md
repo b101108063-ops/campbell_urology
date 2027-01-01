@@ -40,7 +40,7 @@ description: "Chapter 103 攝護腺解剖學結構、良性攝護腺增生（BPH
 
 ### CYR61 蛋白
 
-**CYR61** 是一種 ECM 相關訊號蛋白，可促進上皮與間質細胞的黏附、遷移與增生。CYR61 在人類 BPH 組織中顯著升高，並受多種生長因子及**溶血磷脂酸（ Lysophosphatidic Acid, LPA）** 誘導表現。
+**CYR61** 是一種 ECM 相關訊號蛋白，可促進上皮與間質細胞的黏附、遷移與增生。CYR61 在人類 BPH 組織中顯著升高，並受多種生長因子及**溶血磷脂酸（Lysophosphatidic Acid, LPA）** 誘導表現。
 
 > **臨床重點**
 > - **失去正常「煞車機制（Braking Mechanism）」** 可能是 BPH 間質缺陷的核心問題

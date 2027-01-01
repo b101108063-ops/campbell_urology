@@ -72,7 +72,7 @@ description: "第七十七章 逼尿肌活動力不足（Detrusor Underactivity�
 |------|------|
 | 脫髓鞘神經病變 | 多發性硬化症（MS） |
 | 週邊神經病變 | 糖尿病、Guillain-Barré症候群 |
-| 感染 | 皰疹病毒（Herpes-zoster, Herpes simplex）、愛滋病（ AIDS） |
+| 感染 | 皰疹病毒（Herpes-zoster, Herpes simplex）、愛滋病（AIDS） |
 | 脊髓/馬尾損傷 | 椎間盤脫出、脊髓腔狹窄 |
 | 骨盆手術損傷 | 根除性攝護腺切除術、前切除術（APR） |
 | 其他 | 膀胱內酚注射 |

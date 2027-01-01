@@ -64,7 +64,7 @@ description: "後尿道瓣膜（Posterior Urethral Valves, PUV）"
 | 發現 | 說明 |
 |---|---|
 | 後尿道**擴張**（dilated posterior urethra） | 阻塞近端壓力積聚 |
-| 膀胱頸**肥厚**（ hypertrophic bladder neck） | 逼尿肌過度收縮 |
+| 膀胱頸**肥厚**（hypertrophic bladder neck） | 逼尿肌過度收縮 |
 | 後尿道呈**鋸齒狀**（sawtooth pattern） | 瓣膜造成的造影劑通過受阻 |
 | 膀胱憩室形成 | 長期高壓傳遞 |
 

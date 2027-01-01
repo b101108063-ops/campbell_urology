@@ -164,7 +164,7 @@ description: "第八十三章 骨盆器官脫垂（Pelvic Organ Prolapse, POP）
 
 | 類型 | 病因 |
 |------|------|
-| 先天性（ Congenital） | 腹膜與會陰體融合失敗 |
+| 先天性（Congenital） | 腹膜與會陰體融合失敗 |
 | 推壓型（Pulsion） | 腹內壓增加（如慢性咳嗽、便祕） |
 | 牽扯型（Traction） | 其他脫垂器官拉扯陰道上皮 |
 | 醫源性（Iatrogenic） | 手術改變陰道軸向，或未修復Pubocervical Fascia與Rectovaginal Septum |

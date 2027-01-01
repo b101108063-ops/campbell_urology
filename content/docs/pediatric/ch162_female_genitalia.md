@@ -92,7 +92,7 @@ section: "pediatric"
 
 ---
 
-## 3. 處女膜異常（ Hymenal Anomalies）
+## 3. 處女膜異常（Hymenal Anomalies）
 
 ### 3.1 處女膜閉鎖（Imperforate Hymen）
 
@@ -121,7 +121,7 @@ section: "pediatric"
 
 > **臨床重點** 處女膜閉鎖是少數需**緊急手術**的先天性異常之一，因為月經積血可能導致，子宮內膜異位與骨盆腔粘連。
 
-### 3.2 處女膜過厚（ Thickened Hymen）
+### 3.2 處女膜過厚（Thickened Hymen）
 
 - 處女膜厚度 >3-4 mm，可能導致性交困難
 - 治療：手術切除部分處女膜組織

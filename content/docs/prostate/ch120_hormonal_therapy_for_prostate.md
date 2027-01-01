@@ -70,7 +70,7 @@ description: "攝護腺癌賀爾蒙治療（Hormonal Therapy）—涵蓋雄性�
 
 #### LHRH 促效劑（LHRH Agonists）
 - **機制**：持續性 LHRH 受體刺激 → 受體去敏感化 → LH 分泌減少 → 睪固酮下降
-- **代表藥物**：Leuprolide、Goserelin（ depot 製劑可達 28 天至 1 年）
+- **代表藥物**：Leuprolide、Goserelin（depot 製劑可達 28 天至 1 年）
 - **初始 flare**：開始治療後 10–20 天內睪固酮暫時性升高，須同步給予抗雄激素（21–28 天）
 
 #### LHRH 拮抗劑（LHRH Antagonists）
