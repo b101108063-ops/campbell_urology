@@ -59,7 +59,7 @@ description: "Chapter 52 尿路結石的代謝評估、24小時尿液收集、�
 | **鳥糞石（Struvite）/碳酸磷灰石/磷酸銨鎂** | **感染性結石**（Proteus、Klebsiella 等尿素酶陽性菌） |
 | **尿酸結石** | **痛風體質（gouty diathesis）**、高尿酸血症、酸性尿 |
 | **胱氨酸結石** | **胱氨酸尿症（Cystinuria）** |
-| **Brushite（ brushite）** | 高鈣尿症、甲狀旁腺功能異常 |
+| **Brushite（brushite）** | 高鈣尿症、甲狀旁腺功能異常 |
 
 ---
 

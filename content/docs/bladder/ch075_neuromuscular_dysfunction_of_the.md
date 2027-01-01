@@ -48,7 +48,7 @@ description: "各類神經損傷導致的下尿道功能障礙，包括腦血管
 
 | 發生時間 | 常見表型 |
 |----------|----------|
-| **急性期（ cerebral shock）** | **逼尿肌失神經（detrusor areflexia）**、急性尿滯留 |
+| **急性期（cerebral shock）** | **逼尿肌失神經（detrusor areflexia）**、急性尿滯留 |
 | **慢性期** | **相性逼尿肌過動（phasic DO）** 最常見；感覺通常完好 |
 
 **慢性期症狀分布（CVA 患者）：**

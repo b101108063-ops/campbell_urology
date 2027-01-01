@@ -128,7 +128,7 @@ section: "pediatric"
 | **糞便軟化劑** | Docusate sodium（DSS）| 降低糞便表面張力 | 安全性高 |
 | **滲透性瀉劑** | Polyethylene glycol（PEG, Miralax）| 促進水分分泌至腸道 | 一線藥物；兒童劑量 0.4-0.8 g/kg/日 |
 | **滲透性瀉劑** | Lactulose | 滲透作用 | 可長期使用 |
-| **刺激性瀉劑** | Senna、甘油栓（ Glycerin suppository）| 刺激腸道蠕動 | 短期使用；長期使用可能影響腸道功能 |
+| **刺激性瀉劑** | Senna、甘油栓（Glycerin suppository）| 刺激腸道蠕動 | 短期使用；長期使用可能影響腸道功能 |
 | **礦物油（Mineral oil）** | | 潤滑糞便 | 6 個月以下嬰兒禁用（誤吸風險）|
 
 **PEG（Miralax）用藥原則**：

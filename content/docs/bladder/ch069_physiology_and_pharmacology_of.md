@@ -39,7 +39,7 @@ description: "Chapter 69 Physiology and Pharmacology of the Bladder and Urethra"
 | 組成 | 功能 |
 |-----|------|
 | **Unmyelinated nerve fibers** | 調控膀胱血流、上皮分泌及平滑肌活性 |
-| **Interstitial cells（ myofibroblasts）** | 調控逼尿肌收縮力 |
+| **Interstitial cells（myofibroblasts）** | 調控逼尿肌收縮力 |
 | **Suburothelial capillary plexus** | 維持膀胱黏膜血流；cystoscopy下可見 |
 | **TRPV1與P2X3受體** | 分布於感覺神經纖維，調控疼痛與膀胱膨脹感 |
 
