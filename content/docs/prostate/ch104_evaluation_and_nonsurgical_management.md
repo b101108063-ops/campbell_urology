@@ -29,8 +29,7 @@ description: "Chapter 104 良性攝護腺增生（BPH）之評估方法、症狀
 **攝護腺特異性抗原（Prostate-Specific Antigen, PSA）** 檢測的適應症包括：
 
 1. **預期餘命大於 10 年**，且攝護腺癌的診斷可能改變治療策略者
-2. **有意義之夜尿困擾**需進一步評估
-3. 需在進行 **5α-還原酶抑制劑治療前**建立 PSA 基準值
+2. 需在進行 **5α-還原酶抑制劑治療前**建立 PSA 基準值
 
 > **臨床重點**
 > - PSA 值在 BPH 與侷限性攝護腺癌之間有顯著重疊，約 **28%** 組織學證實為 BPH 的男性 PSA > 4.0 ng/mL
@@ -155,3 +154,62 @@ IPSS 是目前**美國與國際標準**的症狀評估工具（與 AUA 症狀指
 > - 接受攝護腺切除術的患者中，**1.7%** 有隱匿性且進行性之腎功能損害（這些患者症狀輕微或無症狀）
 > - 嚴重 LUTS 合併攝護腺增大之男性，無論攝護腺體積如何，**腎功能惡化風險皆增加**
 > - 肌酸酐評估已被納入 **2013 ICUD 男性 LUTS 指引**建議
+
+---
+
+## 藥物治療
+
+> 起始選擇（2009 國際共識流程）：攝護腺小、PSA 低 → α-blocker；攝護腺大、PSA 較高 → α-blocker＋5ARI；OAB 症狀為主且無 BOO 證據 → 行為治療＋antimuscarinic。流程圖以 PSA 1.5 ng/mL 作為分界。夜間尿量 ≥33% 者先處理夜間多尿。
+
+### α1-blocker
+
+| 藥物 | 建議劑量 |
+|------|---------|
+| Terazosin | 5 或 10 mg qd（需 titration） |
+| Doxazosin | 4 或 8 mg qd（需 titration） |
+| Alfuzosin SR | 10 mg qd |
+| Tamsulosin | 0.4 mg qd |
+| Silodosin | 4–8 mg qd |
+
+- 作用快、效果與劑量相關、長期維持；**不縮小攝護腺**。
+- 副作用：頭暈、asthenia、姿勢性低血壓；tamsulosin 與 silodosin 以射精異常較明顯（tamsulosin 0.4 mg 約 6–11%，0.8 mg 約 18%）。
+- **IFIS**（intraoperative floppy iris syndrome）：使用 α-blocker 者在白內障手術前應告知眼科。
+
+### 5α-reductase inhibitor
+
+- Finasteride（type 2）與 dutasteride（type 1＋2）；縮小攝護腺，降低 AUR 與手術風險，起效慢。
+- PSA 約下降 50%，判讀時需校正。
+- **PLESS（4 年）**：finasteride 使 AUR 風險下降 57%（7% → 3%），手術率由 10% 降至 5%。
+- 體積大、PSA 高者獲益最多。
+
+> 原書 PLESS 段把 AUR 的「7% and 3%」寫成 finasteride 與 placebo 的順序，與其「下降 57%」的結論相反，應是排版順序誤植；此處依結論更正。
+
+### 合併治療
+
+| 試驗 | 族群 | 結果 |
+|------|------|------|
+| **MTOPS** | n = 3047；平均體積 36.3 mL、PSA 2.4 | 臨床進展風險下降：doxazosin 39%、finasteride 34%、**合併 67%** |
+| **CombAT** | 平均體積 55.0 mL、PSA 4.0 | 合併治療在 AUR 或手術的風險上優於 tamsulosin 單用，**但未優於 dutasteride 單用**（4 年） |
+
+> **臨床重點**：合併治療主要給攝護腺較大（≥30–40 mL）且 PSA ≥1.5 ng/mL、進展風險高的男性。
+
+### PDE5 inhibitor
+
+- Tadalafil 每日 5 mg 改善 IPSS（12 週約 −5 分，安慰劑約 −2 至 −4 分），**Qmax 幾乎不變**。適合合併 ED 者。
+- **外部補充**：禁與 nitrate 併用；與 α-blocker 併用要留意低血壓。
+
+### Antimuscarinic
+
+- 用於儲尿症狀，可加在 α-blocker 之後；經篩選者尿滯留風險低。
+- **避免用於餘尿 ≥200 mL 者**；若排尿變困難或 PVR 上升，應停藥。
+
+### 植物製劑
+
+- Saw palmetto（*Serenoa repens*）、*Pygeum africanum* 等：製劑成分不一、研究設計弱，不宜作為建議依據。
+
+---
+
+## 急性尿滯留
+
+- 先導尿引流，之後做 trial without catheter（TWOC）。
+- Alfuzosin 10 mg qd 可將 TWOC 成功率提高到 **61.9%**（安慰劑 47.9%）。

@@ -1,5 +1,5 @@
 ---
-title: "Chapter 103 Benign Prostatic Hyperplasia: Etiology, Pathophysiology, Epidemiology, and Natural Histo"
+title: "Chapter 103 Benign Prostatic Hyperplasia: Etiology, Pathophysiology, Epidemiology, and Natural History"
 weight: 103
 section: "Prostate"
 description: "Chapter 103 攝護腺解剖學結構、良性攝護腺增生（BPH）之病因學、病理生理學、流行病學及自然病史"
@@ -34,7 +34,7 @@ description: "Chapter 103 攝護腺解剖學結構、良性攝護腺增生（BPH
 
 攝護腺間質與上皮細胞之間存在精密的**旁分泌（Paracrine）** 調控網絡。**細胞外基質（Extracellular Matrix, ECM）** 中的膠原蛋白是維持上皮細胞正常分化與抑制增生的關鍵成分。當上皮細胞生長於塑料平面時會快速增殖並改變細胞骨架；若生長於攝護腺膠原蛋白上，則維持正常分泌功能。
 
-### 胚胎髮育的延續
+### 胚胎發育的延續
 
 研究顯示 BPH 新腺體形成可能是**胚胎發育程序「再啟動（Reawakening）」** 的結果。**前攝護腺間質（Prostatic Mesenchyme）** 在胚胎時期負責誘導**泌尿生殖竇上皮（Urogenital Sinus Epithelium）** 分化為攝護腺；此機制在老化過程中可能重新活化。
 
@@ -119,3 +119,34 @@ BPH 組織中常見**發炎細胞浸潤**，尤其為活化之 **T 淋巴球**�
 > - **分子特徵分析（Molecular Profiling）**、基因指紋（Gene Fingerprinting）及**微陣列（Microarrays）** 技術已發現多個與 BPH 相關的新基因
 > - 針對**間質 AR 的降解增強劑**可在動物模型中縮小攝護腺體積，代表未來治療新方向
 > - BPH 的致病機轉並非單一因素，而是**多重分子途徑共同作用**的結果
+
+---
+
+## 流行病學
+
+- 組織學 BPH：30 歲前未見，第四個十年起快速增加，80 多歲達 **88%**。
+- 家族性：BPH 病例的一等親接受 BPH 手術的 hazard ratio 為 **4.2**（95% CI 1.7–10.2）；60 歲前手術者約 50% 可歸因於遺傳，60 歲後約 9%。
+- 除了 age 與 PSA 對體積之外，**症狀分數、Qmax、攝護腺體積彼此相關性都很弱**。
+- 沒有全球公認的臨床 BPH 定義，所以各研究的盛行率不能直接比較。
+
+## 膀胱對阻塞的反應
+
+- 阻塞後的 trabeculation 主要反映**膠原沉積**，但女性與老化的膀胱也會出現，並非阻塞專屬。
+- 延遲治療是否造成不可逆的膀胱功能喪失，目前**沒有直接證據**。
+
+## 自然病史
+
+### MTOPS 安慰劑組（4 年）
+
+| 事件 | 每 100 人年 | 4 年累積發生率 |
+|------|------------|---------------|
+| 任何臨床進展 | 4.5 | 17% |
+| IPSS 增加 ≥4 分 | 3.6 | 14% |
+| 急性尿滯留（AUR） | 0.6 | 2% |
+| BPH 造成的腎功能不全 | 0 | 0 |
+
+### AUR
+
+- 社區世代發生率約 5–7/1000 人年，隨年齡與症狀嚴重度上升。
+- **自發性 AUR** 後 15% 再次自發發作、75% 最終手術；**誘發性 AUR**（手術、藥物等）僅 9% 與 26%。問清誘因會改變預後判斷。
+- PSA 可作為體積的替代指標，並預測進展：基準 PSA 越高，安慰劑組的症狀與流速惡化越明顯。
