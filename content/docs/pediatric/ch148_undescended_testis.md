@@ -147,59 +147,38 @@ description: "隱睪症（Undescended Testis）"
 
 ---
 
-## 補充整理（待查證）
+## Nonpalpable testis
 
-> 以下段落由舊的重複檔案併入，**尚未逐項核對原文**，數字與劑量使用前請先查證。
+### 腹腔鏡所見與下一步
 
-### 不可觸及型的腹腔鏡診斷流程
-
-1. 腹腔鏡進入腹腔
-2. 確認內環口（internal ring）狀態
-   - 若見**盲端血管（blind-ending vessels）**→ 確認為**vanishing testis**，終止手術
-   - 若見睪丸血管進入內環口 → 確認為**腹腔內睪丸**，繼續定位與治療
-
-### 手術治療
-
-#### 標準睪丸固定術（Standard Orchiopexy）
-
-| 項目 | 說明 |
+| 所見 | 處置 |
 |---|---|
-| **適用對象** | 可觸及型隱睪（睪丸位於腹股溝管或外環口） |
-| **手術步驟** | 腹股溝切口 → 遊離精索 → 充分分離至內環口 → 將睪丸置入陰囊 → 固定 |
-| **成功率** | >95% |
-| **併發症** | 出血、感染、睪丸萎縮（<5%）|
+| **Blind-ending spermatic vessels + vas**，internal ring 關閉 | Vanishing testis，結束手術 |
+| 血管進入 internal ring | Inguinal exploration |
+| 看到腹腔內睪丸 | Primary orchidopexy，或 one-/two-stage Fowler-Stephens |
+| 無法明確找到睪丸或血管盲端 | **不可停止**，須進一步探查 |
 
-#### Fowler-Stephens 睪丸固定術
+### 腹腔內睪丸的成功率
 
-| 項目 | 說明 |
+| 術式 | 成功率 |
 |---|---|
-| **適用對象** | 腹腔內高位睪丸（high intra-abdominal testis） |
-| **原理** | 睪丸血管為睪丸的主要供應，切斷後依賴**側支循環（collateral blood supply）** 存活 |
-| **分期** | 第一期：腹腔鏡下**切斷睪丸血管（testicular vessel ligation）**；6-12 個月後第二期：將睪丸拉至陰囊並固定 |
-| **成功率** | 兩期合計約 85-90% |
+| **Primary orchidopexy**（血管長度足夠） | 多數系列 >90%；單一中心：laparoscopic 97%、open 89% |
+| **Fowler-Stephens** | 60%–97%；同一中心 one-stage 63%、two-stage 68% |
 
-#### 腹腔鏡輔助睪丸固定術（Laparoscopic-Assisted Orchiopexy）
+分離時應保留 vas 與 spermatic artery 之間的血流，以便必要時改做 Fowler-Stephens。
 
-| 項目 | 說明 |
-|---|---|
-| **適用對象** | 腹腔內睪丸 |
-| **優點** | 微創、可直接確認睪丸位置與狀態、可同時進行 Fowler-Stephens 一期手術 |
-| **成功率** | 與開放手術相當 |
+### Orchiectomy 的角色
 
-#### 睪丸切除術（Orchiectomy）
+- 明顯異常或萎縮的睪丸、vas 長度不足。
+- 青春期後，尤其腹腔內或難以移動者。
 
-| 適用情況 | 說明 |
-|---|---|
-| **嚴重睪丸發育不全** | 睪丸極小（<1 mL）且無功能 |
-| **高腫瘤風險** | 萎縮睪丸有高度惡性變性風險 |
-| **青少年/成人隱睪** | 睪丸功能已不可挽回 |
+> **Hormonal therapy 目前不建議**，缺乏嚴謹的療效證據。
 
-### 長期追蹤
+---
 
-| 追蹤項目 | 說明 |
-|---|---|
-| **睪丸大小** | 超音波測量睪丸體積，與正常側或同年齡標準比 |
-| **睪丸位置** | 確認睪丸是否維持在陰囊內 |
-| **青春期發育** | 評估第二性徵出現 |
-| **精液分析** | 青少年後期或成年後（雙側隱睪者強烈建議）|
-| **腫瘤篩檢** | 睪丸自我檢查（testicular self-examination），早期發現異常 |
+## 長期癌症風險
+
+- 有 cryptorchidism 病史者，testicular cancer 風險增加 **2–5 倍**。
+- 10–11 歲後才手術者，相對風險為較早手術者的 5.8 倍（一項 meta-analysis）；人口資料結果不一。
+- 持續未下降者以 seminoma 為主（74%）；已固定於陰囊者以 nonseminoma 為主（63%）。
+- 對側已下降睪丸的風險可能輕度增加（OR 約 1.5–1.7）。

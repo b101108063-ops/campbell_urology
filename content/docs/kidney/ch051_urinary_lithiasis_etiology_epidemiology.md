@@ -65,3 +65,68 @@ description: "Chapter 51 Urinary Lithiasis: Etiology, Epidemiology, and Pathogen
 > - 觀察性研究證實液體攝取與結石形成呈負相關
 > - 隨機試驗證實高液體攝取使復發率降低超過一半
 > - 建議結石患者維持足夠尿量（>2L/日）為基本預防策略
+
+---
+
+## 結石形成的物理化學
+
+1. 尿液 **supersaturation**：必要但非充分條件。
+2. Nucleation → growth → aggregation → **retention** 於腎臟附著點。
+3. 抑制物不足時結晶更易形成。
+
+| 抑制物 | 作用 |
+|---|---|
+| **Citrate** | 與 calcium 結合，降低飽和度，並抑制結晶凝集與生長 |
+| **Magnesium** | 抑制凝集 |
+| **Nephrocalcin、uropontin、Tamm-Horsfall protein** | 抑制 nucleation、growth 或 aggregation |
+
+**Randall plaque**：乳頭上皮下的 calcium apatite，可作為 calcium oxalate 結石附著點。內視鏡下見於 74% 結石病人與 43% 對照組。
+
+---
+
+## 結石成分
+
+| 成分 | 比例 |
+|---|---|
+| Calcium oxalate | 60% |
+| Calcium oxalate + hydroxyapatite | 20% |
+| Uric acid | 約 7%（另處引用為 8%–10%） |
+| Struvite | 約 7% |
+| Brushite | 2% |
+| Cystine | 1%–3% |
+
+---
+
+## 含鈣結石的代謝異常
+
+| 異常 | 定義／重點 |
+|---|---|
+| **Hypercalciuria** | 最常見；分 absorptive、renal、resorptive（見 Chapter 52） |
+| **Hypocitraturia** | <320 mg/day；**metabolic acidosis** 是主要原因：distal RTA、慢性腹瀉、thiazide 造成的 hypokalemia |
+| **Hyperuricosuria** | >600 mg/day |
+| **Hyperoxaluria** | Primary、enteric（IBD、bariatric surgery）、dietary |
+| **Hypomagnesiuria** | 少見；單獨出現 <1%，合併其他異常 6%–11% |
+
+- **Type 1（distal）RTA**：最常與結石相關，最高 70% 病人有結石。
+- **Roux-en-Y gastric bypass**：尿中 oxalate 於術後至少 6 個月開始上升。
+- **Primary hyperoxaluria type 1**：未治療者 50% 於 15 歲前進展至 ESRD；嚴重者可做 combined liver-kidney transplantation。
+
+---
+
+## 其他結石
+
+| 類型 | 機轉與重點 |
+|---|---|
+| **Uric acid** | **持續低尿液 pH** 為最關鍵因子（pKa 5.35）；與 diabetes、obesity 相關。pH 6.5 時溶解度大幅增加 |
+| **Cystine** | 遺傳性 dibasic amino acid 運輸缺陷；占兒童結石最高 10% |
+| **Struvite** | **Urease-producing bacteria**（以 Proteus 最典型）使尿液 pH 升至 7.2–8.0；常形成 staghorn |
+| **Ammonium acid urate** | Laxative abuse、肥胖、IBD、ileostomy |
+| **藥物直接形成** | Indinavir、triamterene、ephedrine、guaifenesin、ciprofloxacin |
+| **藥物促進含鈣結石** | Loop diuretic、acetazolamide、topiramate、zonisamide |
+
+---
+
+## 解剖因素
+
+- **UPJ obstruction**、**horseshoe kidney**（約 20% 有結石）、medullary sponge kidney、calyceal diverticulum。
+- 除尿液滯留外，多數病人也有代謝異常，**解剖異常者仍應做代謝評估**。

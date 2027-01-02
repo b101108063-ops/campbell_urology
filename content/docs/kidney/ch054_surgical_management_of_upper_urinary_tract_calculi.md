@@ -106,3 +106,66 @@ EHL 治療近端輸尿管結石時，因結石逆推而需後續 SWL 的比率�
 2. **EHL** 為經濟選擇，但逆推與碎片問題需注意
 3. **氣動碎石**在大口徑手術（PNL）有其不可取代的優勢
 4. 術中**結石保留裝置**的正確使用可大幅降低逆推併發症
+
+---
+
+## SWL 的技術重點
+
+| 提升碎石效果 | 降低腎損傷 |
+|---|---|
+| 確保探頭與皮膚 **coupling** 良好 | 先以低能量 100–500 shocks 預處理 |
+| **慢速 60 shocks/min** | 慢速 ≤60 shocks/min |
+| 逐步提升能量（ramping） | 使用最少的 shock 數 |
+| 全身麻醉 | 避免高能量 |
+
+**Hematoma 風險因子**：年齡、肥胖、coagulopathy、thrombocytopenia、diabetes、冠心病、既有高血壓。
+
+---
+
+## PCNL
+
+### 術前
+
+- **絕對禁忌**：未矯正的 coagulopathy、未治療的活動性 UTI。
+- **所有病人**都要 urine culture 與 CT；type and screen。
+- 抗血小板藥物在病情允許下於術前 **7 天**停用；高血栓風險者需與原科別討論 bridging。
+- 疑 struvite 或感染者，術前給廣效抗生素。
+
+> **臨床重點**：膀胱尿培養陰性**不能排除**感染性結石。**Stone culture 或 renal pelvic urine culture** 與術後 sepsis 的相關性較好。
+
+### 術中
+
+- 沿 calyx 軸線、經 **papilla** 穿刺；必須使用**生理性灌洗液**，並以 access sheath 降低壓力。
+- 硬式內視鏡搭配 combination ultrasonic/ballistic device 取石較有效率。
+
+### 嚴重出血的處理順序
+
+1. Nephrostomy tube tamponade。
+2. Kaye balloon catheter。
+3. **Angiography + embolization**（AV fistula、pseudoaneurysm）。
+4. 極少數需 partial nephrectomy。
+
+---
+
+## Ureteroscopy
+
+- 輸尿管結石取除效率最高的單次治療；**Holmium:YAG** 為標準 lithotripter。
+- 單純 URS 後**可不放 stent**；使用 access sheath、輸尿管損傷或水腫者宜放。
+- Sepsis 或無法進鏡時：先放 stent，日後再做。
+
+| 併發症 | 發生率／重點 |
+|---|---|
+| 整體 | 3.5%（11,885 例） |
+| Fever | 1.8%，最常見 |
+| Perforation | 0%–4%，EHL 風險最高 |
+| Stricture | Impacted stone 與 perforation 者風險較高 |
+| **Avulsion** | <0.06%–0.5%；**禁止 blind basketing 與強力拉扯** |
+
+---
+
+## 懷孕合併結石
+
+- **Ultrasound** 為首選檢查；生理性水腎以右側較常見，需區分。
+- 多數先保守治療。疼痛無法控制、持續阻塞或感染時介入。
+- **SWL 禁忌**；PCNL 應延至產後。
+- URS 可安全施行；若用透視，X 光源置於床下，鉛衣置於病人下方遮蔽胎兒。

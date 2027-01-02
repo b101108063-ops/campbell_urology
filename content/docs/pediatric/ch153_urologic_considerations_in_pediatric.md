@@ -124,58 +124,28 @@ description: "Chapter 153 Urologic Considerations in Pediatric Renal Transplanta
 
 ---
 
-## 補充整理（待查證）
+## 移植後泌尿併發症
 
-> 以下段落由舊的重複檔案併入，**尚未逐項核對原文**，數字與劑量使用前請先查證。
+### Urine leak
 
-### 移植後泌尿系統併發症
+- 多在術後早期出現，表現為引流量增加；**引流液 creatinine** 可與 lymph 區分。
+- 第一步：檢查或重新放置 Foley，並做移植腎超音波（無水腎不能排除阻塞）。
+- 以 MAG3、CT 或 cystogram 定位。少量者可觀察，引流足夠仍大量漏尿則探查。
+- Distal ureteral necrosis：短段者 reimplantation；長段者可用 native ureter、psoas hitch 或 bladder flap。
 
-#### 常見泌尿併發症
+### Hydronephrosis 與 obstruction
 
-| 併發症 | 發生率 | 說明 |
-|---|---|---|
-| **尿路阻塞（Ureteral obstruction）** | 5-10% | 移植輸尿管狹窄（缺血性或技術因素）、膀胱出口阻塞 |
-| **尿漏（Urine leak）** | 3-8% | 移植腎盂或輸尿管接口滲漏，常因缺血或技術因素 |
-| **膀胱功能障礙** | 變異 | 低 compliance 膀胱導致移植腎高壓性腎損傷 |
-| **抗排斥藥物相關腎毒性** | 常見 | **Calcineurin inhibitors**（Tacrolimus, Cyclosporine）有腎毒性 |
-| **泌尿道感染（UTI）** | 15-30% | 免疫抑制狀態下感染風險增加 |
-| **BK 病毒腎病（BK nephropathy）** | 5-10% | BK virus reactivation 導致移植腎功能下降 |
-| **腎結石** | 1-5% | 免疫抑制導致高鈣尿症、尿酸結石 |
+- 需處置的 ureteral obstruction 最高約 **8%**，半數以上在移植後 **100 天內**。
+- 移植腎阻塞時**可能沒有水腎**，較常以 creatinine 上升表現。
+- 先分辨 **bladder dysfunction**：放導尿管 1–2 週，creatinine 下降即支持；未下降再加 ureteral stent。
 
-#### 尿路阻塞的處理
+### Reflux 與 UTI
 
-| 類型 | 處理方式 |
-|---|---|
-| 早期阻塞（術後 <30 天） | 手術修復（redo ureteroneocystostomy 或 pyeloplasty） |
-| 晚期阻塞（術後 >30 天） | 先嘗試微創（內視鏡擴張、放置支架），失敗則手術 |
+- 移植輸尿管的 reflux **不常規手術**。
+- Endoscopic treatment 緩解率 50%–80%；發生 febrile UTI 者宜做確定性手術，並放 stent。
 
-#### 尿漏的處理
+### 結石
 
-- **確診**：移植腎掃描（Mercaptoacetyltriglycine, MAG3 scan）或引流液分析（肌酐酸）
-- **處理**：經皮腎造口引流 + 放置輸尿管支架；保守失敗則手術修復
+- 移植腎結石最高 5%，多數研究 <1%；膀胱結石較常見，部分與殘留縫線有關。
 
-> **臨床重點** 移植術後需定期監測**移植腎功能**（血清肌酐酸、eGFR）、超音波檢查、以及時偵測泌尿併發症。早期發現與介入可避免移植腎不可逆損傷。
-
-### 免疫抑制方案
-
-#### 常用免疫抑制藥物
-
-| 藥物類別 | 代表藥物 | 機轉 | 副作用 |
-|---|---|---|---|
-| **Calcineurin inhibitors** | Tacrolimus, Cyclosporine | 抑制 T 細胞活化 | 腎毒性、高血壓、神經毒性 |
-| **Antimetabolites** | Mycophenolate mofetil (MMF), Azathioprine | 抑制 DNA 合成 | 骨髓抑制、腸胃不適 |
-| **Corticosteroids** | Prednisolone, Methylprednisolone | 廣效抗發炎、免疫抑制 | 血糖升高、骨質疏鬆、生長遲緩 |
-| **mTOR inhibitors** | Sirolimus (Rapamycin) | 抑制細胞分裂 | 高血脂、傷口癒合延遲 |
-| **Biological agents** | Basiliximab (IL-2R blocker) | 抑制 IL-2 誘導 T 細胞活化 | 過敏反應 |
-
-#### 標準免疫抑制療程
-
-| 時期 | 內容 |
-|---|---|
-| **誘導治療（Induction）** | 高劑量皮質類固醇 + Anti-thymocyte globulin (ATG) 或 Basiliximab |
-| **維持治療（Maintenance）** | Tacrolimus + Mycophenolate mofetil + 低劑量皮質類固醇 |
-
-#### BK 病毒監測
-
-- **血漿 BK virus PCR**：每 3 個月追蹤一次
-- **BK 病毒血症處理**：降低免疫抑制強度（Calcineurin inhibitor 減量或更換為 Sirolimus）
+> Rejection、血管併發症與免疫抑制藥物見 Chapter 47。

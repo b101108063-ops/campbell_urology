@@ -107,20 +107,26 @@ BXO的病因不明，目前無確認之病毒或細菌致病原。治療以**局
 
 ---
 
-## 補充整理（待查證）
+## Micropenis
 
-> 以下段落由舊的重複檔案併入，**尚未逐項核對原文**，數字與劑量使用前請先查證。
+- **定義**：外形正常，但 stretched penile length 低於同齡平均 **≥2.5 SD**；足月新生兒至少應有 1.9 cm。
+- 測量時須把 suprapubic fat pad 完全壓下，並與 **buried** 或 **webbed penis** 區分（後兩者陰莖體正常）。
 
-### 陰莖發育不全（Micropenis）
-
-| 項目 | 說明 |
+| 病因 | 例子 |
 |---|---|
-| **定義** | 陰莖長度 <2.5 個標準差，低於同年齡平均值 |
-| **病因** | 內分泌異常（睾固酮不足）、性腺發育不全、染色體異常 |
+| **Hypogonadotropic hypogonadism**（最常見） | Kallmann、Prader-Willi syndrome |
+| **Hypergonadotropic hypogonadism** | Gonadal dysgenesis、rudimentary testes |
+| **Idiopathic** | 軸線功能正常 |
 
-### 先天性陰莖扭轉（Congenital Penile Torsion）
+- **評估**：karyotype、hCG 刺激前後 testosterone、LH/FSH、glucose、電解質、cortisol、甲狀腺功能、腦部 MRI；會診兒童內分泌科。
+- **治療**：原書為短期 testosterone enanthate IM，共 3 個月，以測試 end-organ response。劑量依兒童內分泌科。
 
-| 項目 | 說明 |
-|---|---|
-| **定義** | 陰莖沿軸線異常扭轉（通常向左）|
-| **治療** | 輕度可觀察；>30 度扭轉需手術矯正（detorsion + 固定）|
+> **臨床重點**：新生兒 micropenis 合併**低血糖**時，要懷疑 congenital hypopituitarism。
+
+---
+
+## Penile torsion
+
+- 陰莖體旋轉，多為**逆時針**（偏病人左側），多數 <60 度，常在包皮環切時才發現。
+- 可能合併 hypospadias、chordee 或 dorsal hood deformity。
+- 若考慮矯正，**先不要做新生兒包皮環切**，留待 detorsion 時一併處理。

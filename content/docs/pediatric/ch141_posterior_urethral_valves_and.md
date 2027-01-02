@@ -144,42 +144,42 @@ VCUG 為確認後尿道瓣膜之**決定性放射學檢查**。
 
 ---
 
-## 補充整理（待查證）
+## 治療
 
-> 以下段落由舊的重複檔案併入，**尚未逐項核對原文**，數字與劑量使用前請先查證。
+### 新生兒初步處置
 
-### 急性期處理
-1. **導尿管引流**（Foley catheter）
-2. **泌尿道感染控制**（靜脈抗生素）
-3. **水電解質平衡糾正**
-4. **營養支持**
+1. 以 **5 或 7-Fr feeding tube** 引流；盡量避免充氣 balloon，以免誘發 spasm 或阻塞 ureteral orifice。
+2. 超音波確認管位。
+3. 矯正電解質，處理感染與呼吸問題。**Pulmonary hypoplasia 是早期死亡主因**。
+4. Creatinine 於出生初期反映母體值，應追蹤至 nadir。
 
-### 手術時機
-| 情況 | 處理 |
+### 手術
+
+| 術式 | 角色 |
 |---|---|
-| 輕度阻塞、無腎功能受損 | 可等至新生兒後期做瓣膜切開 |
-| 嚴重腎功能受損、水電解質失衡 | 先引流（導尿管/膀胱造口），穩定後再做 |
-| 極低體重早產兒 | 先做 **vesicostomy**（膀胱造口），稍後再做確定性手術 |
+| **Cystoscopic valve ablation** | **首選**，可恢復正常膀胱 cycling |
+| **Vesicostomy** | 極低體重、尿道無法容納內視鏡，或 ablation／導尿後腎功能與上泌尿道仍惡化；不會使膀胱失去功能 |
+| **High urinary diversion** | 無腎保護優勢，且需複雜手術復原 |
 
-### 長期併發症
+- 應鼓勵**包皮環切**以降低 UTI，尤其有 reflux 者。
+- Ureteral reimplantation 很少需要；ablation 或 vesicostomy 後 25%–40% 的 reflux 自行緩解。
 
-| 併發症 | 說明 | 發生率 |
-|---|---|---|
-| **慢性腎病**（CKD） | 腎功能進行性下降 | 30-40% |
-| **膀胱功能障礙** | 低 compliant bladder、dysfunctional voiding | 30-50% |
-| **尿失禁** | 膀胱功能障礙導致 | 10-20% |
-| **高血壓** | 逆流性腎病 | 10-20% |
-| **泌尿道感染復發** | 膀胱功能障礙 | 常見 |
+---
 
-> **臨床重點**：即使瓣膜已成功切開，約 **30-40% 的患者**仍會發展為慢性腎病。長期泌尿科追蹤至成年是必要的。
+## Valve bladder 與長期追蹤
 
-### 追蹤
+膀胱隨年齡改變：嬰幼兒期 detrusor hyperreflexia → 壓力下降、容量增加 → 晚期 myogenic failure。
 
-| 項目 | 頻率 |
+- **處置**：timed／double voiding、anticholinergic 或 α-blocker；排空不良加 CIC；**overnight bladder drainage** 可改善水腎、continence 與 UTI。
+
+### 腎臟預後
+
+| 指標 | 意義 |
 |---|---|
-| 超音波 | 每 6-12 個月 |
-| 尿流速圖 | 每 1-2 年 |
-| 尿路動力學（必要時） | 評估膀胱功能 |
-| 血壓 | 每 6 個月 |
-| 腎功能（creatinine, GFR） | 每 6-12 個月 |
-| 尿液檢查 | 每 3-6 個月 |
+| **1 歲 nadir creatinine <0.8 mg/dL** | ESRD 風險低 |
+| **1 歲 creatinine >1.2 mg/dL** | ESRD 風險高 |
+
+- 約 **三分之一**最終進展至 ESRD。
+- 其他不良因子：renal dysplasia、反覆 UTI、bladder dysfunction。
+- **VURD syndrome 對長期腎功能沒有保護作用**。
+- 移植至 valve bladder 可能增加 ureteral obstruction，但 graft loss 未增加；膀胱功能須先處理好。

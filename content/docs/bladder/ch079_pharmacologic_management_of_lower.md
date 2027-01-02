@@ -90,8 +90,8 @@ description: "本章系統性整理下泌尿道症狀（LUTS）之藥物治療�
 | **β3-腎上腺素受體激動劑** | mirabegron | Level 1 | 替代或輔助治療 |
 | **α-腎上腺素受體拮抗劑** | tamsulosin, alfuzosin, silodosin | Level 1 | 排尿期症狀（BOO） |
 | **5-α 還原酶抑制劑** | finasteride, dutasteride | Level 1 | 前列腺肥大相關LUTS |
-| **磷酸二酯酶第五型抑制劑（PDE5I）** | sildenafil, tadalafil | Level 2-3 | 合併勃起功能障礙者 |
-| **環氧化酶抑制劑（COX inhibitors）** | — | Level 3-4 | 特定適應症 |
+| **磷酸二酯酶第五型抑制劑（PDE5I）** | sildenafil, tadalafil, vardenafil | Level 1（Grade B） | 男性 LUTS/OAB |
+| **環氧化酶抑制劑（COX inhibitors）** | indomethacin, flurbiprofen | Level 2（Grade C） | 臨床少用 |
 | **肉毒桿菌毒素（BoNT-A）** | onabotulinumtoxinA | Level 1 | 頑固性OAB/神經源性DO |
 
 ---
@@ -110,3 +110,76 @@ description: "本章系統性整理下泌尿道症狀（LUTS）之藥物治療�
 - 抗膽鹼藥物之臨床效益受限於其**缺乏泌尿選擇性**，導致口乾、便祕、視力障礙、心搏加速及認知功能影響等系統性副作用。
 - **泌尿選擇性（uroselectivity）** 與**器官選擇性（organ selectivity）** 為發展下一代抗膽鹼藥物之核心目標。
 - LUTS 藥物治療須根據**儲尿期症狀（OAB/DO）** 或**排尿期症狀（BOO）** 之主客觀表現，選擇適當藥物類別，並個體化調整劑量。
+
+---
+
+## OAB 藥物的臨床使用
+
+### Antimuscarinic
+
+- 口乾比較：tolterodine 優於 immediate-release oxybutynin；extended-release 劑型較佳。
+- **禁忌**：未治療的 narrow-angle glaucoma。
+- 注意便秘、視力模糊、心搏加快與認知影響；quaternary amine（trospium）較不易進入 CNS。
+
+### β₃-agonist：mirabegron
+
+- 試驗劑量 25、50、100 mg daily，均優於 placebo；改善 urgency incontinence 與 micturition frequency。
+- 不影響排空：男性 BOO 合併 OAB 病人的 flow rate 與 detrusor pressure 無惡化。
+- 較少口乾，但應**監測血壓與心率**。
+
+> **外部補充**：美國仿單的常用劑量為 25–50 mg daily，且不建議用於嚴重未控制高血壓；用藥前請查本地仿單。
+
+### OnabotulinumtoxinA
+
+| 項目 | 重點 |
+|---|---|
+| **Idiopathic OAB** | 100 U intradetrusor |
+| **Neurogenic DO** | 劑量與 idiopathic 不同（研究使用至 300 U；**外部補充**：核准劑量為 200 U） |
+| **常見副作用** | 疼痛、UTI、輕微 hematuria |
+| **重要風險** | **尿滯留**，可自行排尿者須事先告知並同意可能需 CIC |
+| **謹慎使用** | 兒童、肺功能差、**myasthenia gravis**；避免合併 aminoglycoside |
+
+不同 botulinum toxin 產品的單位**不可互換**。
+
+### 證據不足或無效
+
+- Calcium antagonist、potassium channel opener：無臨床證據支持。
+- α₁-blocker 對**女性 OAB** 無效。
+
+---
+
+## Nocturia：desmopressin
+
+- 用於 **nocturnal polyuria**。
+- 最重要的不良反應為 **hyponatremia**：高齡、女性、心臟病、24 小時尿量多者風險較高。
+- 原書：**≥65 歲目前不建議起始使用**。
+- MELT 劑型：女性 25 µg、男性 50–100 µg。
+- 用藥前與早期監測血鈉，並限制夜間飲水。
+
+---
+
+## 男性 LUTS 合併治療
+
+| 組合 | 機轉 |
+|---|---|
+| **α₁-blocker + 5α-reductase inhibitor** | 降低平滑肌張力 + 縮小攝護腺 |
+| **α₁-blocker + antimuscarinic** | 同時處理 voiding 與 storage symptom |
+| **α₁-blocker + PDE5 inhibitor** | 作用機轉互補；**注意低血壓（外部補充）** |
+
+---
+
+## Stress urinary incontinence
+
+| 藥物 | 結論 |
+|---|---|
+| **口服 estrogen ± progestogen** | 增加或惡化停經後女性尿失禁，**不建議用於治療** |
+| **Vaginal estrogen** | 可能改善 OAB 症狀，但不是 SUI 的有效治療 |
+| **α-agonist** | 因副作用與療效不足，已大致棄用 |
+| **Duloxetine** | 歐盟核准用於女性中重度 SUI；美國未核准此適應症 |
+
+---
+
+## Detrusor underactivity
+
+- **沒有確定有效的藥物**。
+- **Bethanechol** 缺乏可重現的 urodynamic 療效證據，不建議常規使用。

@@ -123,35 +123,28 @@ weight: 149
 
 ---
 
-## 補充整理（待查證）
+## MRKH syndrome 的評估與治療
 
-> 以下段落由舊的重複檔案併入，**尚未逐項核對原文**，數字與劑量使用前請先查證。
+- 46,XX、卵巢功能與第二性徵正常，最常以 **primary amenorrhea** 表現。
+- 約三分之一有上泌尿道異常，**幾乎都在 atypical form（type B）**，以單側 renal agenesis 或 ectopia 為主。
+- **MRI** 為 müllerian 解剖的 gold standard；同時以超音波篩檢腎臟。
 
-### 先天性陰道發育不全
-（Müllerian Agenesis / Mayer-Rokitansky-Küster-Hauser Syndrome, MRKH）
+### 治療
 
-| 項目 | 說明 |
+| 方法 | 重點 |
 |---|---|
-| **定義** | 先天性子宮與陰道上部發育不全或缺如，染色體為 46,XX，性腺（卵巢）功能正常 |
-| **發生率** | 約 1/4,500 女性新生兒 |
-| **臨床表現** | 原發性閉經（從未有月經）、正常乳房與陰毛發育、正常女性外觀 |
-| **伴隨異常** | 30-50% 伴有腎臟異常（單側腎發育不全最常見）、10-15% 伴有脊椎異常 |
+| **Progressive perineal dilation**（Frank、Ingram） | **第一線**；69 人系列成功率 88%，已有 vaginal dimple 者效果最好 |
+| **Vecchietti** | 以縫線逐步牽引，可腹腔鏡輔助 |
+| **McIndoe（split-thickness skin graft）** | 術後 vaginal stenosis 多於腸道重建 |
+| **Bowel neovagina** | 使用 ileum 的 stenosis 多於大腸 |
 
-**診斷**：
-- **身體檢查**：外生殖器正常，陰道短淺或缺如
-- **超音波**：確認無子宮或子宮發育不良
-- **MRI**：詳細評估骨盆腔結構
+> **臨床重點**：Cervical agenesis 者應避免把陰道重建直接接到子宮，有致命性上行感染風險。
 
-**治療**：
-| 方法 | 說明 |
-|---|---|
-| **非手術：陰道擴張（Vaginal dilation）** | 使用 Progressive vaginal dilators，75-90% 成功率；需每日使用 20-30 分鐘，維持 6-12 個月 |
-| **手術：陰道重建（Vaginoplasty）** | McIndoe 手術（使用 split-thickness skin graft）、Vecchietti 手術（機械性拉出）、或腸道陰道成形術（Sigmoid vaginoplasty） |
+---
 
-### 縱向陰道隔膜（Longitudinal Vaginal Septum）
+## Lateral fusion 異常
 
-| 項目 | 說明 |
-|---|---|
-| **病因** | 常與雙子宮（didelphys）或雙角子宮（bicornuate）共存 |
-| **臨床表現** | 通常無症狀，可能導致性交困難或衛生棉使用不便 |
-| **治療** | 無症狀者不需治療；有症狀者可手術切除隔膜 |
+- 多數無症狀，不需手術。
+- **Uterus didelphys**：兩個子宮腔與子宮頸，最高 75% 合併 septate vagina；多數生育結果尚可。性交、陰道生產困難或需用兩個衛生棉條時，才切除 vaginal septum。
+- **Bicornuate uterus**：原書表示，除反覆流產外很少需要切開 uterine septum。
+- **合併單側阻塞**：側壁藍色膨出的腫塊，**常合併同側腎臟異常**，以超音波與 MRI 評估。

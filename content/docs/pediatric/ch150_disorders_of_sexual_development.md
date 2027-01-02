@@ -104,75 +104,55 @@ description: "性發育障礙之病因學、臨床評估與內科治療管理"
 
 ---
 
-## 補充整理（待查證）
+## Ambiguous genitalia 的評估
 
-> 以下段落由舊的重複檔案併入，**尚未逐項核對原文**，數字與劑量使用前請先查證。
+### 身體檢查
+
+- **可觸及性腺**幾乎排除單純 virilized 46,XX，因為卵巢不會下降；高度提示 testis（少數為 ovotestis）。
+- **雙側性腺摸不到**，或 **hypospadias 合併單側摸不到的睪丸**，在證實前都應視為 DSD。
+- 測量 stretched penile length（美國足月男嬰平均約 3.5 cm）。
+
+| Hypospadias + cryptorchidism | DSD 機率 |
+|---|---|
+| 單側，可觸及 | 15% |
+| 單側，不可觸及 | 50% |
+| 雙側，皆可觸及 | 16% |
+| 雙側，其中一側不可觸及 | 47% |
+| 尿道口位於 posterior | 65% |
+
+### 檢查
+
+1. **Karyotype**：新生兒期立即送檢。
+2. **Pelvic ultrasound**：看子宮、性腺與 adrenal。
+3. **17-hydroxyprogesterone**：升高提示 CAH。
 
 ### 診斷流程
 
-#### 初步評估
+| 性腺 | Müllerian structure | 17-OHP／karyotype | 主要考量 |
+|---|---|---|---|
+| 可觸及 | 無 | XY | Undermasculinized male |
+| 可觸及 | 有 | 正常 | Mixed 或 partial gonadal dysgenesis、ovotesticular DSD |
+| 不可觸及 | 有 | 升高，XX | **CAH** |
+| 不可觸及 | 有 | 正常 | Nonadrenal masculinized female、gonadal dysgenesis、ovotesticular DSD |
 
-| 評估項目 | 目的 |
+---
+
+## CAH 的治療
+
+- 21-hydroxylase deficiency 的 classic form：75% salt wasting、25% simple virilizing。
+- **Hydrocortisone** 補充不足並抑制 ACTH；以早晨 17-OHP 追蹤。
+- Salt-losing form 另需 mineralocorticoid 與增加鹽分攝取。
+
+> **臨床重點**：疑似 CAH 的新生兒要追蹤電解質，salt-wasting crisis 可致命。
+
+---
+
+## 性腺腫瘤風險
+
+| 風險 | 疾病 |
 |---|---|
-| **詳細病史** | 家族史、死產史、新生兒死亡、母親藥物暴露 |
-| **身體檢查** | 外生殖器評分（Quigley score）、性腺是否可觸及、有無子宮 |
-| **染色體分析（Karyotype）** | 確認染色體性別（30 個細胞分析） |
-| **SRY 基因檢測** | 確認 Y 染色體性決定區 |
+| **High** | Gonadal dysgenesis（Y+、腹腔內）15%–35%；PAIS 非陰囊 50%；Frasier 60%；Denys-Drash（Y+）40% |
+| **Intermediate** | Turner（Y+）12%；17β-HSD deficiency 28% |
+| **Low** | CAIS 2%；ovotesticular DSD 3%；Turner（Y−）1% |
 
-#### 內分泌評估
-
-| 檢查 | 說明 |
-|---|---|
-| **17-hydroxyprogesterone (17-OHP)** | CAH 篩檢（21-hydroxylase缺乏） |
-| **Androstenedione、DHEA、睾酮、DHT** | 雄激素合成路徑評估 |
-| **AMH（Anti-Müllerian Hormone）** | 評估性腺功能；CAIS 時升高 |
-| **LH、FSH** | 性腺功能評估；CAIS 時升高 |
-| **hCG 刺激試驗** | 評估睪丸間質細胞（Leydig cell）功能 |
-
-#### 影像學檢查
-
-| 檢查 | 說明 |
-|---|---|
-| **骨盆腔超音波** | 評估子宮、卵巢/睪丸結構 |
-| **MRI** | 更精確評估性腺位置（腹腔內、盆腔） |
-| **泌尿系統超音波** | 評估腎臟結構（CAH、Denys-Drash 綜合徵常合併腎臟病變） |
-
-#### 性腺活檢
-
-- 染色體分析無法確診時，可考慮**腹腔鏡性腺活檢**
-- 目的：確認性腺組織類型（卵巢、睪丸、或卵睪）
-- 注意：**性腺切片可能增加腫瘤（性腺母細胞瘤）風險**，需審慎評估
-
-### 治療
-
-#### 內分泌治療
-
-| 疾病 | 治療 |
-|---|---|
-| **CAH** | 皮質類固醇替代（氫化可的松、氟氫可的松）|
-| **CAIS/PAIS** | 青春期後補充雌激素（維持乳房發育、骨質健康） |
-| **5-alpha reductase deficiency** | 青春期後補充睾酮（促進男性化） |
-
-#### 手術治療
-
-| 手術 | 適應症 |
-|---|---|
-| **陰蒂縮小術（Clitoroplasty）** | 嚴重陰蒂肥大（Prader III-IV），影響生活品質 |
-| **陰唇整型術（Labioplasty）** | 陰唇融合、影響日常生活或衛生 |
-| **陰道重建（Vaginoplasty）** | 陰道缺如或狹窄，影響性交或月經流出 |
-| **性腺切除術（Gonadectomy）** | CAIS/PAIS/MGD 中有腫瘤風險的性腺（性腺母細胞瘤風險增加）|
-| **睪丸固定術（Orchiopexy）** | PAIS/MGD 中睪丸在腹腔內或腹股溝 |
-
-**陰道重建時機**：
-- 傳統觀點：青春期前早期手術
-- 現代觀點：**建議等患者足夠大，能參與決策**，多數患者青春期後才需手術
-- 技術：**Vecchietti 手術**（機械性陰道形成）、**McIndoe 手術**（使用口腔黏膜或皮膚移植）、**Daniels 手術**（使用乙狀結腸）
-
-#### 長期追蹤
-
-| 追蹤項目 | 內容 |
-|---|---|
-| **生長發育** | 身高、體重、生長曲線、骨齡 |
-| **內分泌功能** | 腎上腺功能、性腺功能、骨質密度 |
-| **腫瘤篩檢** | 性腺超音波、腫瘤標記（AFP、β-hCG、CA125）|
-| **心理社會支持** | 心理健康、性功能、生活質量 |
+性別養育決定須考量診斷、生育潛力、androgen 反應與解剖，由多專科團隊與家屬共同討論；這是仍有爭議的領域，本筆記不列固定建議。

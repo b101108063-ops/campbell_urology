@@ -92,3 +92,66 @@ description: "Chapter 53 腎臟與輸尿管結石的手術治療歷史、體外�
 > **臨床重點**
 > - 完全鹿角狀結石通常為**感染性結石（struvite）**，需積極處理
 > - 現今首選治療為**經皮腎臟鏡取石術（PCNL）**，SWL 作為輔助或小結石的主要治療
+
+---
+
+## 腎結石：治療選擇
+
+### 是否需要處理
+
+- **應處理**：疼痛、感染、阻塞、持續生長、顯著血尿。
+- **無症狀**：可追蹤，但 50%–80% 會出現症狀或變大。Renal pelvis 結石與 >15 mm 者風險較高。
+
+### 依大小與位置
+
+| 結石 | 首選 | 備註 |
+|---|---|---|
+| **<1 cm、非 lower pole** | SWL 或 ureteroscopy（URS） | SWL 在 ≤1 cm、≤800–900 HU 時成功率最高 |
+| **1–2 cm** | 依密度、體型、解剖選 SWL、URS 或 PCNL | 有 SWL 不利因子時傾向 URS／PCNL |
+| **>2 cm 或 staghorn** | **PCNL** | 所有密度與位置成功率皆最高 |
+| **Lower pole >1 cm** | URS 或 PCNL | SWL stone-free rate 差 |
+
+### SWL
+
+| 禁忌症 | 成功率低的因子 |
+|---|---|
+| **懷孕** | Cystine、brushite、calcium oxalate monohydrate、matrix |
+| 未矯正的 coagulopathy | ≥1000 HU |
+| 未治療的 UTI | Skin-to-stone distance >10 cm |
+| 鄰近動脈瘤 | Horseshoe kidney、calyceal diverticulum |
+| 結石遠端阻塞 | 不利的 lower pole 解剖 |
+| 無法定位結石 | |
+
+- **URS 可在持續抗凝或抗血小板治療下安全施行**；SWL 與 PCNL 則否。
+- PCNL 與 URS 成效不受 BMI 影響，SWL 隨肥胖下降。
+
+---
+
+## 輸尿管結石：治療選擇
+
+### 自行排出機率
+
+| 大小 | 自行排出 |
+|---|---|
+| <5 mm | 約 77% |
+| >5 mm | 約 46% |
+
+- **Medical expulsive therapy（MET）**：≤5 mm 者合理，≤10 mm 也可嘗試。原書認為 α-blocker 較佳，排出率絕對增加 29%。
+- **不再觀察**：久未移動、反覆劇痛，或病人要求。
+
+> **外部補充**：11e 後的大型 RCT（如 SUSPEND）未能證實 tamsulosin 對整體輸尿管結石有效，效益可能限於較大的 distal stone。
+
+### 手術
+
+SWL 與 URS 在輸尿管各位置**都是第一線**；>10 mm 者較常需要額外處置。
+
+> **急症**：阻塞合併發燒或 UTI 徵象，須**緊急以 stent 或 nephrostomy 引流**。感染控制後才處理結石。
+
+---
+
+## 特殊情況
+
+- 確定性治療應在**尿液無菌**時進行。
+- UPJO、infundibular stenosis、horseshoe kidney 等引流問題須一併處理。
+- 分側腎功能 **≤15%** 且有症狀者，考慮 nephrectomy。
+- **殘石**：≤4 mm、無症狀、無阻塞、無感染曾稱為 clinically insignificant residual fragment，但仍可能生長或造成症狀，應追蹤。
