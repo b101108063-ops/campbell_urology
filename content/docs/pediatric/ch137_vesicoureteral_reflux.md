@@ -135,7 +135,7 @@ description: "膀胱輸尿管逆流（Vesicoureteral Reflux, VUR）"
 ### 手術治療
 
 #### 內視鏡注射（Deflux®）
-polydimethylsiloxane 注射至輸尿管口下方。
+Dextranomer/hyaluronic acid copolymer（DX/HA）注射至輸尿管口下方。Polydimethylsiloxane 是另一種材料（Macroplastique），並非 Deflux。
 
 | 等級 | 成功率 |
 |---|---|

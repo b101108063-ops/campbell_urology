@@ -2,137 +2,167 @@
 title: "Chapter 3 Urinary Tract Imaging: Basic Principles of Urologic Ultrasonography"
 weight: 3
 section: "General Principles"
-description: "實證醫學原則與泌尿科結果研究"
+description: "泌尿超音波的物理原理、artifact、安全指標，以及腎臟、膀胱、陰囊、陰莖與 TRUS 的臨床應用"
 ---
 
 ## 📖 導讀
 
-實證醫學（Evidence-Based Medicine）是現代泌尿科照護的核心方法論。本章節探討**結果研究**（outcomes research）的框架，包括醫療價值衡量、照護變異性分析、以及**美國泌尿科疾病負擔**（Urologic Diseases in America）資料庫的應用。**照護變異性**（variation in care）是理解醫療效率與公平的關鍵概念；同樣的手術在不同地區可能出現截然不同的結果與成本。了解這些概念有助於泌尿科醫師在臨床決策中整合最新證據，為患者提供最佳照護。
+超音波是泌尿科醫師在門診與手術室最常自行操作的影像工具。本章分兩部分：**物理原理**（解析度、衰減、artifact、Doppler、elastography、安全指標）與**各器官的掃描重點**（探頭選擇、正常值、限制）。核心取捨是：**頻率越高，axial resolution 越好，但穿透越淺**。
 
 ---
 
-## 醫療價值與成本效益
+## 物理原理
 
-### 價值的定義
+### 基本參數
 
-> **臨床重點** 醫療服務的「價值」= **品質 ÷ 成本**（Value = Quality / Cost）。沒有良好結果的昂貴醫療投入並不產生價值。最終的價值衡量標準是**平均餘命除以成本**。
+- 探頭晶體以 **piezoelectric effect** 產生縱波；探頭超過 99% 的時間在接收訊號。
+- 泌尿影像常用頻率 **3.5–12 MHz**；組織平均聲速 **1540 m/sec**。
+- 速度 = 頻率 × 波長，因此頻率上升時波長變短。
 
-美國在 34 個 OECD 國家中，醫療總支出排名第一，但平均餘命僅排名第 26 位，反映出**醫療成本與結果之間的嚴重失衡**。
+### 解析度
 
-### 泌尿科常見的高負擔疾病
+| 類型 | 定義 | 決定因素 |
+|---|---|---|
+| **Axial** | 分辨沿聲波方向的兩物 | 頻率，越高越好 |
+| **Lateral** | 分辨與探頭等距的兩物 | Beam 的聚焦寬度，focal zone 應放在目標深度 |
 
-| 疾病 | 影響 |
-|-----|-----|
-| **尿路結石**（urolithiasis） | 復發率高，治療變異大 |
-| **泌尿道感染**（UTI） | 發生率高，抗生素使用量大 |
-| **尿失禁**（urinary incontinence） | 顯著影響生活品質 |
-| **良性前列腺肥大**（BPH） | 老年男性常見 |
+表淺構造（testis、兒童腎臟）用 6–10 MHz；深部構造（成人右腎、膀胱）用 3.5–5 MHz。
 
----
+### 衰減機轉
 
-## 照護變異性（Variation in Care）
+| 機轉 | 說明 |
+|---|---|
+| **Reflection** | 成像的關鍵；反射量取決於兩組織的 **impedance** 差 |
+| **Scattering** | 打到小或不規則物體，形成 speckle（如 testis 的細緻回音） |
+| **Interference** | 聲波同相增強、反相減弱 |
+| **Absorption** | 轉為熱能，與頻率成正比 |
 
-### Dartmouth Atlas 研究
+### Artifact
 
-> **臨床重點** Dartmouth Atlas Project 20 多年來記錄了美國醫療資源分配與使用的巨大變異。研究顯示，醫療支出與結果之間**沒有顯著相關性**，暗示良好的結果可以用較低成本達成。
-
-- **地域變異**：不同地區的手術率、檢查率、住院率差異可達 2-3 倍
-- **生命末期照護變異**：最為顯著
-- **不符患者偏好**：高變異區域的手術往往與患者意願不符
-
-### 泌尿科的照護變異
-
-| 領域 | 變異內容 |
-|-----|---------|
-| **攝護腺癌影像檢查** | 適應症影像與非適應症影像的比例高度相關 |
-| **機器人手術引進** | 機器人採購後，機器人與開放手術數量皆增加 |
-| **門診手術中心** | 設立後選擇性手術使用率上升 |
-| **碎石機所有權** | 影響結石治療方式的選擇 |
-| **膀胱癌費用與存活** | 高費用區使用更多服務，但**低費用區的癌症特定存活反而較佳** |
-
-> **臨床重點** 機器手臂輔助攝護腺切除術（robotic prostatectomy）的引進，與攝護腺癌手術治療數量的**整體增加**在地理與時間上高度相關，引發對**過度治療**（overtreatment）的擔憂。
-
-### 實證醫學傳播的障礙
-
-部分具有證據基礎的技術反而**傳播緩慢**：
-
-- **腹腔鏡根除性腎切除術**的採納程度不一致
-- **部分腎切除術**（partial nephrectomy）用於小型腎腫瘤的推廣受限於**醫師偏好**
-- **膀胱切除術後尿路重建**的品質差異大
+| Artifact | 成因 | 臨床例子 |
+|---|---|---|
+| **Acoustic shadowing** | 介面強反射或衰減 | 結石後方暗影；結石可呈新月形，影響大小測量 |
+| **Increased through-transmission** | 液體衰減少，後方變亮 | Simple cyst 後方增強 |
+| **Edging artifact** | 曲面在 critical angle 折射 | Testis 上極、TRUS 下的攝護腺側葉 |
+| **Reverberation** | 強反射面間來回反射 | 等距遞減回音；腸氣的 comet tail |
 
 ---
 
-## 結果研究的類型與品質測量
+## 成像模式
 
-### 照護品質的兩大面向
+| 模式 | 特點 |
+|---|---|
+| **Gray-scale（B-mode）** | 最常用，以亮度代表回音振幅 |
+| **Color Doppler** | 顯示速度與方向；慣例藍色遠離、紅色朝向探頭 |
+| **Spectral Doppler** | 可算 **resistive index（RI）=（PSV − EDV）/ PSV** |
+| **Power Doppler** | 不顯示方向與速度，但敏感度為 color Doppler 的 3–5 倍，且較不受角度影響 |
+| **Harmonic scanning** | 減少雜訊與 artifact |
+| **Spatial compounding** | 多角度合成，影像更清晰 |
+| **Microbubble contrast** | 增強血管回音；原書當時視為 investigational |
 
-| 面向 | 定義 | 測量主體 |
-|-----|-----|---------|
-| **內容品質**（Content quality） | 技術層面的照護品質與流程 | 醫療提供方 |
-| **遞送品質**（Delivery quality） | 人際關係與患者滿意度 | 患者與照護者 |
+### Sonoelastography
 
-### 持續品質改善（Continuous Quality Improvement, CQI）
+| 類型 | 原理 | 限制 |
+|---|---|---|
+| **Real-time（RTE）** | 手動加壓 | 定性、操作者依賴，無法得到絕對硬度 |
+| **Shear wave（SWE）** | 機器產生 shear wave，E = 3ρc² | 可定量；但訊號弱、傳播距離短 |
 
-> **臨床重點** 電子健康紀錄（EHR）是持續品質改善的核心工具，可在前端（醫囑輸入、臨床路徑）與後端（資料擷取、報表）同時提升品質。2009 年 HITECH 法案推動 EHR 的「有意義使用」（meaningful use），2015 年起未採用者將受罰。
-
-### 美國泌尿科疾病資料庫（Urologic Diseases in America）
-
-由 **NIDDK** 資助的「Urologic Diseases in America」計畫，系統性記錄：
-
-- 資源使用趨勢
-- 照護模式
-- 醫療成本
-- 結果與流行病學
-
-### 實證照護改善實例
-
-| 疾病 | 改善措施 | 成效 |
-|-----|---------|-----|
-| 膀胱癌 | 戒菸輔導 | 新診斷膀胱癌吸菸者戒菸率為一般族群的 **5 倍** |
-| 腎細胞癌 | 部分腎切除取代根除性腎切除 | 減少洗腎服務、透析通路手術、腎移植需求 |
-| 攝護腺癌 | 標準化臨床演算法 | 治療失敗後的照護模式更一致 |
-| 門診泌尿科手術 | 手術地點品質差異管理 | 減少不良事件 |
+顏色代表的軟硬由廠商設定，判讀前先看 color bar。
 
 ---
 
-## 實證醫學於泌尿科的應用原則
+## 影像描述與安全
 
-### AUA 指引的臨床應用
+- **回音基準**：以肝臟為參考，分 hypoechoic、isoechoic、hyperechoic、anechoic。高含水偏暗，高含脂偏亮。
+- **方向**：上端在影像左側、下端在右側；成對器官必須標示左右。
 
-美國泌尿科協會（AUA）發布的臨床指引，是以系統性文獻回顧與證據分級為基礎。醫師應：
+| 指標 | 意義 | 原書建議 |
+|---|---|---|
+| **Mechanical index（MI）** | Cavitation 機率 | 不含氣組織 ≤0.7 風險低；鄰近肺或腸且 >0.4 時應限制掃描時間 |
+| **Thermal index（TI）** | 組織升溫 1°C 的機率 | 多數泌尿檢查應 <2 |
 
-1. 熟悉相關 AUA 指引的適用範圍
-2. 將指引與個別患者狀況相結合
-3. 了解指引的證據等級（level of evidence）
-
-### 證據品質等級（GRADE System）
-
-| 證據等級 | 說明 |
-|---------|-----|
-| 高（A） | 非常確信真正的效果接近估計效果 |
-| 中（B） | 對效果估計有中等信心 |
-| 低（C） | 對效果估計的信心有限 |
-| 極低（D） | 對效果估計幾乎沒有信心 |
-
-> **臨床重點** 泌尿科臨床決策應結合**最佳現有證據**、**臨床專業**與**患者價值觀**三要素。冰冷的統計數字需轉化為患者可理解的風險與收益資訊。
-
-### 研究類型與證據強度
-
-| 研究類型 | 證據強度 | 限制 |
-|---------|---------|-----|
-| 隨機對照試驗（RCT） | 高 | 外部效度、執行困難 |
-| 世代研究（Cohort study） | 中 | 混淆因子 |
-| 病例對照研究 | 中低 | 回憶偏差 |
-| 病例報告 | 低 | 無對照組 |
+> **臨床重點**：MI 與 TI **不是安全上限**。遵守 **ALARA** 原則，最重要的安全因素是受過訓練的操作者。
 
 ---
 
-## 國家品質測量與報告系統
+## 腎臟超音波
 
-| 組織 | 功能 |
-|-----|-----|
-| **ECRI Institute**（www.ecri.org） | 收集分析不良事件與「近乎失誤」資料 |
-| **NCQA**（www.ncqa.org） | 比較美國健康計畫績效 |
-| **The Joint Commission（TJC）** | 醫院認證與品質標準 |
+- **探頭**：curved array 3.5–5 MHz；術中或腹腔鏡用 linear 6–10 MHz。
+- **左腎**較難掃，因位置較高、脾彎腸氣多，且缺少肝臟作為 acoustic window，常需側臥。
 
-> **臨床重點** 描述性品質測量大量存在，但真正能影響結果的測量必須基於可靠證據、具可行性，並有資源投入追蹤與改善。2005 年美國國會通過《患者安全與品質促進法案》，推動醫療績效資訊的收集與傳播。
+| 正常值（成人） | 數值 |
+|---|---|
+| 長度 | 10–12 cm |
+| 寬度 | 4–5 cm |
+| Cortical thickness | >7 mm |
+| Parenchymal thickness | >15 mm |
+| Cortex 回音 | 通常低於肝臟；慢性腎病時變薄，且等於或高於肝臟 |
+
+> **臨床重點**
+> - 對 **<2 cm** 的腎腫塊敏感度差。
+> - Angiomyolipoma 典型為 hyperechoic，但部分小型 RCC 也是，**超音波無法可靠區分**。
+
+---
+
+## 經腹骨盆超音波
+
+- **探頭**：curved array 3.5–5 MHz，膀胱中度充盈時掃描。
+- **膀胱容量** = 寬 × 高 × 長 × **0.625**；100–500 mL 時與實際值相差約 10%–20%。
+- **攝護腺體積** = 寬 × 高 × 長 × **0.523**。
+- **Ureteral jet**：需連續觀察達 10 分鐘才能認定缺如。
+- **Bladder outlet obstruction**：bladder wall thickness 的預測力優於 free uroflowmetry、PVR 與攝護腺體積；**intravesical prostatic protrusion** 與 urodynamics 結果相關良好。
+
+> **臨床重點**：自動 bladder scanner **不是影像檢查**。肥胖、血塊、腹水、膀胱憩室、urinoma 或 lymphocele 都可能造成殘尿量錯誤。
+
+---
+
+## 陰囊超音波
+
+- **探頭**：linear 7–18 MHz；輕觸並用足量 gel，過度加壓會改變回音與體積。
+- 必須**左右比較**：lymphoma 或 leukemia 浸潤可呈單側瀰漫均勻 hypoechoic。
+- **Mediastinum testis** 為正常的 hyperechoic 線狀構造。
+- 正常 intratesticular PSV 平均 <10 cm/sec；**RI >0.6** 提示 spermatogenesis 受損。
+- RTE 分辨良惡性病灶的研究中，準確度為 94%–96%，但原書認為仍不足以取代手術決策。
+
+> **臨床重點（torsion）**
+> - 特徵是 **intratesticular 血流消失**；paratesticular 側支血流可在數小時內出現，不可誤認為正常。
+> - 須與對側比較，確認 Doppler 設定足以偵測血流。
+> - 超音波不能確診 torsion，最終由手術或病理確認。
+
+---
+
+## 陰莖與尿道超音波
+
+- **探頭**：linear 12–18 MHz；近端海綿體與 bulbar urethra 由會陰掃描。
+- 評估 stricture 時可逆行注入無菌 gel 撐開尿道。
+
+| 藥物誘發後 cavernosal artery PSV | 判讀 |
+|---|---|
+| **<25 cm/sec** | Arteriogenic ED |
+| **25–35 cm/sec** | 不確定；看兩側 PSV 差 >10 cm/sec、局部狹窄、血流逆轉 |
+| **≥35 cm/sec** | 動脈供應足夠 |
+
+其他支持 arteriogenic ED 的條件：動脈擴張 <75%、acceleration time >110 msec。
+
+> **臨床重點**：Arteriogenic ED 可能是全身血管疾病的早期表現，應評估心血管風險。
+
+---
+
+## Transrectal ultrasonography（TRUS）
+
+- **探頭**：7.5–10 MHz，biplanar、end-fire 或 side-fire；插入前必須先做 DRE。
+- **系統掃描**：base 到 apex、seminal vesicles、rectal wall，測量三徑並計算體積與 PSA density。
+- **年輕男性**：peripheral zone 常較亮，central 與 transition zone 難以區分。
+- **年長男性**：transition zone 增大且清楚，central zone 難辨識。
+- **應用**：biopsy、abscess 引流、阻塞 ejaculatory duct 的 midline cyst 抽吸（常再積液）、不孕評估。
+
+切片技術詳見 Chapter 109。
+
+---
+
+## 重點整理
+
+1. 高頻率換取解析度，低頻率換取深度。
+2. Artifact 可誤導，也可協助診斷（結石 shadowing、cyst 後方增強）。
+3. 小型 hyperechoic 腎腫塊不可只憑超音波診斷為 angiomyolipoma。
+4. 懷疑 testicular torsion 時，超音波不應延誤手術探查。

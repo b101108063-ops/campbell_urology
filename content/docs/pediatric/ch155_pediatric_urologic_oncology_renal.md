@@ -179,3 +179,75 @@ Shimada 分級系統可獨立預測預後（Shimada et al, 1984）。
 | **預後因子** | 年齡、分期、MYCN 放大與否為最重要的獨立預後因子 |
 | **風險分層** | 低/中/高風險決定治療強度；嬰兒 4S 期多為低風險 |
 | **Opsoclonus-myoclonus** | 預後佳但神經後遺症常見，需長期復健與追蹤 |
+
+---
+
+## Wilms tumor（nephroblastoma）
+
+### 流行病學
+
+- 占 15 歲以下兒童腎臟惡性腫瘤的 95%；診斷年齡中位 3.5 歲，>80% 在 5 歲前。
+- 雙側同時發生 5%–7%；約 10% 合併先天異常或症候群。
+
+### 相關症候群
+
+| 症候群 | 基因 | Wilms tumor 風險 |
+|---|---|---|
+| **WAGR** | WT1（11p13） | 50% |
+| **Denys-Drash** | WT1 | 50% |
+| **Frasier** | WT1 | 5%–10% |
+| **Beckwith-Wiedemann** | 11p15 | 5%–10% |
+| **Familial Wilms tumor** | FWT1、FWT2 | 30% |
+| **Perlman** | — | >20% |
+
+風險 >5% 者建議每 **3–4 個月**腎臟超音波篩檢。
+
+### 病理與預後因子
+
+- **Favorable histology**：典型為 blastemal、stromal、epithelial 三相。
+- **Anaplasia**：預後不良。
+- **LOH 1p 與 16q**：復發風險增加。
+
+### COG 分期
+
+| Stage | 定義 |
+|---|---|
+| **I** | 侷限於腎臟並完全切除；capsule 完整、無破裂、無 renal sinus 延伸 |
+| **II** | 超出 capsule 或侵犯 renal sinus／腎外血管，但完全切除 |
+| **III** | 腹部內殘留：淋巴結陽性、**任何 tumor spillage**、腹膜植入、切緣陽性或未完全切除 |
+| **IV** | 血行轉移（肺、肝、骨、腦） |
+| **V** | 診斷時雙側 |
+
+### 手術原則
+
+- **Transperitoneal radical nephrectomy** 為多數病人的初始治療（COG）。
+- 必須**採樣淋巴結**，不需 formal RPLND。
+- 避免腫瘤破裂；spillage 會升為 stage III 並增加局部復發。
+- 術前 CT/MRI 顯示對側腎正常時，不需常規探查。
+- 結紮前觸診 renal vein 與 IVC；約 6% 延伸至 IVC。
+
+### 治療策略
+
+| 情境 | 治療 |
+|---|---|
+| **Stage I–II FH** | Vincristine（VCR）+ dactinomycin（AMD） |
+| **Stage III FH** | VCR + AMD + doxorubicin（DOX）+ flank／abdominal RT |
+| **Stage I–II FH 合併 LOH 1p 與 16q** | 加 DOX |
+| **肺轉移** | 三藥 6 週後依反應決定是否加強化療與 lung RT |
+| **Bilateral** | **先化療 6 週**，再做 renal-sparing surgery；影像典型者不需切片 |
+
+- **COG**：先手術；**SIOP**：先術前化療，可降低破裂率並使分期下降。
+
+> 上述方案依 11e 整理；兒童化療須依現行 protocol，由兒童腫瘤團隊決定。
+
+---
+
+## 其他兒童腎臟腫瘤
+
+| 腫瘤 | 重點 |
+|---|---|
+| **Congenital mesoblastic nephroma** | 嬰兒最常見的腎臟腫瘤 |
+| **Clear cell sarcoma** | 易骨與腦轉移，需 skeletal survey、bone scan 與腦部影像 |
+| **Rhabdoid tumor** | 常見腦部病灶，預後差 |
+| **RCC** | 青少年較多，常有 Xp11.2（TFE3）translocation |
+| **Angiomyolipoma** | 最高 80% 的 TSC 病人會發生；mTOR inhibitor 可縮小腫瘤 |

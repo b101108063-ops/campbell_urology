@@ -81,3 +81,70 @@ OAB 之症狀核心——急尿感——主要源自傳入（afferent）訊號�
 - **逼尿肌收縮力**由傳出神經、間質細胞共同驅動；微動收縮於正常儲尿時存在，於 OAB 時趨於多灶性與過度化。
 - **中樞神經系統多層次整合**（尤其是中腦與腦幹）為泌尿生殖道反射之核心調控樞紐。
 - **神經源性假說**認為 DO 來自神經介導之逼尿肌廣泛性興奮；**整合假說**則強調泌尿道上皮與間質細胞在觸發與分布病理興奮中之關鍵角色。
+
+---
+
+## 臨床評估
+
+**必要項目**：詳細病史、身體檢查、urinalysis，以排除感染、惡性腫瘤、神經疾病與高殘尿。
+
+| 工具 | 角色 |
+|---|---|
+| **Frequency volume chart／bladder diary** | 客觀評估 frequency、nocturia，可發現 nocturnal polyuria |
+| **症狀問卷**（ICIQ、OAB-q） | 基線與療效追蹤，比病人印象可靠 |
+| **Urodynamics、cystoscopy、超音波** | **單純病例的初步評估不需要** |
+
+### OAB 與 bladder pain syndrome（BPS）
+
+| | OAB | BPS |
+|---|---|---|
+| 急尿原因 | 怕漏尿 | 怕疼痛 |
+| 充盈感覺 | 陣發性起伏 | 疼痛隨充盈持續上升 |
+| 排尿量 | 變異大 | 較一致 |
+| Urgency incontinence | 可有 | 通常無 |
+
+---
+
+## 治療階梯
+
+### 第一線：保守治療
+
+- 調整飲水、減少 caffeine 與 alcohol、減重、戒菸。
+- **Bladder training** 與 **pelvic floor muscle training**。
+- 症狀輕微者選擇不治療也可以接受。
+
+### 第二線：藥物
+
+| 類別 | 重點 |
+|---|---|
+| **Antimuscarinic** | 優先選 extended-release（口乾較少）；副作用有口乾、便秘、視力模糊、認知影響 |
+| **β₃-agonist** | 可作為替代 |
+| **α₁-blocker** | 男性合併 voiding symptom 時的選項，可與 antimuscarinic 併用 |
+
+- 一種 antimuscarinic 無效或不耐受，可調整劑量或換藥。
+- 男性使用 antimuscarinic（不論是否併用 α₁-blocker）的急性尿滯留發生率**最高 3%**。
+
+> **外部補充**：高齡者應特別留意 antimuscarinic 的累積抗膽鹼負擔與認知風險。
+
+### 判定藥物失敗前先確認
+
+未做保守治療、療程太短、順從性差、劑量不足、個體差異、只有部分症狀改善、副作用。
+
+### 第三線：專科治療
+
+先做 urodynamics 確認診斷，並檢查 bladder outlet obstruction 或 detrusor underactivity，因為治療可能使排空更差。
+
+| 選項 | 注意 |
+|---|---|
+| **Botulinum toxin 膀胱內注射** | 可能尿滯留，需事先接受 intermittent catheterization 的可能 |
+| **Neuromodulation** | 詳見 Chapter 81 |
+| **Bladder augmentation** | 其他治療失敗的最後選項 |
+
+---
+
+## Urodynamics 的判讀
+
+- **Phasic DO**：充盈中的波狀收縮，振幅常漸增，可有或無漏尿。
+- **Terminal DO**：達膀胱容量時單次不自主收縮並常完全排空，多見於中風後長者。
+- DO 沒有最低振幅門檻；**OAB 不一定有 DO**，DO 也不一定有症狀。
+- 充盈壓力的非波狀變化代表 **compliance 改變**，不是 DO。

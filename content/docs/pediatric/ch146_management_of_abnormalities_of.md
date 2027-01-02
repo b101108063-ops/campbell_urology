@@ -1,5 +1,5 @@
 ---
-title: "Chapter 146 Management of Abnormalities of the External Genitalia in Boys 3368.e1"
+title: "Chapter 146 Management of Abnormalities of the External Genitalia in Boys"
 section: "Pediatric Urology"
 description: "Chapter 146 男孩外生殖器異常的處理 (Management of Abnormalities of the External Genitalia in Boys)"
 weight: 146
@@ -104,3 +104,23 @@ weight: 146
 BXO可影響龜頭、尿道口與**尿道**（前尿道為主）。5歲以下少見，多於**青春期**出現。表現包括包皮無法後推、局部感染刺激、排尿疼痛，嚴重者可致**急性尿瀦留**。
 
 BXO的病因不明，目前無確認之病毒或細菌致病原。治療以**局部類固醇**為主，嚴重疤痕導致尿道狹窄者需進行**尿道重建**。
+
+---
+
+## 補充整理（待查證）
+
+> 以下段落由舊的重複檔案併入，**尚未逐項核對原文**，數字與劑量使用前請先查證。
+
+### 陰莖發育不全（Micropenis）
+
+| 項目 | 說明 |
+|---|---|
+| **定義** | 陰莖長度 <2.5 個標準差，低於同年齡平均值 |
+| **病因** | 內分泌異常（睾固酮不足）、性腺發育不全、染色體異常 |
+
+### 先天性陰莖扭轉（Congenital Penile Torsion）
+
+| 項目 | 說明 |
+|---|---|
+| **定義** | 陰莖沿軸線異常扭轉（通常向左）|
+| **治療** | 輕度可觀察；>30 度扭轉需手術矯正（detorsion + 固定）|

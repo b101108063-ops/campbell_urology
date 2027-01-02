@@ -87,3 +87,71 @@ weight: 145
 ## 總結
 
 小兒泌尿重建的核心原則是：**低壓儲尿**、**完全排空**、**腸道段謹慎使用**。術前完整評估、術中謹慎選擇重建方式、術後規律追蹤與 CIC 配合，是達到長期良好預後的不二法門。
+
+---
+
+## 補充整理（待查證）
+
+> 以下段落由舊的重複檔案併入，**尚未逐項核對原文**，數字與劑量使用前請先查證。
+
+### 創傷後重建
+
+#### 輸尿管狹窄重建
+
+**輸尿管狹窄（Ureteral stricture）** 可因創傷、結石手術、發炎或缺血導致。
+
+| 狹窄位置/長度 | 推薦重建方式 |
+|---|---|
+| **短段狹窄（<2-3 cm）** | 內視鏡擴張（balloon dilation）或狹窄切開（endoscopic incision） |
+| **中段狹窄（3-5 cm）** | **輸尿管端端吻合術（ureteroureterostomy）** |
+| **下段狹窄** | **輸尿管膀胱再植術（ureteral reimplantation）** |
+| **長段缺損（>5-6 cm）** | **輸尿管腸道替代**（ileal ureter、colonic interposition）或**自體腎移植（autotransplantation）** |
+
+**腸道替代輸尿管**：
+- **Ileal ureter**：使用迴腸替代整段輸尿管
+- **Colonic interposition**：使用結腸替代
+- 需注意：腸道吸收尿液導致**高氯性酸中毒**、黏液阻塞
+
+#### 尿道狹窄重建
+
+
+
+| 狹窄類型 | 手術方式 |
+|---|---|
+| **短段前尿道狹窄（<2 cm）** | **尿道切開術（urethrotomy）**、狹窄切除直接吻合 |
+| **長段前尿道狹窄** | **游離黏膜移植尿道重建（free graft urethroplasty）**、**帶蒂皮瓣（pedicled flap）** |
+| **後尿道狹窄（骨盆骨折後）** | **端端吻合術（end-to-end anastomosis）**、**修補與吻合（excision and primary anastomosis）** |
+
+**口腔黏膜移植（Buccal mucosa urethroplasty）**：
+- 常用於**長段前尿道狹窄**或**先前手術失敗**案例
+- 優點：黏膜組織再生能力強、與尿道黏膜相容性佳
+- 缺點：口部術後疼痛、口腔併發症
+
+#### 膀胱重建
+
+| 適應症 | 手術方式 |
+|---|---|
+| **低 compliance 膀胱** | **膀胱擴大術（Augmentation cystoplasty）**：使用 ileum 或 colon 擴大膀胱容量 |
+| **膀胱攣縮（Bladder contracture）** | 切除攣縮組織 + 腸道擴大 |
+| **先天性膀胱發育不全** | 膀胱擴大 + 可控性導通道建立 |
+
+### 常用組織材料
+
+#### 自體組織
+
+| 組織 | 常用用途 |
+|---|---|
+| **Ileum（迴腸）** | 膀胱擴大、輸尿管替代、迴腸導管 |
+| **Colon（結腸）** | 膀胱擴大、結腸替代輸尿道、可控性儲尿囊 |
+| **Appendix（闌尾）** | **Mitrofanoff 導通道**（以闌尾建立可控性腹壁造口） |
+| **Buccal mucosa（口腔黏膜）** | 尿道重建（游離移植） |
+| **Tongue mucosa（舌黏膜）** | 尿道重建（游離移植） |
+| **Omentum（大網膜）** | 覆蓋組織、促進癒合、填充死腔 |
+
+#### 生物材料與合成材料
+
+| 材料 | 用途 |
+|---|---|
+| **Gore-Tex** | 修復**腹壁缺損**、**軟組織填充** |
+| **Small intestinal submucosa (SIS, Strattice)** | 組織再生支架 |
+| **acellular dermal matrix (AlloDerm)** | 軟組織修復、陰道重建 |
