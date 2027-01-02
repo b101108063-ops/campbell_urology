@@ -15,3 +15,8 @@ params:
   author: "Rocky"
 
   email: ""
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true   # 表格內的 <br> 換行需要
