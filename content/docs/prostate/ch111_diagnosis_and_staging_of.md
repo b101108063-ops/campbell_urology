@@ -18,7 +18,7 @@ description: "攝護腺癌診斷（Prostate Cancer Diagnosis）—涵蓋 PSA 系
 - **cPSA（Complexed PSA）**：與 α1-抗胰凝乳蛋白酶（ACT）結合的 PSA
 - **PSAD（PSA Density）**：PSA 密度，PSA 數值除以超聲波測量之攝護腺體積
 - **ProPSA / pPSA**：PSA 前驅形式，proPSA 相對比例升高與攝護腺癌相關
-- **PCA3（Prostate Cancer Gene 3）**：攝護腺癌基因 3，非編碼 mRNA，尿液檢測作為輔助工具
+- **PCA3（Prostate Cancer Gene 3）**：攝護腺癌基因 3，非編碼 RNA（lncRNA），尿液檢測作為輔助工具
 - **φ（Phi，Prostate Health Index）**：結合 tPSA、fPSA 與 [−2] proPSA 的多合一公式
 - **4K Panel**：結合 tPSA、fPSA、iPSA 與 hK2 的四項 kallikrein 組合檢測
 
@@ -37,13 +37,15 @@ description: "攝護腺癌診斷（Prostate Cancer Diagnosis）—涵蓋 PSA 系
 
 ### PSA 數值與切片確診率的關係
 
-| PSA 範圍（ng/mL） | 切片確診率（約） |
-|---|---|
-| 0–1 | <5% |
-| 1–2 | 5–10% |
-| 2–4 | 15–20% |
-| 4–10（灰階區間） | 20–25% |
-| >10 | 30–50% |
+| PSA（ng/mL） | DRE | 切片癌症率 |
+|---|---|---|
+| 0–1 | − | 8.8% |
+| 1–2 | − | 17.0% |
+| 2–4 | − | 15–25% |
+| 4–10 | − | 17–32% |
+| 4–10 | + | 45–51% |
+| >10 | − | 43–65% |
+| >10 | + | 70–90% |
 
 > PSA 越高，發現臨床上顯著癌症的機率越大；但切片本身有出血、感染等併發症風險，臨床須平衡利弊。
 
@@ -63,7 +65,7 @@ description: "攝護腺癌診斷（Prostate Cancer Diagnosis）—涵蓋 PSA 系
 
 $$\phi = \frac{[-2]\text{proPSA}}{\text{fPSA}} \times \sqrt{\text{tPSA}}$$
 
-- FDA 核准的組合檢測
+- FDA 核准的組合檢測（≥50 歲、tPSA 4–10 ng/mL、DRE 陰性）
 - 在 PSA 2–10 ng/mL 區間，Phi 偵測攝護腺癌及高分級癌症的準確率**優於** tPSA 或 %fPSA
 
 ### PSA 同源異構體（Isoforms）
@@ -84,7 +86,7 @@ $$\phi = \frac{[-2]\text{proPSA}}{\text{fPSA}} \times \sqrt{\text{tPSA}}$$
 
 | 標記 | 說明 |
 |---|---|
-| **PCA3** | 攝護腺特異性非編碼 mRNA；尿液檢測有助於初始或重複切片決策 |
+| **PCA3** | 攝護腺特異性非編碼 RNA（lncRNA）；尿液檢測有助於初始或重複切片決策 |
 | **TMPRSS2:ERG 融合基因** | 具攝護腺癌特異性；與癌症侵襲性的關聯尚有爭議 |
 | **多項組合尿液檢測** | 研究中，有潛力與血清標記聯合使用 |
 
@@ -94,7 +96,7 @@ $$\phi = \frac{[-2]\text{proPSA}}{\text{fPSA}} \times \sqrt{\text{tPSA}}$$
 
 | 因子 | 對 PSA 的影響 |
 |---|---|
-| **年齡增長** | PSA 逐年升高（~0.04 ng/mL/年） |
+| **年齡增長** | PSA 隨年齡上升 |
 | **攝護腺體積增大（BPH）** | PSA 同步升高 |
 | **5-α 還原酶抑制劑（Finasteride/Dutasteride）** | PSA 降低約 50%；Finasteride 使用 2 年後係數 ×2.3，7 年後 ×2.5 校正 |
 | **攝護腺切片或操作** | 短期內 PSA 升高 |
@@ -126,4 +128,44 @@ $$\phi = \frac{[-2]\text{proPSA}}{\text{fPSA}} \times \sqrt{\text{tPSA}}$$
 > - 年齡與整體健康狀況
 > - 家族史（尤其 BRCA1/2 攜帶者）
 
-**PSA 閾值 4 ng/mL 的歷史背景**：為 FDA 1994 年核准篩檢時設定，但此閾值並非最佳平衡靈敏度與特異性的唯一標準。臨床實踐中醫師應根据個別患者情況調整建議切片的 PSA 閾值。
+**PSA 閾值 4 ng/mL 的歷史背景**：為 FDA 1994 年核准篩檢時設定，但此閾值並非最佳平衡靈敏度與特異性的唯一標準。臨床實踐中醫師應根據個別患者情況調整建議切片的 PSA 閾值。
+
+---
+
+## 分期
+
+### TNM 重點（原書 Table 111-2，1997/1992 版）
+
+| 分期 | 定義 |
+|---|---|
+| **T1a / T1b** | TUR 意外發現，≤5% / >5% 組織為癌 |
+| **T1c** | PSA 升高而切片診斷，不可觸及 |
+| **T2** | 可觸及、侷限於攝護腺 |
+| **T3** | 攝護腺外侵犯；包括 seminal vesicle 侵犯 |
+| **T4** | 固定或侵犯鄰近構造（非 seminal vesicle） |
+| **N1** | 區域淋巴結轉移 |
+| **M1a / M1b / M1c** | 非區域淋巴結 / 骨 / 其他部位 |
+
+> **外部補充**：AJCC 第 7、8 版把 T3 分為 T3a（攝護腺外侵犯）與 T3b（seminal vesicle 侵犯）；第 8 版病理 T2 不再細分 a/b/c，並把 Grade Group 納入分期。
+
+### PSA 與病理分期
+
+- 器官侷限：PSA <4.0 約 80%，4–10 約 66%，>10 不到 50%。
+- PSA >20 者 20%、>50 者 75% 有骨盆淋巴結轉移。
+- 分化差的腫瘤每克產生的 PSA 較少，因此低 PSA 不能排除高風險疾病。
+- DRE 預測器官侷限的敏感度 52%、特異度 81%，**不可單獨用於分期**。
+- PSA、Gleason 與臨床分期合併（**Partin tables** 等 nomogram）比任何單一參數準確。
+
+### 影像適應症
+
+| 檢查 | 適應症 |
+|---|---|
+| **骨掃描** | PSA >20、Gleason 8–10、cT3–T4、或有骨症狀 |
+| **CT / MRI 評估淋巴結** | ≥cT3，或 nomogram 淋巴結轉移機率 >20% |
+| **Multiparametric MRI**（T2、DWI、DCE） | 評估局部範圍、選擇 active surveillance、先前切片陰性者的 fusion 切片 |
+| **ProstaScint** | 準確度有限（抗體結合細胞內 epitope） |
+
+- 低風險者常規做骨掃描或 CT 是過度使用。
+- **Pelvic lymphadenectomy** 仍是偵測隱匿淋巴結轉移最準確的方法；現今淋巴結轉移率 <4%。
+
+> **外部補充**：PSMA PET/CT 在高風險患者的初始分期準確度優於 CT＋骨掃描（proPSMA 試驗），原書成書時尚未納入。

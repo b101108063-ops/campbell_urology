@@ -15,7 +15,7 @@ description: "攝護腺癌賀爾蒙治療（Hormonal Therapy）—涵蓋雄性�
 
 - **ADT（Androgen Deprivation Therapy）**：雄性素剝奪治療，賀爾蒙治療的通稱
 - **AR（Androgen Receptor）**：雄性素受體，核受體超家族的成員
-- **DHT（Dihydrotestosterone）**：雙氫睪固酮，作用強度為睪固酮的約 5 倍
+- **DHT（Dihydrotestosterone）**：雙氫睪固酮，相對效能約為睪固酮的 1.6–1.9 倍（原書 Table 120-1）
 - **LHRH（Luteinizing Hormone–Releasing Hormone）**：黃體化激素釋放激素
 - **LHRH Agonist**：LHRH 促效劑，長期使用導致受體去敏感化，抑制 LH 進而降低睪固酮
 - **LHRH Antagonist**：LHRH 拮抗劑，直接競爭性阻斷 LHRH 受體，無初始刺激反應
@@ -30,7 +30,7 @@ description: "攝護腺癌賀爾蒙治療（Hormonal Therapy）—涵蓋雄性�
 > 1. **雙側睪丸切除術（bilateral orchiectomy）** 可在 24 小時內將睪固酮降低 >90%，是快速達到去勢水準的標準方法。
 > 2. **LHRH 促效劑**治療的存活率與睪丸切除術相當，但初始使用時會引起 **flare 現象**（LH/睪固酮可升高達 10 倍），持續 10–20 天，須同時給予抗雄激素藥物預防。
 > 3. **非類固醇抗雄激素**可維持部分患者的勃起功能（20%），但周邊雌二醇增加會導致**男性女乳症（gynecomastia）** 與乳房疼痛。
-> 4. 去勢抗性並非完全「去勢抗性」，而是腫瘤透過 AR 基因放大、突變、促效劑活性改變或訊號途徑繞道（outlaw AR）重新活化 AR 路徑。
+> 4. 去勢抗性並不等於「不再依賴荷爾蒙」；腫瘤透過 AR 基因放大、突變、促效劑活性改變或訊號途徑繞道（outlaw AR）重新活化 AR 路徑。
 
 ---
 
@@ -41,9 +41,9 @@ description: "攝護腺癌賀爾蒙治療（Hormonal Therapy）—涵蓋雄性�
 | 雄性素 | 來源 | 與 AR 親和力（相對效能） |
 |---|---|---|
 | **睪固酮（Testosterone）** | 睪丸 Leydig 細胞 | 1×（基準） |
-| **雙氫睪固酮（DHT）** | 周邊組織（5-α 還原酶） | **5×** |
-| **去氫表雄固酮（DHEA）** | 腎上腺 | 極低 |
-| **Androstenedione** | 腎上腺 | 極低 |
+| **雙氫睪固酮（DHT）** | 周邊組織（5-α 還原酶） | **1.6–1.9×** |
+| **Androstenedione** | 腎上腺 | 約 0.39× |
+| **去氫表雄固酮（DHEA）** | 腎上腺 | 約 0.15× |
 
 ### AR 信號傳導機制
 
@@ -94,8 +94,8 @@ description: "攝護腺癌賀爾蒙治療（Hormonal Therapy）—涵蓋雄性�
 | **機制** | 競爭性 AR 阻斷，**無抗促性腺激素作用** |
 | **對睪固酮影響** | 解除中樞負回饋 → LH/睪固酮升高至約 1.5× 正常值 |
 | **優勢** | 部分患者可維持勃起功能（~20%長期維持）|
-| **副作用** | 男性女乳症、乳房疼痛（因睪固酮經 aromatase 轉化為雌二醇）；Flutamide 有肝毒性 |
-| **撤藥反應（Antiandrogen Withdrawal）** | 停藥後偶有 PSA 下降，與 AR 突變導致抗雄激素轉為促效劑有關 |
+| **副作用** | 男性女乳症、乳房疼痛（因睪固酮經 aromatase 轉化為雌二醇）；**所有 nonsteroidal antiandrogen 都可能引起肝毒性**（可逆肝炎到猛爆性肝衰竭），須定期追蹤肝功能；flutamide 腹瀉最多 |
+| **撤藥反應（Antiandrogen Withdrawal）** | 約 **15–30%** 停藥後 PSA 下降 >50%，中位持續 3.5–5 個月（flutamide 4 週內、bicalutamide/nilutamide 6 週內出現），與 AR 突變導致抗雄激素轉為促效劑有關 |
 
 ---
 
@@ -114,20 +114,20 @@ description: "攝護腺癌賀爾蒙治療（Hormonal Therapy）—涵蓋雄性�
 
 ### 抗雄激素的促效劑轉變（臨床重要發現）
 
-- **Flutamide**：長期使用後，部分患者出現突變（W741C/W741L），使 flutamide 反而刺激 AR，類似 DHT
-- **Bicalutamide**：突變後結構改變，可像 DHT 一樣與 AR 結合並激活
+- AR 突變後，antiandrogen 可由拮抗轉為促效。**外部補充**：flutamide 對應 **T878A**（舊編號 T877A），bicalutamide 對應 **W742C/L**（舊編號 W741C/L）
+- **Enzalutamide** 在 AR 過度表現時不具促效作用，並阻斷 AR 核轉位與 DNA 結合
 - **撤藥後 PSA 下降**：因此臨床上觀察到停用抗雄激素後 PSA 反應的現象
 
 ---
 
-## 📋 ADT 治療後的變動閾值校正
+## 📋 ADT 反應的預後意義
 
-| 治療方式 | PSA 校正方式 |
+| 指標 | 意義 |
 |---|---|
-| **Finasteride** | 2 年後 PSA ×2.3；7 年後 PSA ×2.5 |
-| **Dutasteride** | PSA ×2 |
-| **TURP / 攝護腺切除** | PSA 基準線重新設定（降低程度變異大） |
-| **ADT（藥物/手術）** | PSA 本身即為治療反應指標，目標為達到 undetectable 水準 |
+| 1 個月內 PSA 下降 >80% | 無進展時間明顯較長 |
+| **ADT 7 個月時 PSA ≤0.2 ng/mL** | 中位存活 75 個月 |
+| **7 個月時 PSA >4 ng/mL** | 中位存活 13 個月 |
+| PSA 再上升 | 平均早於骨轉移進展約 7 個月 |
 
 ---
 
@@ -138,3 +138,52 @@ description: "攝護腺癌賀爾蒙治療（Hormonal Therapy）—涵蓋雄性�
 | **LHRH 促效劑初始給藥** | 同步給予抗雄激素 21–28 天，預防 flare |
 | **已知大體積疾病（高負荷轉移）** | 強烈建議同步抗雄激素阻斷 |
 | **LHRH 拮抗劑** | 無需同步抗雄激素（無初始刺激）|
+
+---
+
+## ADT 的副作用與處置
+
+| 副作用 | 重點 | 處置 |
+|---|---|---|
+| **骨質疏鬆、骨折** | 5 年骨折 19.4% vs. 12.6% | 長期 ADT 前測 hip DXA；鈣 1200–1500 mg/day、vitamin D 400 IU/day、戒菸、負重運動；需要時 bisphosphonate |
+| **熱潮紅** | 常見 | Venlafaxine 12.5 mg bid、megestrol 20 mg bid、gabapentin；estrogen 有效但有心血管風險 |
+| **性功能障礙** | 至多約 20% 仍能維持部分性活動 | 事先諮詢 |
+| **代謝症候群、糖尿病** | 長期 ADT 者 >50% 有代謝症候群 | 監測血糖、血脂、體重 |
+| **心血管** | 一年以上 ADT 發病風險上升約 20% | 高風險者先做心血管評估 |
+| **貧血** | Normochromic normocytic；CAB 者 90% Hb 下降 ≥10% | 排除其他原因 |
+| **男性女乳、乳房痛** | Bicalutamide 150 mg 約 66–73% | 外部補充：可做預防性乳房 RT 或使用 tamoxifen |
+| **認知、疲倦、肌肉流失** | 證據不一 | 運動 |
+
+---
+
+## 治療策略
+
+### 立即 vs. 延遲 ADT
+
+- **低風險侷限性疾病**：立即 ADT 無存活利益，整體存活反而較差。
+- **局部晚期或無症狀轉移**：立即 ADT 改善攝護腺癌特異存活，整體存活不一致。
+- **淋巴結陽性且已做 RP＋PLND（ECOG 3886）**：立即 ADT 中位 OS **13.9 vs. 11.3 年**；樣本僅約 100 人。
+- **淋巴結陽性、原發灶未處理**：無顯著利益。
+- **RP 前 neoadjuvant ADT**：四個隨機試驗的生化復發皆無差異。
+
+### Combined androgen blockade（CAB）
+
+- 統合分析 5 年存活 25.4% vs. 23.6%，差異不顯著；cyproterone 組略差。
+- 單用 nonsteroidal antiandrogen（如 bicalutamide 50 mg）在轉移性疾病**劣於去勢**。
+
+### 間歇性 ADT
+
+| 族群 | 結果 |
+|---|---|
+| **RT 後 PSA 上升**（Crook 2012） | 中位 OS 8.8 vs. 9.1 年，**不劣於**持續性 |
+| **轉移性**（SWOG 9346, Hussain 2013） | 未能證明不劣性，可能影響存活；早期生活品質較佳 |
+
+---
+
+## 新一代藥物（CRPC，詳見第 121 章）
+
+- **Abiraterone**（CYP17 抑制劑）：須併用 prednisone，以免 mineralocorticoid excess。
+- **Enzalutamide**：不需 steroid；有癲癇風險。
+- **Ketoconazole** 400 mg q8h＋hydrocortisone：肝毒性，已被上述藥物取代。
+
+> **外部補充**：現行轉移性 **hormone-sensitive** 攝護腺癌的標準，是 ADT **合併** abiraterone、enzalutamide、apalutamide 或 darolutamide，適合者再加 docetaxel；單獨 ADT 或 ADT＋第一代 antiandrogen 已非首選。
