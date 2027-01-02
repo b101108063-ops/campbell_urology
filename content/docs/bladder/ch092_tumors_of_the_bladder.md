@@ -28,7 +28,7 @@ description: "膀胱腫瘤（Bladder Tumors）—涵蓋膀胱上皮癌的流行�
 > 1. **吸菸**是膀胱癌最重要的可改變風險因子：吸菸者相對風險為 2.8–6 倍，且與吸菸量及持續時間呈線性相關；戒菸 >15 年後相對風險可降至 1.1。
 > 2. 約 **20–27%** 的膀胱癌與職業暴露有關（染料、橡膠、油漆、柴油廢氣），潛伏期達 10–20 年。
 > 3. 膀胱癌有明顯的**性別差異**：男性發生率為女性的 3–4 倍，主要與吸菸及環境毒素暴露差異有關。
-> 4. **非洲裔美國男性**的整體癌症發生率較白人高 19%，但**膀胱上皮癌**的發生率與死亡率則以**白種人較高**。
+> 4. **非洲裔美國男性**的整體癌症發生率較白人高 19%，但膀胱癌的**發生率以白人較高，死亡率則以非洲裔較高**。
 
 ---
 
@@ -103,5 +103,72 @@ description: "膀胱腫瘤（Bladder Tumors）—涵蓋膀胱上皮癌的流行�
 
 > 自 1990 年起膀胱癌死亡率顯著下降，主要歸因於：
 > 1. **男性吸菸率下降**（男性比女性早約 20 年開始戒菸）
-> 2. PSA 篩檢改變了攝護腺癌的診治版圖（間接影響膀胱癌統計）
-> 3. 隨著女性吸菸率下降，預期女性死亡率將在 15–20 年後同步改善
+> 2. 隨著女性吸菸率下降，預期女性死亡率將在 15–20 年後同步改善
+
+---
+
+## 病理與分級
+
+### 組織型態
+
+- 90% urothelial、5% squamous cell、< 2% adenocarcinoma 或其他；中位診斷年齡 70 歲。
+- 初診時約 **80% 為 non–muscle-invasive（NMIBC）**：Ta、T1、CIS。"Superficial bladder cancer" 一詞應停用。
+
+| WHO 2004 分級 | 行為 |
+|---|---|
+| **Papilloma** | 可復發，不侵犯 |
+| **PUNLMP** | 可復發，很少侵犯 |
+| **Low-grade papillary carcinoma** | 復發最高約 60%，侵犯 < 10% |
+| **High-grade papillary carcinoma** | 復發，約 50% 可侵犯或進展 |
+| **CIS** | 平坦但**一律為 high grade**，是侵犯癌的前驅病灶 |
+
+### T 分期
+
+| T | 定義 |
+|---|---|
+| **Ta／Tis** | 非侵犯乳突狀癌／平坦 CIS |
+| **T1** | 侵犯 subepithelial connective tissue |
+| **T2a／T2b** | 侵犯 muscularis propria 內半／外半 |
+| **T3a／T3b** | 顯微／肉眼侵犯膀胱周圍組織 |
+| **T4** | 侵犯攝護腺間質、seminal vesicle、子宮、陰道（T4a）或骨盆壁、腹壁（T4b） |
+
+- **低估分期很常見（34–64%）**：T1 於 radical cystectomy 後約 27% 升期。**T1 應重做 TUR**，即使標本已含肌肉。
+
+### 分子路徑
+
+| 路徑 | 常見改變 | 表現 |
+|---|---|---|
+| Low-grade papillary | Chromosome 9 缺失、**FGFR3** | 易復發、少侵犯 |
+| CIS／high-grade | **TP53、RB、PTEN** | 易侵犯與轉移 |
+
+## 診斷
+
+- **無痛性肉眼血尿見於約 85%**。評估包含 cystoscopy、上泌尿道影像（CT urography）與 cytology。
+- 顯微血尿也要完整評估；高風險者（吸菸史）持續追蹤。
+
+| 檢查 | 敏感度 | 特異度 |
+|---|---|---|
+| **Cytology** | 40–62% | 94–100% |
+| **NMP22**（中位數） | 73% | 80% |
+| **FISH（UroVysion）**（中位數） | 84% | 95% |
+
+- Cytology 陽性幾乎等於有高度惡性病灶，膀胱鏡陰性時要找 CIS、上泌尿道與 prostatic urethra。
+- 尿液標記**不能取代膀胱鏡**。Blue light cystoscopy 可提高 CIS 與小乳突病灶偵測。
+
+## 變異型（Histologic Variants）
+
+| 類型 | 臨床意義 |
+|---|---|
+| **Micropapillary** | NMIBC 也易進展；BCG 效果差，**應及早 radical cystectomy**；neoadjuvant chemotherapy 在原書資料未見好處 |
+| **Nested** | 外觀溫和但侵襲性強，處理比照高風險 |
+| **Small cell** | 視為轉移性疾病：**先化療**，再放療或手術處理局部 |
+| **Signet ring** | 診斷時多已晚期，常被低估分期 |
+| **Squamous cell** | Schistosoma 感染、SCI 長期導尿；以 cystectomy 為主 |
+| **Adenocarcinoma** | 須分辨 urachal、原發與大腸等轉移 |
+| **混合 squamous／glandular 分化** | Neoadjuvant chemotherapy 仍可能有效 |
+
+## 其他良性病灶
+
+- **Inverted papilloma**：TUR 即可，復發約 1%；須與 inverted growth pattern 的 urothelial carcinoma 分辨。
+- **Squamous metaplasia（trigone）**：女性常見，不需治療。
+- **Leukoplakia**：合併角化；原書認為細胞遺傳學支持為良性。

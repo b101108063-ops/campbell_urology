@@ -17,7 +17,8 @@ description: "第七十七章 逼尿肌活動力不足（Detrusor Underactivity�
 
 | 來源 | 定義 |
 |------|------|
-| **ICS（International Continence Society）** | 在無腹壓增加、尿道阻塞、干擾的情況下，逼尿肌非自主收縮未能將膀胱內容物排空至少一半 |
+| **ICS（2002）** | 逼尿肌收縮**強度及／或持續時間下降**，造成排空時間延長，及／或無法在正常時間內完全排空 |
+| **Resnick 等（DHIC 研究）** | 非自主收縮排出量少於膀胱容量一半，且無用力、尿道阻塞等干擾 |
 | **Osborne (1972)** | 非阻塞性尿液滯留 |
 | **Abrams & Griffiths (1979)** | Pdet@Qmax ≤ 30 cm H₂O 且 Qmax < 12 mL/sec |
 | **Defreitas et al** | Pdet@Qmax < 30 cm H₂O 且 Qmax < 15 mL/sec |
@@ -64,7 +65,6 @@ description: "第七十七章 逼尿肌活動力不足（Detrusor Underactivity�
 ### 膀胱出口阻塞（BOO）
 - **良性前列腺增生（BPH）**
 - 尿道狹窄
-- 攝護腺癌
 
 ### 神經性損傷與疾病
 
@@ -74,7 +74,7 @@ description: "第七十七章 逼尿肌活動力不足（Detrusor Underactivity�
 | 週邊神經病變 | 糖尿病、Guillain-Barré症候群 |
 | 感染 | 皰疹病毒（Herpes-zoster, Herpes simplex）、愛滋病（AIDS） |
 | 脊髓/馬尾損傷 | 椎間盤脫出、脊髓腔狹窄 |
-| 骨盆手術損傷 | 根除性攝護腺切除術、前切除術（APR） |
+| 骨盆手術損傷 | 根除性攝護腺切除術、anterior resection、abdominoperineal resection |
 | 其他 | 膀胱內酚注射 |
 
 ### 藥物（具有抗膽鹼作用）
@@ -104,7 +104,7 @@ description: "第七十七章 逼尿肌活動力不足（Detrusor Underactivity�
 - 細胞膜（sarcolemma）完整性破壞
 - 粒線體功能障礙
 - 肌漿網（sarcoplasmic reticulum）損傷
-- 細胞凋亡（cell degeneration）
+- 細胞退化（cell degeneration）
 
 ### 缺血-再灌注損傷機轉
 
@@ -159,15 +159,15 @@ BOO → 膀胱壁內壓力增加 → 血管壓迫
 |------|----------|----------|
 | **Pdet@Qmax** | 最大尿流時之逼尿肌壓力 | ≤ 30 cm H₂O（男）/ < 45 cm H₂O（部分研究） |
 | **Qmax** | 最大尿流速 | < 12–15 mL/sec |
-| **BCI（膀胱收縮力指數）** | Pdet@Qmax + 5 × Qmax | < 100（男性） |
+| **BCI（膀胱收縮力指數）** | Pdet@Qmax + 5 × Qmax | < 100 為弱、100–150 正常、> 150 強（由男性資料推得） |
 | **Watts Factor (WF)** | 膀胱壁單位面積產生之功率 | 需與正常族群比較 |
 
 ### Pdet@Qmax 之限制
 
 > **臨床重點**
-> - Pdet@Qmax 代表排尿時壓力最低點，而非最大等容收縮壓
+> - Pdet@Qmax 是在有尿流時測得的壓力，**低於**逼尿肌能產生的最大等容收縮壓
 > - **膀胱出口關係（Bladder Outlet Relation, BOR）**：流量低時壓力高，反之亦然
-> - 低Pdet@Qmax可能同時來自DUA或BOO（出口阻力增加時逼尿肌代償不足）
+> - 出口阻力低的女性，即使收縮力正常 Pdet@Qmax 也可能很低，不能單靠此值診斷 DUA
 > - BCI較Pdet@Qmax更能反映逼尿肌真實收縮力，但計算仍基於Pdet
 
 ### 逼尿肌功能自然史
@@ -181,3 +181,23 @@ BOO → 膀胱壁內壓力增加 → 血管壓迫
 > - DUA之自然史相對良性，多數患者長期穩定
 > - 但若合併高壓力慢性尿瀦留，則有上泌尿道損傷風險
 > - 有症狀之DUA且藥物/保守治療無效者，手術決策應有完整UDS依據
+
+---
+
+## 治療
+
+目前**沒有能可靠恢復逼尿肌收縮力的治療**，處置以排空膀胱、降低出口阻力與預防併發症為主。
+
+| 方式 | 重點 |
+|---|---|
+| **行為治療** | 感覺減退者定時排尿；double voiding；先處理會阻擋排空的因素（如便祕） |
+| **間歇性自我導尿（ISC）** | PVR 高且有症狀或併發症時的**首選** |
+| **Suprapubic catheter** | 無法或不願 ISC 者的長期選項 |
+| **Bethanechol／carbachol／anticholinesterase** | 系統性回顧顯示**幾乎沒有效益**；副作用包括噁心、支氣管痙攣、腹絞痛、腹瀉、流涎、潮紅與視力模糊 |
+| **Sacral neuromodulation** | 非阻塞性尿滯留合併 DUA 的選項，須先做測試期 |
+| **出口手術** | 追蹤 22 位 DUA 男性 TURP 後平均 11.3 年，**症狀無顯著改善**；沒有 BOO 證據時不宜期待手術改善排尿 |
+| **Continent catheterizable channel** | 無法經尿道導尿、又不願長期 suprapubic catheter 者 |
+
+> **臨床重點**
+> - 男性 LUTS 合併低 Qmax 且考慮手術時，以 pressure-flow study 分辨 BOO 與 DUA
+> - 無症狀、PVR 穩定、上泌尿道正常者可觀察追蹤

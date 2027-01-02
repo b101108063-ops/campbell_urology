@@ -46,16 +46,16 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 ### Douglas 窩（Rectouterine Pouch）
 
 由**直腸陰道皺褶（Rectovaginal Fold）** 形成的腹膜陷窩，界線如下：
-- 前界：，子宮後壁、陰道後穹窿
+- 前界：子宮後壁、陰道後穹窿
 - 後界：直腸
 - 兩側：骶骨陰道韌帶
 
 ### 子宮膀胱窩（Vesicouterine Pouch）
 
-由**膀胱，子宮皺褶（Uterovesical Fold）**界定，位於**子宮體與，子宮頸交界處**的水平。
+由**膀胱子宮皺褶（Uterovesical Fold）** 界定，位於**子宮體與子宮頸交界處**的水平。
 
 > **臨床重點**
-> - 子宮直腸窩是**腹腔鏡骨盆手術**中游離直腸的重要標誌；術中損傷可導致難以控制的出血
+> - 子宮直腸窩是骨盆腔最低處，也是 **enterocele** 形成的位置，為游離陰道後壁與直腸的重要標誌
 
 ---
 
@@ -65,13 +65,13 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 
 | 區域 | 結構 | 臨床意義 |
 |---|---|---|
-| 前區 | **恥骨前列腺韌帶（Puboprostatic Ligaments）** | 固定前列腺與膀胱頸；懸吊術必識別 |
-| 側區 | **肛門弓狀腱膜（Arcus Tendineus Fasciae Pelvis）** | 介於恥骨前列腺韌帶與坐骨棘之間；**前列腺根除術中應在其外側切開筋膜**以避開背靜脈叢側支 |
+| 前區 | **恥骨尿道韌帶（Pubourethral Ligaments）** | 女性對應於男性的 puboprostatic ligaments；將尿道固定於恥骨下方 |
+| 側區 | **骨盆筋膜腱弓（Arcus Tendineus Fasciae Pelvis, ATFP）** | 由恥骨延伸至坐骨棘，為陰道前壁與尿道的側向支撐；與提肛肌起始處的 arcus tendineus levator ani（ATLA）是不同構造 |
 | 後區 | **膀胱側韌帶、後韌帶** | 形成直腸膀胱皺褶，可作為 cystectomy 定位標誌 |
 
 > **臨床重點**
-> - 骨盆筋膜形成 **Y 型支架**，整合泌尿生殖竊與直腸支持結構
-> - 根治性前列腺切除術中，於 **arcus tendineus fasciae pelvis 外側**切開 endopelvic fascia，可避免背靜脈複雜出血
+> - 骨盆筋膜形成 **Y 型支架**，整合泌尿生殖道與直腸的支持結構
+> - ATFP 側向附著斷裂即為 **paravaginal defect**，造成陰道前壁側向脫垂
 
 ---
 
@@ -83,14 +83,14 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 |---|---|---|
 | **髂內動脈（Internal Iliac / Hypogastric Artery）** | 髂總動脈分叉 | 分前後幹；膀胱、子宮、直腸 |
 | **膀胱上動脈（Superior Vesical Artery）** | 髂內動脈前幹 | 膀胱頂部 |
-| **膀胱下動脈（Inferior Vesical Artery）** | 髂內動脈前幹 | 膀胱底、前列腺 |
+| **膀胱下動脈（Inferior Vesical Artery）** | 髂內動脈前幹 | 膀胱底、尿道近端、陰道 |
 | **閉孔動脈（Obturator Artery）** | 變異大 | 內收肌群 |
 
 ### 靜脈回流
 
 靜脈分布與動脈並行，並形成多個**靜脈叢（Venous Plexuses）**：
 
-- **膀胱叢（Vesical Plexus）**：膀胱前部，會合、子宮叢
+- **膀胱叢（Vesical Plexus）**：位於膀胱周圍，與子宮、陰道靜脈叢相通
 - **恥骨後叢（Retropubic Plexus）**：引流陰蒂與外生殖器
 - **直腸靜脈叢（Rectal Venous Plexus）**：連接門靜脈與腔靜脈系統
 
@@ -112,14 +112,14 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 
 行程特殊，是所有骨盆手術中**最易受損的神經之一**：
 
-1. 穿經**坐骨大切跡**離開骨盆
-2. 繞行**骶棘韌帶（Sacrospinous Ligament）** 附着點附近
-3. 進入**Alcock 管（Lesser Sciatic Foramen）**
+1. 經**坐骨大孔（Greater Sciatic Foramen）** 離開骨盆
+2. 於坐骨棘附近繞過**骶棘韌帶（Sacrospinous Ligament）**
+3. 經**坐骨小孔（Lesser Sciatic Foramen）** 進入會陰，走行於 **Alcock 管（Pudendal Canal）**
 4. 分三支：**肛門下神經（Inferior Rectal N.）**、**會陰神經（Perineal N.）**、**陰蒂背神經（Dorsal N. of Clitoris）**
 
 > **臨床重點**
 > - **骶棘韌帶懸吊術（Sacrospinous Ligament Culdosuspension）** 時，陰部神經在坐骨棘附近最易受傷
-> - **會陰神經**分支支配骨盆底肌肉（提肛肌、外肛門括約肌），損傷直接導致 UI
+> - 陰部神經支配橫紋尿道括約肌與外肛門括約肌；**提肛肌**則主要由走在其骨盆側表面的骶神經分支（levator ani nerve）支配
 
 ### 上腹下叢（Superior Hypogastric Plexus）
 
@@ -142,11 +142,11 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 | 腔隙 | 內容物 |
 |---|---|
 | **深會陰腔（Deep Perineal Space）** | 外尿道括約肌、尿道陰道肌、會陰深橫肌 |
-| **淺會陰腔（Superary Perineal Space）** | 淺層會陰肌肉、陰蒂、前庭球（Bartholin 腺） |
+| **淺會陰腔（Superficial Perineal Space）** | 淺層會陰肌肉、陰蒂、前庭球、Bartholin 腺 |
 
 > **臨床重點**
-> - **Bartholin 腺**與男性的 **Cowper 腺**同源，但位置更淺；感染形成囊腫需手術切除
-> - 會陰體（Perineal Body）是幾乎所有骨盆肌肉與筋膜的**匯聚中心**，術中損傷是**會陰大手術後尿失禁**的主要原因
+> - **Bartholin 腺**與男性的 **Cowper 腺**同源，但位置更淺；開口阻塞可形成囊腫或膿瘍
+> - 會陰體（Perineal Body）是幾乎所有骨盆肌肉與筋膜的**匯聚中心**，損傷會削弱骨盆底支撐
 
 ---
 
@@ -159,3 +159,25 @@ description: "女性骨盆手術、放射與內視鏡解剖學"
 | **腹股溝淺深淋巴結** | 外生殖器、腹壁 |
 
 膀胱、子宮、陰道主要經由**髂內淋巴結**回流至**髂總淋巴結**。
+
+---
+
+## 尿道、輸尿管與影像
+
+### 女性尿道
+
+- 自膀胱頸至外尿道口約 **4 cm**，位於恥骨下方、陰道前壁之前；失去後方支撐即出現 **urethral hypermobility**。
+- 尿道周圍腺體多開口於遠端；最大且最遠端的 **Skene 腺**開口於外尿道口兩側。腺體感染、阻塞與 urethral diverticulum 的形成有關（見第 90 章）。
+
+### 骨盆段輸尿管
+
+- **子宮動脈由輸尿管前方跨過**，是 hysterectomy 時最容易誤傷輸尿管的位置；結紮子宮動脈與主韌帶前應先確認輸尿管走向。
+- 輸尿管位於 uterosacral ligament 外側，脫垂程度越重、相對距離變異越大；做 uterosacral suspension 後必須確認輸尿管通暢。
+
+### 影像選擇
+
+| 工具 | 主要用途 |
+|---|---|
+| **MRI** | 陰道前壁腫塊、懷疑 urethral diverticulum 時首選；可同時看骨盆底肌肉 |
+| **超音波（translabial／transvaginal）** | 觀察 mid-urethral sling、mesh 與 bulking agent 的位置 |
+| **VCUG／cystogram** | 膀胱下降、瘻管、憩室開口 |
