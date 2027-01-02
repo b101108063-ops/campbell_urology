@@ -12,3 +12,12 @@ groups:
 - {name: 膀胱, key: docs/bladder}
 - {name: 攝護腺, key: docs/prostate}
 - {name: 小兒泌尿, key: docs/pediatric}
+- {name: "M01 解剖、影像與圍術期", key: docs/resident-notes/m01, part: 住院醫師整合筆記}
+- {name: "M02 外傷與尿道重建", key: docs/resident-notes/m02, part: 住院醫師整合筆記}
+- {name: "M03 感染與發炎", key: docs/resident-notes/m03, part: 住院醫師整合筆記}
+- {name: "M04 結石與上泌尿道阻塞", key: docs/resident-notes/m04, part: 住院醫師整合筆記}
+- {name: "M05 BPH 與 LUTS", key: docs/resident-notes/m05, part: 住院醫師整合筆記}
+- {name: "M06 泌尿腫瘤", key: docs/resident-notes/m06, part: 住院醫師整合筆記}
+- {name: "M07 功能性泌尿", key: docs/resident-notes/m07, part: 住院醫師整合筆記}
+- {name: "M08 男性學與不孕", key: docs/resident-notes/m08, part: 住院醫師整合筆記}
+- {name: "M09 小兒泌尿", key: docs/resident-notes/m09, part: 住院醫師整合筆記}
