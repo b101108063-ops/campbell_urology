@@ -54,7 +54,7 @@ GnRH 由下視丘**脈衝式（pulsatile）** 分泌，調控腦下垂體前葉�
 | **間質組織（Interstitium）** | 佔睪丸總體積 20-30%，含血管、淋巴管、巨噬細胞、肥大細胞 |
 
 > **臨床重點**
-> - **萊氏細胞**於胚胎第 7 週開始分化， initially 由胎盤來源的 **hCG** 刺激，出生後由 **LH**接手。
+> - **萊氏細胞**於胚胎第 7 週開始分化，最初由胎盤來源的 **hCG** 刺激，出生後由 **LH**接手。
 > - **塞托利細胞（Sertoli cells）**構成**血睪屏障（blood-testis barrier）**，保護精子發生過程。
 
 ### 睪丸血液供應
@@ -130,6 +130,24 @@ FSH 與睪固酮共同調控此過程；任何一個因素受損均可導致**�
 > **臨床重點**
 > - **部分雄激素缺乏（PADAM）**：又稱男性更年期，表現為性慾減退、情緒低落、肌肉量減少、骨質疏鬆。
 > - 老年男性的**睪固酮分泌晝夜變異消失**，且對 GnRH 刺激的回饋反應減弱。
+
+---
+
+## 精子生成與成熟
+
+- 生成約需 **64 天**；in vivo 研究測得射出精子為 42–76 天。評估治療成效至少要等一個週期。
+- 每秒約產生 1200 個精子，需要很高的 **intratesticular testosterone**。
+- 副睪運送過程中獲得 progressive motility 與結合 zona pellucida 的能力。
+- 父親年齡增加：精子結構性染色體異常與子代 autosomal dominant mutation 增加。
+
+> **臨床重點**：外源性 testosterone 會抑制 LH、降低 intratesticular testosterone，因而**抑制精子生成**。
+
+---
+
+## Vas deferens 與 seminal vesicle
+
+- Vas 長 30–35 cm，源自 mesonephric duct，射精前把精子由 cauda epididymis 送至 ejaculatory duct。
+- Seminal vesicle–ejaculatory duct 可有物理阻塞或功能障礙，兩者都可能造成不孕。
 
 ---
 

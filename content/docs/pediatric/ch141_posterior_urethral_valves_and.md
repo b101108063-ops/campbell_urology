@@ -141,3 +141,45 @@ VCUG 為確認後尿道瓣膜之**決定性放射學檢查**。
 ## 總結
 
 後尿道瓣膜之臨床處理不能僅聚焦於瓣膜切除之微創技術，更需重視**胎兒期阻塞對膀胱與腎臟之永久性影響**。**Valve Bladder Syndrome** 描述了「阻塞-逼尿肌肥厚-殘尿增加-上泌尿高壓傳導-腎功能惡化」之惡性循環，成為理解 PUV 長期預後不佳之核心概念。早期診斷（產前及新生兒期）與適時外科介入，配合長期膀胱功能追蹤與必要時之 ACEI 輔助治療，是改善此類患童長期預後的多專科策略。
+
+---
+
+## 治療
+
+### 新生兒初步處置
+
+1. 以 **5 或 7-Fr feeding tube** 引流；盡量避免充氣 balloon，以免誘發 spasm 或阻塞 ureteral orifice。
+2. 超音波確認管位。
+3. 矯正電解質，處理感染與呼吸問題。**Pulmonary hypoplasia 是早期死亡主因**。
+4. Creatinine 於出生初期反映母體值，應追蹤至 nadir。
+
+### 手術
+
+| 術式 | 角色 |
+|---|---|
+| **Cystoscopic valve ablation** | **首選**，可恢復正常膀胱 cycling |
+| **Vesicostomy** | 極低體重、尿道無法容納內視鏡，或 ablation／導尿後腎功能與上泌尿道仍惡化；不會使膀胱失去功能 |
+| **High urinary diversion** | 無腎保護優勢，且需複雜手術復原 |
+
+- 應鼓勵**包皮環切**以降低 UTI，尤其有 reflux 者。
+- Ureteral reimplantation 很少需要；ablation 或 vesicostomy 後 25%–40% 的 reflux 自行緩解。
+
+---
+
+## Valve bladder 與長期追蹤
+
+膀胱隨年齡改變：嬰幼兒期 detrusor hyperreflexia → 壓力下降、容量增加 → 晚期 myogenic failure。
+
+- **處置**：timed／double voiding、anticholinergic 或 α-blocker；排空不良加 CIC；**overnight bladder drainage** 可改善水腎、continence 與 UTI。
+
+### 腎臟預後
+
+| 指標 | 意義 |
+|---|---|
+| **1 歲 nadir creatinine <0.8 mg/dL** | ESRD 風險低 |
+| **1 歲 creatinine >1.2 mg/dL** | ESRD 風險高 |
+
+- 約 **三分之一**最終進展至 ESRD。
+- 其他不良因子：renal dysplasia、反覆 UTI、bladder dysfunction。
+- **VURD syndrome 對長期腎功能沒有保護作用**。
+- 移植至 valve bladder 可能增加 ureteral obstruction，但 graft loss 未增加；膀胱功能須先處理好。

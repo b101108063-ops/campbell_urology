@@ -1,5 +1,5 @@
 ---
-title: "Chapter 32 Sexual Function and Dysfunction in the Female 749.e1"
+title: "Chapter 32 Sexual Function and Dysfunction in the Female"
 weight: 32
 section: "Oncology"
 description: "女性性功能障礙之生理機制、神經支配與治療準則"
@@ -100,3 +100,41 @@ description: "女性性功能障礙之生理機制、神經支配與治療準則
 3. **Basson圓形模型**：強調親密關係及情境因素，女性性慾望可由性刺激引發而非事先存在
 
 研究顯示，129名女性護理師中，三種模型之支持率相當；但性功能障礙風險較高之女性更傾向支持Basson模型（Sand and Fisher, 2007）。
+
+---
+
+## 評估
+
+- 由醫師**主動**以開放式問題詢問；許多病人不會自行提起。
+- 完整的性、醫療、心理與伴侶病史，加**生殖器檢查**；問卷與檢驗只是輔助。
+- 判斷是否造成**困擾（distress）**：沒有困擾不構成疾病。
+
+### 常見相關藥物
+
+SSRI 等 antidepressant、antiandrogen（spironolactone）、LHRH agonist、tamoxifen、anticonvulsant、anticholinergic、antihypertensive、荷爾蒙避孕藥。
+
+---
+
+## 分類與治療
+
+| 疾病 | 特徵 | 治療重點 |
+|---|---|---|
+| **Hypoactive sexual desire disorder（HSDD）** | 性慾低下且造成困擾 | 教育、性治療、處理關係與藥物因素；testosterone 300 µg/day patch 在停經後女性試驗有效，但為 off-label |
+| **Arousal disorder** | 潤滑或充血不足 | 潤滑劑、處理荷爾蒙與血管因素；sildenafil 結果不一致，僅特定病因較可能有效 |
+| **Persistent genital arousal disorder** | 與性刺激無關的持續充血感 | 找神經、血管、藥物原因 |
+| **Orgasmic disorder** | 足夠刺激下仍無高潮 | 性治療；**SSRI 引起者**可加 bupropion 150 mg BID，或 on-demand sildenafil |
+| **Sexual pain** | Superficial 或 deep dyspareunia | 依病因治療，見下表 |
+
+### Sexual pain
+
+| 位置 | 常見原因 |
+|---|---|
+| **Superficial** | Vestibulodynia、vulvar dermatosis、**vulvovaginal atrophy** |
+| **Deep** | Endometriosis、interstitial cystitis、pelvic floor muscle dysfunction |
+
+- Vulvovaginal atrophy：潤滑劑、vaginal estrogen；口服 ospemifene 有 RCT 支持。
+- Pelvic floor dysfunction：骨盆底物理治療。
+
+> **外部補充**：flibanserin（2015）與 bremelanotide（2019）已獲 FDA 核准用於停經前女性 HSDD，原書出版時尚未核准。
+
+> **臨床重點**：女性性功能問題多為**多重因素且互相重疊**，應採跨專科處理並同時提供心理支持。

@@ -156,3 +156,63 @@ description: "Chapter 154 Pediatric Genitourinary Trauma"
 | **遲發性出血** | 25% 的高grade創傷會發生，栓塞術為首選，成功率 ~80% |
 | **DMSA 掃描** | 創傷後 1 週檢查可準確預測腎功能保留程度 |
 | **高血壓追蹤** | 注意 Page kidney（血腫壓迫性腎萎縮）及時處理 |
+
+---
+
+## 膀胱創傷
+
+### 影像適應症
+
+| 情況 | 何時做 |
+|---|---|
+| **鈍傷** | 骨盆骨折合併 gross hematuria，或無法排尿 |
+| **穿透傷** | 懷疑傷及膀胱，或 CT 見腹腔游離液體 |
+
+### Cystography
+
+- Standard 或 CT cystography 皆可，關鍵是**膀胱撐得夠大**：至少灌注預期容量的一半。
+- 兒童預期容量：出生約 60 mL，之後每歲加 30 mL；灌注上限 300 mL。
+- **不可只夾住導尿管等尿液充盈**，容易漏診。
+
+### 分類與處置
+
+| 類型 | 特點 | 處置 |
+|---|---|---|
+| **Extraperitoneal** | 為 intraperitoneal 的 2 倍，幾乎都合併骨盆骨折 | 單純者引流 7–10 天，cystogram 確認癒合後拔管 |
+| **Extraperitoneal 需考慮手術** | 骨片突入膀胱、疑 bladder neck 裂傷、將做骨盆內固定，或因其他傷害剖腹 | 開放修補 |
+| **Intraperitoneal** | 幾乎都在 dome，裂口大 | **開放修補**，並檢查 bladder neck；引流 7–10 天後 cystogram |
+
+> **臨床重點**
+> - 兒童裂傷延伸至 **bladder neck** 的機會約為成人 2 倍；漏修會造成持續漏尿、膿瘍與永久尿失禁。
+> - 幼兒的小口徑導尿管易被血塊堵塞，常需較粗的 suprapubic tube。
+
+---
+
+## 尿道創傷
+
+### 何時必須排除
+
+1. 會陰／陰莖血腫、meatus 或 introitus 出血、無法排尿。
+2. 骨盆骨折合併 pubic ramus 骨折或 symphysis diastasis。
+3. 影像疑 bladder neck 損傷。
+
+- **男童**：retrograde urethrogram。**女童**：全身麻醉下 cystoscopy + vaginoscopy。
+- 骨盆骨折合併尿道損傷者 15% 有直腸損傷；DRE 準確度低（<15%），不可依賴。
+- 青春期前女童骨盆骨折合併尿道損傷的機會為成年女性的 4 倍。
+
+### 處置
+
+- 立即：廣效抗生素、評估 bladder neck、建立尿液引流。
+- 修復時機：immediate（<2 天）、delayed（2–14 天）、late（≥3 個月）。
+- **前尿道**多為醫源性：導尿管維持 5–21 天；形成 stricture 者，<1 歲等到滿 1 歲後再修；>1 歲則距受傷至少 3 個月。
+- 短（<1 cm）且未完全閉鎖的 bulbar／penile stricture，urethrotomy 成功率僅 20%–35%，重複超過一次無益。
+
+> **臨床重點**：後尿道損傷後的 ED 與尿失禁取決於**原始傷害嚴重度**，不是初始治療方式。
+
+---
+
+## 陰囊與睪丸創傷
+
+- 青春期前後男童的睪丸疼痛，**先視為 testicular torsion**；外傷史可能只是巧合。
+- 理學檢查無法釐清時做超音波。Torsion、hematocele 或睪丸輪廓不規則，均須**手術探查**。
+- 穿透傷要評估尿道與直腸，清創、給廣效抗生素並確認 tetanus 免疫；必要時考慮虐待。

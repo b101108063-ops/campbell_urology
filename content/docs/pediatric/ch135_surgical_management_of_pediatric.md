@@ -114,3 +114,27 @@ ESWL 自 1980 年代引進以來始終是小兒上尿路結石的重要治療選
 ## 經皮腎鏡取石術（PCNL）與共組合併療法
 
 ESWL、輸尿管鏡與 PCNL 的靈活組合使小兒尿路結石的處理有更多選項。目前共識尚未完全統一，但在沒有明確優勢證據的情況下，**輸尿管鏡已成為兒童上尿路結石的第一線治療**。
+
+---
+
+## 代謝評估與處置要點
+
+- 評估要涵蓋 genetic、metabolic、dietary 與 anatomic 原因。
+- **24 小時尿液**：creatinine、sodium、calcium、oxalate、uric acid、citrate。兒童沒有公認的標準參考值，且收集常不準確。
+- 替代：random urine calcium/creatinine ratio，診斷 hypercalciuria 的敏感度約 90%、特異度約 84%。
+- **尿量不足**很常見，增加飲水是基本處置。
+
+### 治療門檻
+
+| 情況 | 處置 |
+|---|---|
+| **<3 mm** | 多可自行排出 |
+| **≥4 mm、distal ureter** | 多需內視鏡治療 |
+| 感染合併阻塞、持續嘔吐、無法進食 >24 小時、止痛無效 | 及早介入 |
+| **Solitary kidney** | 傾向及早介入 |
+
+- **SWL 成功率較低**：結石負荷大、infundibulum 長、infundibulopelvic angle >45°、有泌尿重建史（角度為原書所列）。
+- **PCNL 相對適應症**：上泌尿道結石 >1.5 cm、lower pole >1 cm、解剖異常妨礙排石、cystine 或 struvite。
+- PCNL 前必做 urine culture；即使陰性，也建議術前 3–5 天預防性抗生素。
+
+> **臨床重點**：目標是 **stone-free**，殘石與不良預後相關。CT 最準，但非急性情況以**超音波**篩檢，減少輻射。

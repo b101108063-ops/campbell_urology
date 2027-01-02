@@ -2,159 +2,175 @@
 title: "Chapter 25 Surgical Management of Male Infertility"
 weight: 25
 section: "Oncology"
-description: "尿路結石（Urinary Lithiasis）是泌尿科常見疾病，美國成人盛行率達10.6%（男性）與7.1%（女性）。本章節系統性整理結石疾病的流行病學分布、種族差異、性別差異、地理環境影響因子，以及肥胖、糖尿病、心血管疾病等共病關聯。"
+description: "男性不孕的手術：testis biopsy、vasography、vasovasostomy、vasoepididymostomy、TURED、取精技術與 varicocelectomy"
 ---
 
 ## 📖 導讀
 
-**尿路結石（Urinary Lithiasis）**是泌尿系統最常見的疾病之一，其發生與種族、性別、地理環境、飲食習慣及全身性代謝疾病密切相關。近年來結石盛行率在全球持續上升，與**肥胖**、**糖尿病**及**代謝症候群**的普及有重要關聯。本章節系統性整理尿路結石的**流行病學特徵**，包括盛行率、性別比、年齡分布、種族差異、地域分布及季節變異，並探討結石與其他全身性疾病之間的流行病學關聯。
+男性不孕手術的目標有三：**重建阻塞的輸精路徑**、**改善 spermatogenesis**（varicocelectomy），以及**取得精子供 IVF/ICSI**。對適當選擇的病人，顯微重建與 varicocelectomy 仍是安全且具成本效益的選擇，也可能讓夫妻改用較簡單的 IUI 或自然受孕。
 
 ---
 
-## 盛行率與時間趨勢
+## 手術解剖重點
 
-### 美國趨勢
+| 構造 | 血液供應 |
+|---|---|
+| **Testis** | Testicular artery（來自 aorta，主要）、deferential artery（來自 internal iliac 或 superior vesical artery）、cremasteric artery（來自 inferior epigastric artery） |
+| **Epididymis** | Superior epididymal artery（來自 testicular artery）、inferior epididymal artery（來自 deferential artery） |
+| **Vas deferens** | 腹側端：deferential artery；睪丸端：另有 inferior epididymal artery 側支 |
 
-根據 NHANES（National Health and Nutrition Examination Survey）資料，美國尿路結石盛行率從 1976-1980 年的 3.6% 上升至 2007-2010 年的 **10.6%（男性）與 7.1%（女性）**，男女性別比約為 **1.49**。
-
-| 年代 | 男性盛行率 | 女性盛行率 | 男女比 |
-|------|-----------|-----------|--------|
-| 1976-1980 | 3.6% | 2.6% | 1.38 |
-| 1988-1994 | — | — | 1.7 |
-| 2007-2010 | 10.6% | 7.1% | 1.49 |
-
-> **臨床重點**：過去30年間美國尿路結石盛行率呈現明顯上升趨勢，尤其在**黑人非西班牙裔**及**西班牙裔**族群中增幅最為顯著。
-
----
-
-## 種族與族群差異
-
-### 美國族群分布
-
-依據 Soucie 等人的研究，美國男性族群結石盛行率排序為：
-- **白人**（最高，作為參考基準）
-- 西班牙裔（白人的 70%）
-- 亞裔（白人的 63%）
-- **非裔美國人**（白人的 44%，最低）
-
-> **臨床重點**：根據 NHANES 資料，與白人相比，**西班牙裔**（OR = 0.60）及**黑人非西班牙裔**（OR = 0.37）自報結石病史的可能性顯著較低。
-
-### 遺傳影響
-
-Mente 等人研究發現，住在相同地理區域的不同族裔群體間，鈣結石相對風險差異顯著（以白人為參照）：
-
-| 族群 | 相對風險（OR） |
-|------|--------------|
-| 阿拉伯裔 | 3.8 |
-| 西印度裔 | 2.5 |
-| 西亞裔 | 2.4 |
-| 拉丁美洲裔 | 1.7 |
-| 東亞裔 | 0.4 |
-| 非洲裔 | 0.7 |
-
-值得注意的是，Maloney 等人發現**白人與非白人結石患者的代謝異常發生率相似**，分布型態的差異大於發生率的差異，提示環境與飲食因素可能比種族本身更具影響力。
+> **臨床重點**
+> - 曾做 vasectomy 者的 deferential artery 可能已受損，之後手術（如 varicocelectomy）**必須保留 testicular artery**。
+> - 同一條 vas 若兩處 vasal vessel 都中斷，**不可同時做兩處 vasovasostomy**，中間段會缺血纖維化。
+> - Epididymis 在 caput 遠端以下只有**單一管道**，任何損傷或縫線都可造成該側完全阻塞（hydrocelectomy、orchiopexy 時須留意）。
 
 ---
 
-## 性別差異
+## Testis biopsy
 
-### 種族特異性性別比
-
-| 種族群體 | 男性：女性比 |
-|---------|------------|
-| 白人 | 2.3：1 |
-| 非裔美國人 | 0.65：1（逆轉）|
-| 西班牙裔 | 0.7：1（逆轉）|
-| 亞裔 | 1.8：1 |
-
-> **臨床重點**：非裔美國人及西班牙裔族群的**性別比呈現逆轉**，女性結石發生率高於男性，與白人情況相反。
-
-### 女性停經後的第二高峰
-
-女性結石發生率呈現**雙峰分布**：
-- 第一高峰：30-39 歲
-- 第二高峰：60 歲後（停經後）
-
-此現象與停經後雌激素下降有關。**雌激素**對結石形成具有保護作用，包括：
-- 增強腎臟鈣質再吸收
-- 減少骨質再吸收
-- 降低尿鈣及草酸鈣過飽和度
+- **適應症**：azoospermia，且睪丸大小與質地正常、vas 可觸及、FSH 正常、antisperm antibody 陰性，用以區分 obstructive 與 nonobstructive azoospermia。
+- Congenital absence of the vas 且 FSH 正常者，spermatogenesis 必為正常，**不需先切片**。
+- 檢體用 Bouin、Zenker 或 glutaraldehyde 固定，**不可用 formalin**。
+- **最常見併發症**：hematoma；**最嚴重**：誤切 epididymis。
 
 ---
 
-## 年齡分布
+## Vasography
 
-結石發生在 20 歲前相對罕見，**發病高峰在40-60 歲**。Lieske 等人研究發現：
-- 男性：60-69 歲為發病高峰
-- 女性：20-70 歲間發病率變化不大，30-39 歲略有高峰
-
----
-
-## 地理分布與季節變異
-
-### 地理分布
-
-高結石盛行率地區包括：
-- 美國（尤其東南部）
-- 英國
-- 北歐、地中海國家
-- 北印度、巴基斯坦
-- 澳洲北部
-- 中國
-
-在美國境內，Soucie 等人發現年齡調整後的結石盛行率從北到南、從西到東**逐步增加**，**東南部最高**。環境溫度及日照為獨立的相關因子。
-
-### 季節變異
-
-> **臨床重點**：結石發病呈現明顯**夏季高峰**（7-9 月），與最高平均溫度後 1-2 個月內達到峰值。推估原因與**出汗導致體液流失**及**日照增加維生素D合成**有關。
+- **絕對適應症**（三項皆符合）：azoospermia、切片顯示完整 spermatogenesis、至少一側 vas 可觸及。
+- **只在預計同時重建時施行**，否則可能造成 stricture 或阻塞。
+- 先採 vasal fluid，發現活動精子即冷凍保存。
+- 以 **indigo carmine**（非 methylene blue）確認通暢。
+- 需要 X 光對比劑的情況很少，僅用於定位 internal inguinal ring 近端（腹側）的阻塞。
 
 ---
 
-## 肥胖、糖尿病與代謝症候群
+## Vasovasostomy 與 vasoepididymostomy
 
-多個大型世代研究顯示：
+### 術前評估
 
-| 共病 | 相關發現 |
-|------|---------|
-| **肥胖** | BMI 較高者尿中草酸、尿酸、鈉、磷排泄增加 |
-| **糖尿病** | 結石形成者尿草酸升高、尿 pH 降低（尿酸結石風險↑）|
-| **胰島素阻抗** | 低尿 pH、尿酸過飽和 |
+| 發現 | 意義 |
+|---|---|
+| 睪丸小或軟 | Spermatogenesis 差，預後不佳 |
+| Epididymis 變硬不規則 | 可能有次發性阻塞，需 vasoepididymostomy |
+| Vasectomy 處有 **sperm granuloma** | 可釋放壓力，預後較好 |
+| Vasal gap 大 | 切口可能須延伸至 inguinal |
 
-肥胖與結石形成的機轉核心為**胰島素阻抗**：
-- 胰島素阻抗 → 低尿 pH → **尿酸結石**風險增加
-- 胰島素阻抗 → 高胰島血症 → **高鈣尿症**
+### 依 vasal fluid 選擇術式
 
----
+| 液體外觀 | 鏡檢 | 術式 |
+|---|---|---|
+| 大量、清澈如水 | 無精子 | Vasovasostomy |
+| 大量、混濁、水溶 | 多為有尾精子 | Vasovasostomy |
+| 大量、乳黃、水溶 | 多為精子頭，偶見短尾 | Vasovasostomy |
+| 濃稠白色、不溶於水、牙膏狀 | 幾乎無精子 | 探查 epididymis，證實阻塞則 vasoepididymostomy |
+| 完全乾燥、多次採樣無精子且無 granuloma | 無精子 | Vasoepididymostomy |
 
-## 心血管疾病關聯
+### 成果
 
-### 高血壓
+| 術式 | 精子重現 | 懷孕率 |
+|---|---|---|
+| **Vasovasostomy**（術中至少一側有精子） | 99.5% | 追蹤 ≥2 年 52%；排除女方因素 63% |
+| **Vasoepididymostomy** | 50%–85%；intussusception 技術 70%–90% | Classic 或 end-to-end 法有精子者約 43%（≥2 年） |
 
-- 有結石病史者發生**高血壓**的風險增加
-- 高血壓性結石患者尿鈣排泄約比正常血壓者高 25 mg/day
-
-### 心臟病
-
-> **臨床重點**：縱貫性研究顯示有腎結石病史者，調整共病後其**心肌梗塞發生率高出 31%**（Rule et al, 2010）。
-
----
-
-## 流體攝入與預防
-
-- 高液體攝入與結石復發率降低顯著相關
-- 低液體攝入對照組復發率：**27%**
-- 高液體攝入組復發率：**12%**（Borghi et al, 1996）
-
-硬水與軟水的差異對結石發生率的影響，各研究結果不一致，目前尚無定論。
+> **臨床重點**：Vasoepididymostomy 術後可能再阻塞（舊式技術 14 個月約 25%），建議術中與術後精子一出現即冷凍保存。
 
 ---
 
-## 本章節重點摘要
+## Ejaculatory duct obstruction 與 TURED
 
-1. 美國尿路結石盛行率持續上升，目前約 10.6%（男）與 7.1%（女）
-2. **種族**：白人 > 西班牙裔 > 亞裔 > 非裔美國人
-3. **性別比**：整體男:女 ≈ 1.49，但非裔及西班牙裔呈性別比逆轉
-4. **地理**：溫暖乾燥氣候區盛行率較高；美國東南部最高
-5. **季節**：夏季（7-9月）為發病高峰
-6. **肥胖/糖尿病/代謝症候群**為重要可改變的危險因子
-7. 高液體攝入可顯著降低結石復發率（12% vs 27%）
+### 懷疑的線索
+
+Azoospermia 或嚴重 oligoasthenospermia，合併：至少一側 vas 可觸及、**精液量少、pH 酸性、fructose 低或陰性**，且 FSH 正常。
+
+### 流程
+
+1. **TRUS**：找 midline cyst、擴張的 ejaculatory duct 或 seminal vesicle。
+2. TRUS 導引抽吸；若有活動精子則冷凍，並注入 indigo carmine 與對比劑。
+3. 確認可切除後行 **TURED**，於 verumontanum 區域切除，保留 bladder neck、striated sphincter 與 rectal mucosa。
+
+- 原本 azoospermia 者約 **50%** 術後精液出現精子。
+- **Urine reflux** 發生於多數病人，可導致 epididymitis 並降低精子品質。
+- 應保留給願意承擔風險、且不願接受 IVF 的伴侶。
+- 作者經驗中，同時做 vasoepididymostomy 與 TURED 從未成功。
+
+---
+
+## Electroejaculation
+
+- 用於脊髓損傷、multiple sclerosis、糖尿病或 RPLND 後 emission 異常者；**先試 vibratory stimulation**。
+- 完全性脊髓損傷者不需麻醉，其餘採全身麻醉。
+
+> **臨床重點**：T6 以上脊髓損傷或有 autonomic dysreflexia 病史者，原書做法為術前 15 分鐘給 nifedipine 20 mg sublingual，並每 2 分鐘監測血壓與脈搏。
+> **外部補充**：Sublingual 速效 nifedipine 可能造成血壓驟降，現行用藥請依院內麻醉與藥事規範。
+
+---
+
+## 取精技術
+
+| 技術 | 適用 | 優點 | 缺點 |
+|---|---|---|---|
+| **MESA** | Obstructive | 精子量多、活動度較好、併發症少 | 需麻醉與顯微技術 |
+| **PESA** | Obstructive | 局部麻醉、不需顯微技術 | 量少、成功率不穩、可能阻塞 epididymis |
+| **TESA** | Obstructive | 局部麻醉、最不侵入 | 量少；nonobstructive 效果差 |
+| **Micro-TESE** | **Nonobstructive 首選** | 取得率高、併發症少 | 需麻醉與顯微技術 |
+
+- 阻塞系統中，精子活動度反而**越近端越好**（efferent ductule 最佳）。
+- Micro-TESE 要找較粗、飽滿、略黃的 tubule；Sertoli cell–only tubule 細、白、呈線狀。
+
+### TESE 依診斷的取精率
+
+| 診斷 | 取精率 |
+|---|---|
+| Cryptorchidism（orchiopexy 後） | 74% |
+| AZFc deletion | 70% |
+| Klinefelter syndrome | 68% |
+| 化療後 | 53% |
+| Maturation arrest | 40% |
+| Sertoli cell only | 30% |
+| **AZFa、AZFb deletion** | **0%** |
+
+---
+
+## Varicocelectomy
+
+### 臨床背景
+
+- 一般男性 15% 有 varicocele；primary infertility 約 35%，secondary infertility 75%–81%。
+- 對睪丸的傷害隨時間累積，也會影響 Leydig cell 功能與 testosterone。
+
+### 術式比較
+
+| 術式 | 保留動脈 | Hydrocele（%） | 失敗率（%） | 潛在重大併發症 |
+|---|---|---|---|---|
+| Retroperitoneal | 否 | 7 | 15–25 | 否 |
+| Conventional inguinal | 否 | 3–30 | 5–15 | 否 |
+| Laparoscopic | 是 | 12 | 3–15 | 是 |
+| Radiographic | 是 | 0 | 15–25 | 是 |
+| **Microscopic inguinal／subinguinal** | 是 | 0 | **0.5–1.0** | 否 |
+
+### 成果
+
+- 精液分析改善：60%–80%。
+- RCT：1 年懷孕率手術組 44%，未手術組 10%。
+- Azoospermia 合併可觸及 varicocele：最高 50% 精液重現精子。
+- 大型 varicocele 修補後改善較明顯；越年輕修補恢復機會越高。
+
+> **臨床重點**：最常見併發症為 **hydrocele**，成因是淋巴管結紮；顯微手術辨識並保留 lymphatics 幾乎可避免。
+
+---
+
+## 成人 orchiopexy
+
+- 單側 undescended testis 即使對側正常，仍值得下拉至可檢查的位置，並可保留 Leydig cell 功能。
+- 雙側者術後可能誘發 spermatogenesis 並懷孕。
+- 成人術後必須**定期自我檢查，並每年做超音波**。
+
+---
+
+## 重點整理
+
+1. Vasography 只在切片證實 spermatogenesis 且預計同時重建時施行。
+2. 依 vasal fluid 決定 vasovasostomy 或 vasoepididymostomy。
+3. Nonobstructive azoospermia 首選 micro-TESE；AZFa、AZFb deletion 不應期待取得精子。
+4. Microsurgical varicocelectomy 的復發與 hydrocele 比例最低。

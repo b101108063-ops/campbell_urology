@@ -1,5 +1,5 @@
 ---
-title: "Chapter 144 Management of Defecation Disorders 3317.e1"
+title: "Chapter 144 Management of Defecation Disorders"
 weight: 144
 section: "Pediatric Urology"
 description: "Chapter 144 小兒便祕與排糞障礙的功能性分類、警示徵象、身體檢查與內科治療原則"
@@ -164,3 +164,49 @@ Loening-Baucke（1997）的里程碑研究顯示：便祕治療成功（52%）�
 > - 針對便祕的治療應與下尿路症狀同步進行，因為兩者常互為因果
 > - 對頑固性便祕，建議會診小兒腸胃科進行多專科評估
 > - 如廁訓練的去神秘化（demystification）是成功治療常被忽略的關鍵環節
+
+---
+
+## Functional constipation 的治療
+
+### 第一步：Disimpaction
+
+- High-dose **PEG 1–1.5 g/kg/day，3–6 天**，可加或不加 enema。
+- 失敗時可能需住院經 NG tube 給藥，或麻醉下 digital disimpaction。
+- **Sodium phosphate enema 在腎功能不全兒童須謹慎**。
+
+### 第二步：Maintenance
+
+| 項目 | 內容 |
+|---|---|
+| **首選** | **PEG 0.2–0.8 g/kg/day**，每日 1–2 次，依反應調整 |
+| **替代** | Lactulose 1–2 g/kg，每日 1–2 次 |
+| **第二線** | Senna、bisacodyl、sodium picosulfate，間歇或輔助使用 |
+| **Enema** | 不建議作為常規維持治療 |
+| **行為** | 足夠水分與纖維、活動、如廁訓練（發展年齡 ≥4 歲） |
+
+- 至少持續 **2 個月**，且症狀完全緩解 ≥1 個月後才緩慢停藥；如廁訓練中者須等完成訓練。
+- 適當治療 3 個月仍無改善為 intractable，應重新評估順從性、劑量與器質性病因。
+
+### 預後
+
+追蹤 6–12 個月近 50% 可停藥，最高 80% 可控制；但 5 年內復發最高 50%。
+
+---
+
+## Malone antegrade continence enema（MACE）
+
+- 適合最大程度保守治療失敗者；也可用 cecostomy tube（C-tube）。
+- 優點是**獨立操作**，不需經直腸；控便效果與經直腸灌腸相當。
+- 多數需每日或隔日灌洗。
+
+| 診斷 | 完全成功（%） | 部分成功（%） | 失敗（%） |
+|---|---|---|---|
+| Hirschsprung disease | 82 | 9 | 9 |
+| Anorectal malformation | 72 | 17 | 11 |
+| Spina bifida | 63 | 21 | 26 |
+| Idiopathic constipation | 52 | 10 | 38 |
+
+> Spina bifida 列的三個數字相加為 110%，原書表格如此，引用前請核對原始文獻。
+
+> **臨床重點**：術後腹痛要想到 conduit perforation（少見，3.7%），以 conduit contrast study 評估。Anticholinergic 會加重便秘，應先處理排便。

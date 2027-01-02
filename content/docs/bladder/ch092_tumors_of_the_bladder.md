@@ -1,7 +1,7 @@
 ---
 title: "Chapter 92 Tumors of the Bladder"
 weight: 92
-section: "Prostate"
+section: "Bladder"
 description: "膀胱腫瘤（Bladder Tumors）—涵蓋膀胱上皮癌的流行病學、風險因子、病理與臨床要點"
 ---
 
@@ -23,7 +23,7 @@ description: "膀胱腫瘤（Bladder Tumors）—涵蓋膀胱上皮癌的流行�
 
 ---
 
-## > **臨床重點**
+## 臨床重點
 
 > 1. **吸菸**是膀胱癌最重要的可改變風險因子：吸菸者相對風險為 2.8–6 倍，且與吸菸量及持續時間呈線性相關；戒菸 >15 年後相對風險可降至 1.1。
 > 2. 約 **20–27%** 的膀胱癌與職業暴露有關（染料、橡膠、油漆、柴油廢氣），潛伏期達 10–20 年。

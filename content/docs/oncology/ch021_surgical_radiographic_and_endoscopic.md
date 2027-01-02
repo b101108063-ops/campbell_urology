@@ -24,13 +24,13 @@ description: "Surgical, Radiographic, and Endoscopic Anatomy of the Male Reprodu
 | **兩分支** | 31% |
 | **三分支或以上** | 13% |
 
-進入睪丸縱隔（mediastinum testis）後，分支供應**睪丸上極前側面**與**下極前側、內側、外側**區域。**睪丸中央區域血管密度最低**，因此睪丸切片應選擇內側或外側表面之上極，以**最大限度減少血管損傷風險**。
+進入睪丸縱隔（mediastinum testis）後，分支供應**睪丸上極前側面**與**下極前側、內側、外側**區域。**睪丸中央區域血管密度最低**，但切片仍應選在**上極的內側或外側表面**，也要避免牽引縫線穿過下極，以**最大限度減少血管損傷風險**。
 
 ### 其他供血血管
 
 | 血管 | 起源 | 主要供應區域 |
 |---|---|---|
-| **輸出小管動脈（Deferential artery）** | 內腸骨動脈或膀胱上動脈 | 副睪尾、輸精管 |
+| **輸精管動脈（Deferential artery）** | 內腸骨動脈或膀胱上動脈 | 副睪尾、輸精管 |
 | **提睪肌動脈（Cremasteric artery）** | 腹壁下動脈 | 鞘膜，主要為睪丸分支 |
 
 各血管間於**副睪頭**與**副睪尾**分別有豐富的**動脈吻合（arterial anastomosis）**，即使結扎睪丸動脈，其他血管亦可提供側支循環。
@@ -41,7 +41,7 @@ description: "Surgical, Radiographic, and Endoscopic Anatomy of the Male Reprodu
 
 ### 解剖學基礎
 
-睪丸輸出小管與睪丸內的液體成分與血漿或淋巴有顯著差異，表明化合物無法自由擴散。**塞爾托利氏細胞（Sertoli cells）**之間的緊密連接（tight junction）形成細胞內屏障，使精子發生（spermatogenesis）在**免疫特權部位（immune-privileged site）** 進行。
+曲細精管內的液體成分與血漿或淋巴有顯著差異，表明化合物無法自由擴散。**塞爾托利氏細胞（Sertoli cells）**之間的緊密連接（tight junction）形成細胞內屏障，使精子發生（spermatogenesis）在**免疫特權部位（immune-privileged site）** 進行。
 
 > **臨床重點**
 > - 血-睪屏障之**解剖組件**為塞爾托利氏細胞緊密連接
@@ -85,12 +85,12 @@ description: "Surgical, Radiographic, and Endoscopic Anatomy of the Male Reprodu
 
 | 神經 | 起源 | 功能 |
 |---|---|---|
-| **提睪肌神經（Genital branch of genitofemoral nerve）** | 生殖股神經 | 支配鞘膜臟層與壁層感覺及陰囊感覺 |
+| **Genitofemoral nerve 的 genital branch** | Genitofemoral nerve | 支配鞘膜臟層與壁層感覺及陰囊感覺 |
 | **精索神經（Spermatic nerves）** | 上腹下叢與骨盆叢 | 伴隨睪丸動脈行走，分布於睪丸白膜但不進入細精管 |
 
 **精索內含三組不同神經分布**，被認為是慢性睪丸疼痛的主要來源：
-1. 血管周圍複合體（Perivasal complex）
-2. 後血管/脂肪瘤複合體（Posterior periarterial/lipomatous complex）
+1. 輸精管周圍複合體（Perivasal complex）
+2. 後側動脈周圍／脂肪複合體（Posterior periarterial/lipomatous complex）
 3. 提睪肌內複合體（Intracremasteric complex）
 
 > **臨床重點**
@@ -103,7 +103,7 @@ description: "Surgical, Radiographic, and Endoscopic Anatomy of the Male Reprodu
 
 | 區域 | 淋巴迴流目標 |
 |---|---|
-| 睪丸、副睪頭、副睪體 | 伴隨內精索靜脈 → **主動脈前淋巴結** |
+| 睪丸、副睪頭、副睪體 | 伴隨內精索靜脈 → **para-aortic 與 interaortocaval 淋巴結** |
 | 副睪尾 | 伴隨輸精管 → **外腸骨淋巴結** |
 
 ---
@@ -133,3 +133,29 @@ description: "Surgical, Radiographic, and Endoscopic Anatomy of the Male Reprodu
 > **臨床重點**
 > - 超音為陰囊內容物檢查的**首選影像學工具**
 > - **彩色都卜勒（Color Doppler）** 可識別睪丸血管，鑑別扭轉與發炎
+
+---
+
+## 輸精管、精囊與射精管
+
+- **Vas deferens**：管腔 0.2–0.7 mm；血供為 deferential artery。**Vasography 只應在重建手術時一併施行**。
+- **Seminal vesicle**：未阻塞時約 5–7 cm × 1.5 cm，容量 3–4 mL；淋巴引流至 internal iliac nodes。
+- Vas 與 seminal vesicle 會合成 ejaculatory duct，開口於 prostatic urethra。
+
+---
+
+## 攝護腺
+
+- 正常 3 × 4 × 2 cm，18–20 g；約 70% 腺體在 peripheral zone。
+- **BPH 多發生於 transition zone**（占腺體 5%–10%）。
+- Apex 沒有真正的 capsule。
+- **Cavernosal nerve** 走在 lateral prostatic fascia 內，位於攝護腺 **posterolateral**。
+
+---
+
+## 尿道、陰莖與陰囊
+
+- 前後尿道以 **perineal membrane** 為界；上皮為 transitional，至 fossa navicularis 轉為 squamous。
+- 尿道血供來自 internal pudendal artery 的 bulbourethral branch。
+- 陰莖：皮膚由 external pudendal artery 供應，深部由 **internal pudendal artery** 供應；感覺神經為 dorsal nerve（S2–S4，pudendal nerve）。
+- **陰莖皮膚淋巴引流至腹股溝淋巴結**；睪丸則至 retroperitoneum，這是睪丸腫瘤避免經陰囊手術的解剖理由。

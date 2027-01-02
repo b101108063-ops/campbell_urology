@@ -87,3 +87,36 @@ weight: 145
 ## 總結
 
 小兒泌尿重建的核心原則是：**低壓儲尿**、**完全排空**、**腸道段謹慎使用**。術前完整評估、術中謹慎選擇重建方式、術後規律追蹤與 CIC 配合，是達到長期良好預後的不二法門。
+
+---
+
+## Augmentation cystoplasty 的併發症
+
+| 併發症 | 重點 |
+|---|---|
+| **Compliance 改善不足** | 5%–10%，多因腸段節律性收縮 |
+| **Metabolic acidosis** | 腸段吸收 ammonium，腎功能不佳者尤須注意 |
+| **Bacteriuria** | 常見，不一定需要治療 |
+| **Bladder calculi** | 10%–30% |
+| **Delayed perforation** | 約 5%，可致命；腹痛或敗血症時要高度懷疑 |
+| **Adenocarcinoma** | 最早術後 4 年即有報告 |
+
+- 任何腸段都應 detubularize 並與膀胱做寬口吻合，以獲得最大容量與 compliance。
+- **術前條件**：病人與家屬能可靠執行 **CIC**，因重建後多無法自行排空。
+
+### 腸道以外的選擇
+
+- **Ureterocystoplasty**：避免腸段併發症，但輸尿管不夠擴張時容量不足。
+- **Autoaugmentation**：容量增加有限，只適合容量尚可、但因 uninhibited contraction 造成 compliance 差者；需要明顯增加容量時不適用。
+
+---
+
+## Bladder neck 手術比較
+
+| 術式 | 重點 |
+|---|---|
+| **Young-Dees-Leadbetter** | Spina bifida 病人成效不一 |
+| **Fascial sling** | 神經性病人中，女童成效優於男童 |
+| **Bulking agent** | 對嚴重神經性括約肌不全無持久效果 |
+| **Artificial urinary sphincter** | 最適合能自行排空者；是唯一較能保留自行排尿的選項 |
+| **Urethral lengthening** | Flap valve 機制，無法自行排尿，經尿道導尿可能困難 |

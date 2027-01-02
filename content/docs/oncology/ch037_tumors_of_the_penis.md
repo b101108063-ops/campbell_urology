@@ -1,11 +1,11 @@
 ---
-title: "Chapter 37 Tumors of the Penis 846.e1"
+title: "Chapter 37 Tumors of the Penis"
 weight: 37
 section: "Oncology"
 description: "Chapter 37 Tumors of the Penis and Scrotal Pathology — 陰莖與陰囊病理，包括癌前病變、陰莖癌、卡波西氏肉瘤之讀書筆記"
 ---
 
-# Chapter 37 Tumors of the Penis and Scrotal Pathology
+# Chapter 37 陰莖腫瘤
 
 ## 📖 導讀
 
@@ -21,7 +21,7 @@ description: "Chapter 37 Tumors of the Penis and Scrotal Pathology — 陰莖與
 
 ## HPV 非相關性癌前病變
 
-### 皮膚角化表皮囊（Penile Cutaneous Horn）
+### 皮角（Penile Cutaneous Horn）
 
 | 項目 | 說明 |
 |------|------|
@@ -32,7 +32,7 @@ description: "Chapter 37 Tumors of the Penis and Scrotal Pathology — 陰莖與
 | **治療** | 手術切除，邊緣包括病變基部正常組織 |
 | **復發風險** | 可復發；即使初始組織學為良性，後續切片也可能顯示惡性變化 |
 
-> **臨床重點**：此腫瘤可能演變為癌，或可能是底下已存在癌症的錶現。**必須對切除後的基部進行仔細組織學評估，並進行密切追蹤**。
+> **臨床重點**：此腫瘤可能演變為癌，或可能是底下已存在癌症的表現。**必須對切除後的基部進行仔細組織學評估，並進行密切追蹤**。
 
 ---
 
@@ -112,8 +112,7 @@ description: "Chapter 37 Tumors of the Penis and Scrotal Pathology — 陰莖與
 
 | 亞型 | HPV 關聯 |
 |------|----------|
-| **Queyrat 增殖性紅斑（一型）** | 通常為 HPV 非相關 |
-| **鮑文樣丘疹病（Bowenoid papulosis）（多型）** | 與 HPV-16 相關 |
+| **鮑文樣丘疹病（Bowenoid papulosis）** | 與 HPV-16 相關 |
 
 ---
 
@@ -184,11 +183,128 @@ description: "Chapter 37 Tumors of the Penis and Scrotal Pathology — 陰莖與
 
 ---
 
+## Carcinoma in situ 的治療
+
+- 未治療者 5%–33% 進展為侵犯癌；轉移極少。
+- **包皮病灶**：circumcision 或切除，5 mm margin 即可。
+- **Glans 病灶**：topical 5-FU 或 imiquimod、laser ablation、glans resurfacing。
+- 須有足夠深度的多處切片，排除侵犯癌。
+
+---
+
+## Squamous cell carcinoma：危險因子與評估
+
+- **危險因子**：未做新生兒包皮環切、phimosis、HPV、菸草、lichen sclerosus、陰莖外傷、PUVA。
+- 就醫與切片延遲很常見；**可疑病灶應盡早切片**，不要反覆給抗生素或抗黴菌藥膏。
+- 病理須記錄：subtype、grade、侵犯深度、**lymphovascular invasion** 與 perineural invasion。
+- 影像：原發灶用 MRI 最佳；腹股溝以理學檢查為主，**肥胖或曾手術者用 CT／MRI**。
+- Hypercalcemia 可在沒有骨轉移時出現，多與腫瘤負荷有關。
+
+---
+
+## TNM 分期（AJCC 第 7 版）
+
+| T | 定義 |
+|---|---|
+| **Tis／Ta** | Carcinoma in situ／noninvasive verrucous carcinoma |
+| **T1a** | 侵犯 subepithelial tissue，無 LVI 且非 poorly differentiated |
+| **T1b** | 同上，但有 LVI 或 poorly differentiated |
+| **T2** | 侵犯 corpus spongiosum 或 cavernosum |
+| **T3** | 侵犯尿道 |
+| **T4** | 侵犯其他鄰近構造（含 prostate） |
+
+| N | Clinical | Pathologic |
+|---|---|---|
+| **N1** | 單側、可移動、可觸及 | 單一腹股溝淋巴結 |
+| **N2** | 可移動，多發或雙側 | 多發或雙側腹股溝淋巴結 |
+| **N3** | 固定腫塊或 pelvic adenopathy | Extranodal extension 或 pelvic node |
+
+| Stage | 組成 |
+|---|---|
+| **I** | T1a N0 |
+| **II** | T1b、T2、T3 N0 |
+| **IIIa／IIIb** | T1–3 N1／T1–3 N2 |
+| **IV** | T4、N3 或 M1 |
+
+> **外部補充**：AJCC 第 8 版已修訂：T2 為 corpus spongiosum、T3 為 corpora cavernosa（不論是否侵犯尿道），pN1 為 ≤2 顆單側淋巴結且無 ENE。臨床分期請用現行版本。
+
+---
+
+## 原發腫瘤的治療
+
+| Stage | 選項 |
+|---|---|
+| **Tis（glans）** | Laser、glans resurfacing；替代為 topical therapy |
+| **Ta、T1（glans）** | 依大小與位置：切除、glans resurfacing、glansectomy、radiotherapy（Ta 不適用） |
+| **Ta、T1（包皮、陰莖皮膚）** | 完整切除至 negative margin |
+| **T2，未明顯侵犯 cavernosum** | Total glansectomy、partial penectomy 或 radiotherapy |
+| **T2 侵犯 cavernosum、T3** | Partial 或 total penectomy |
+| **T4** | 可切除性有疑慮時先 neoadjuvant chemotherapy |
+
+- **Margin**：傳統 2 cm 並非所有人必要；組織學擴散最遠 grade 1–2 為 5 mm、grade 3 為 10 mm。
+- 器官保留的局部復發率較高，但及早發現並處理，早期存活似乎不受影響，**須嚴密追蹤**。
+- **Radiotherapy**：適合 <4 cm 的 T1–2；治療前須先做 circumcision。Verrucous carcinoma 放療無效。
+
+---
+
+## 腹股溝淋巴結處置
+
+> **淋巴結轉移的有無與範圍是最重要的預後因子**，且淋巴廓清本身可治癒。
+
+### 理學檢查陰性者，依原發腫瘤風險
+
+| 風險 | 腫瘤 | 處置 |
+|---|---|---|
+| **Very low** | Tis、Ta | 觀察 |
+| **Low–intermediate** | T1a | Grade 1 觀察；**grade 2** 做 staging，或配合度佳者密切觀察 |
+| **High** | **≥T1b**（poorly differentiated、LVI 或 ≥T2） | 即使摸不到也要 **bilateral inguinal staging**：DSNB（有經驗中心）、superficial 或 modified complete dissection |
+
+High-risk group 的腹股溝轉移率為 50%–70%。
+
+### 可觸及淋巴結
+
+1. 先做 **FNA**，不再以 4–6 週抗生素決定是否手術，以免延誤。
+2. FNA 陽性：ipsilateral inguinal（superficial + deep）與 pelvic dissection，加對側 staging。
+3. FNA 陰性但仍可疑：重複 FNA 或 excisional biopsy（偽陰性 20%–30%）。
+
+### Pelvic lymph node dissection
+
+- **≥2 顆**陽性腹股溝淋巴結，或有 **extranodal extension** 時應考慮。
+- Pelvic node 陽性者 5 年存活合計約 14%。
+
+### 手術可治癒的條件
+
+≤2 顆陽性、單側、無 extranodal extension、無 pelvic metastasis：5 年存活約 80%。
+
+---
+
+## 晚期疾病
+
+- **Bulky（>4 cm）、固定或雙側淋巴結**：考慮 neoadjuvant chemotherapy，有反應或穩定者再手術。
+- **TIP**（paclitaxel、ifosfamide、cisplatin）×4：objective response 50%，pathologic complete response 10%。
+- **Adjuvant chemotherapy** 考慮於：>2 顆陽性、雙側、extranodal extension 或 pelvic metastasis。
+- **Bleomycin** 毒性過高，不建議第一線使用。
+- 化療中持續惡化者不建議手術。
+- 預防性 inguinal radiotherapy 不建議。
+
+---
+
+## 追蹤（未做初始淋巴廓清且無 adenopathy）
+
+| 年 | Low risk（Tis、Ta、T1a） | High risk（≥T1b） |
+|---|---|---|
+| 1–2 | 每 3 個月 | 每 2 個月 |
+| 3 | 每 4 個月 | 每 3 個月 |
+| 4 | 每 6 個月 | 每 6 個月 |
+| ≥5 | 每年 | 每年 |
+
+---
+
 ## 總結：陰莖腫瘤與癌前病變要點
 
 | 病變 | 惡性潛能 | HPV 關聯 | 治療原則 |
 |------|----------|----------|----------|
-| **皮膚角化表皮囊** | 可惡性變化 | 有（HPV-16） | 手術切除 + 密切追蹤 |
+| **皮角（cutaneous horn）** | 可惡性變化 | 有（HPV-16） | 手術切除 + 密切追蹤 |
 | **假上皮瘤樣 Mica 狀角化性龜頭炎** | 可能是疣狀癌早期 | 無明確 | 積極切除/雷射/冷凍 |
 | **硬化性苔癬（BXO）** | 2–6% 惡性轉化 | 無 | 藥物控制 + 終身追蹤 |
 | **尖圭濕疣** | 可惡性轉化 | 有（HPV 6,11） | Imiquimod 或 Cidofovir |

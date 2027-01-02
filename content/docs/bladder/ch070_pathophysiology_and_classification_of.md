@@ -11,9 +11,9 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 
 ---
 
-## H2 排尿週期：儲尿與排尿的神經調控
+## 排尿週期：儲尿與排尿的神經調控
 
-### H3 儲尿期（Storage Phase）
+### 儲尿期（Storage Phase）
 
 **儲尿（filling/storage）** 過程中，膀胱主要透過被動的**彈性（elastic）** 與**黏彈性（viscoelastic）** 特性來容納增加的尿量，而不需要**副交感神經（parasympathetic）** 的興奮輸入。此時**交感神經（sympathetic）** 反射活化，透過以下機制促進儲尿：
 
@@ -23,7 +23,7 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 
 同時，**軀體神經（somatic nervous system）**的**外括約肌（striated sphincter）**透過** guarding reflex** 維持收縮，防止漏尿。
 
-### H3 排尿期（Voiding Phase）
+### 排尿期（Voiding Phase）
 
 **排尿（micturition/voiding）** 可為自願性或非自願性，其神經機轉如下：
 
@@ -38,7 +38,7 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 > - **α-交感神經阻斷劑（如 doxazosin、tamsulosin）**可放鬆**平滑肌 sphincter**，降低出口阻力，臨床上常用於**膀胱頸功能障礙（bladder neck dysfunction）**
 > - **逼尿肌過動（detrusor overactivity, DO）**的治療目標是抑制非自主收縮，常用藥物包括**抗膽鹼藥物（antimuscarinics）**（如 oxybutynin、tolterodine）或 **β3-腎上腺素受體促效劑（mirabegron）**
 
-### H3 腹壓上升時的尿道穩定性
+### 腹壓上升時的尿道穩定性
 
 為何在咳嗽或用力時膀胱內壓上升，但不至於漏尿？關鍵在於**壓力傳導（pressure transmission）** 機制（Enhörning, 1961）：
 
@@ -52,7 +52,7 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 
 ---
 
-## H2 感覺神經輸入（Afferent Pathways）
+## 感覺神經輸入（Afferent Pathways）
 
 | 神經 | 訊息類型 | 脊髓進入層 |
 |------|----------|-----------|
@@ -64,7 +64,7 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 
 ---
 
-## H2 下泌尿道的功能分類（Functional Classification）
+## 下泌尿道的功能分類（Functional Classification）
 
 ### 儲尿障礙（Failure to Store）
 

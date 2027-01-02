@@ -1,11 +1,11 @@
 ---
-title: "Chapter 33 Surgical, Radiographic, and Endoscopic Anatomy of the Retroperitoneum 765.e1"
+title: "Chapter 33 Surgical, Radiographic, and Endoscopic Anatomy of the Retroperitoneum"
 weight: 33
 section: "Oncology"
 description: "Chapter 33 Vascular Biology — 後腹腔解剖、生理與筋膜結構之讀書筆記"
 ---
 
-# Chapter 33 Vascular Biology
+# Chapter 33 後腹腔解剖
 
 ## 📖 導讀
 
@@ -19,12 +19,15 @@ description: "Chapter 33 Vascular Biology — 後腹腔解剖、生理與筋膜�
 
 | 年代 | 學者 | 貢獻 |
 |------|------|------|
-| 早期 | Altmeir, Alexander | 描述屍檢發現的後腹腔脂肪瘤；研究腎筋膜 |
-| 1930s | McVay, Tobin | 提出「吸收理論」；描述 retroduodenopancreatic fascia |
-| 1940s | Various | 確立後腹腔三層胚胎學分層概念 |
-| 1970s | Mellins | 利用電腦斷層研究後腹腔空間與液體聚集 |
-| 1990s | Gaur, Gobe | 發展後腹腔鏡腎臟手術 |
-| 現代 | Multiple | 3D影像導航與機器人輔助手術 |
+| 1761 | Morgagni | 屍檢描述後腹腔脂肪瘤 |
+| 1829 | Lobstein | 首次使用 retroperitoneal tumor 一詞 |
+| 1853 | Treitz | 「吸收理論」；描述 retroduodenopancreatic fascia |
+| 1879、1893 | Toldt | 內臟筋膜癒合理論 |
+| 1883 | Zuckerkandl | 描述 posterior renal fascia |
+| 1895 | Gerota | 描述 anterior renal fascia |
+| 1972 | Meyers 等 | 描述 anterior／posterior pararenal 與 perirenal space |
+| 1979 | Wickham | 後腹腔充氣下內視鏡取輸尿管結石 |
+| 1992 | Gaur | 後腹腔鏡腎臟手術 |
 
 > **臨床重點**：了解這些解剖學歷史有助於理解現代筋膜平面概念的由來，手術平面沿這些自然胚胎癒合線進行。
 
@@ -150,10 +153,42 @@ description: "Chapter 33 Vascular Biology — 後腹腔解剖、生理與筋膜�
 
 | 結構 | 位置關係 |
 |------|----------|
-| **右腎靜脈** | 穿越下腔靜脈前方 |
-| **右腎動脈** | 位於右腎靜脈後方 |
-| **左腎靜脈** | 穿越主動脈前方 |
-| **左腎動脈** | 位於左腎靜脈後上方 |
+| **右腎靜脈** | 短，通常無分支，**直接匯入 IVC 外側**（不跨越 IVC 前方） |
+| **右腎動脈** | 走在右腎靜脈後方，**經 IVC 後方**至右腎 |
+| **左腎靜脈** | 較長，跨越主動脈前方匯入 IVC；接受左 gonadal、左 adrenal 與 lumbar vein |
+| **左腎動脈** | 位於左腎靜脈後方 |
+
+---
+
+## 後腹腔血管
+
+### 主動脈分支
+
+| 分支 | 位置與重點 |
+|---|---|
+| **Celiac、SMA** | 前方；SMA 損傷可致嚴重腸缺血 |
+| **Renal artery** | 約 L1；四分之一有 supernumerary artery，**右側較常見** |
+| **Gonadal artery** | 腎動脈下方；有豐富側枝，可結紮 |
+| **Lumbar artery** | 成對，通常四對，由後方發出 |
+| **IMA** | L3–L4；因 **marginal artery of Drummond** 側枝，通常可結紮而不缺血 |
+
+### 靜脈
+
+- **左 gonadal vein** 垂直匯入左腎靜脈；**右 gonadal vein** 匯入 IVC 前外側（10% 匯入右腎靜脈）。這解釋 varicocele 多在左側。
+- **右 adrenal vein 短，直接匯入 IVC 後外側**，手術易撕裂；左 adrenal vein 匯入左腎靜脈。
+- 左腎靜脈附近至少有一條 lumbar vein，左腎手術時要注意。
+
+> **臨床重點**：突然出現的**單側右側 varicocele**，應做 retroperitoneal imaging 排除 RCC 合併 venous thrombus 或後腹腔腫瘤。
+
+---
+
+## 後腹腔神經
+
+| 神經 | 節段 | 損傷表現 |
+|---|---|---|
+| **Iliohypogastric、ilioinguinal** | L1 | 恥骨上、大腿上內側與陰囊前側感覺異常 |
+| **Genitofemoral** | L1–L2 | Cremasteric reflex 消失；陰囊前側與大腿前上側感覺異常 |
+| **Sympathetic trunk 與節後纖維** | — | 喪失 emission 與順行性射精（RPLND） |
 
 ---
 

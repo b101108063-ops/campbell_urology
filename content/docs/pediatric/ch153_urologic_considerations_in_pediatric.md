@@ -121,3 +121,31 @@ description: "Chapter 153 Urologic Considerations in Pediatric Renal Transplanta
 | **膀胱擴大術** | 內科治療失敗後的最後選項，移植前執行為佳 |
 | **原生腎臟** | 無感染者可保留；有感染者應主動處理 |
 | **感染預防** | 免疫抑制兒童的 UTI 預防是移植成功關鍵 |
+
+---
+
+## 移植後泌尿併發症
+
+### Urine leak
+
+- 多在術後早期出現，表現為引流量增加；**引流液 creatinine** 可與 lymph 區分。
+- 第一步：檢查或重新放置 Foley，並做移植腎超音波（無水腎不能排除阻塞）。
+- 以 MAG3、CT 或 cystogram 定位。少量者可觀察，引流足夠仍大量漏尿則探查。
+- Distal ureteral necrosis：短段者 reimplantation；長段者可用 native ureter、psoas hitch 或 bladder flap。
+
+### Hydronephrosis 與 obstruction
+
+- 需處置的 ureteral obstruction 最高約 **8%**，半數以上在移植後 **100 天內**。
+- 移植腎阻塞時**可能沒有水腎**，較常以 creatinine 上升表現。
+- 先分辨 **bladder dysfunction**：放導尿管 1–2 週，creatinine 下降即支持；未下降再加 ureteral stent。
+
+### Reflux 與 UTI
+
+- 移植輸尿管的 reflux **不常規手術**。
+- Endoscopic treatment 緩解率 50%–80%；發生 febrile UTI 者宜做確定性手術，並放 stent。
+
+### 結石
+
+- 移植腎結石最高 5%，多數研究 <1%；膀胱結石較常見，部分與殘留縫線有關。
+
+> Rejection、血管併發症與免疫抑制藥物見 Chapter 47。

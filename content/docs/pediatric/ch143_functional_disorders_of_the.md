@@ -251,3 +251,39 @@ description: "兒童下泌尿道功能障礙（LUTD）的診斷與治療，包�
 | **VUR與LUTD的關聯** | 持續性LUTD是VUR手術失敗的危險因子；應先治療LUTD |
 | **早期介入** | 可降低腎疤痕形成、減少UTI復發、改善生活品質 |
 | **多專科團隊** | LUTD的複雜性需要泌尿科、胃腸科、精神科共同照護 |
+
+---
+
+## Enuresis
+
+### 定義與自然史
+
+- **Monosymptomatic enuresis（MSE）**：只有夜間尿床。**Nonmonosymptomatic（NMSE）**：合併任何日間 LUTS，包括頻尿、憋尿動作或日間漏尿。
+- 5 歲約 15%；每年約 15% 自然緩解；15 歲仍有 1%–2%。
+- 三個機轉：nocturnal polyuria、夜間膀胱容量不足或 detrusor overactivity、無法醒來。
+
+### 評估
+
+- 病史、身體檢查、bladder diary、urinalysis。
+- **MSE 不需影像或 urodynamics**；NMSE 依 LUTD 流程評估。
+
+### 治療原則
+
+- **NMSE：先處理 bowel-bladder dysfunction。**
+- MSE：行為治療，加上 alarm 或 desmopressin。一種失敗換另一種，兩者皆失敗才考慮合併或後線。
+
+| 治療 | 適合 | 重點 |
+|---|---|---|
+| **Enuresis alarm** | 家庭動機高 | **長期效果最好**：約 2/3 治療中變乾，近半停用後維持。持續至連續 14 晚乾燥；6 週無進步則改變策略。約 30% 中途停用 |
+| **Desmopressin** | Nocturnal polyuria、膀胱容量正常、尿床次數少 | 見效快，停藥易復發 |
+| **Anticholinergic 併用** | 膀胱容量低 | 與 desmopressin 或 alarm 合併 |
+| **Imipramine** | 第三線 | 有 suicidality black box warning；停藥後幾乎無效 |
+
+### Desmopressin 安全用法（口服錠）
+
+- 起始 **0.2 mg**，睡前 1 小時；每次加 0.2 mg，最高 **0.6 mg**。
+- 服藥時水分最多一杯（8 oz），之後到早晨**不再喝水**。
+- 發燒、嘔吐、腹瀉或大量運動喝水時**暫停**，以免 hyponatremic seizure。
+- **不使用鼻噴劑**：低血鈉風險較高，FDA 已移除此適應症。
+
+> 口服錠與 oral lyophilisate（MELT）劑量不可直接互換。

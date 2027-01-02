@@ -101,3 +101,58 @@ description: "性發育障礙之病因學、臨床評估與內科治療管理"
 
 > **臨床重點**
 > - 陰道近端 2/3 由穆勒氏管衍生；遠端 1/3 由泌尿生殖竇衍生（此仍有爭議）。
+
+---
+
+## Ambiguous genitalia 的評估
+
+### 身體檢查
+
+- **可觸及性腺**幾乎排除單純 virilized 46,XX，因為卵巢不會下降；高度提示 testis（少數為 ovotestis）。
+- **雙側性腺摸不到**，或 **hypospadias 合併單側摸不到的睪丸**，在證實前都應視為 DSD。
+- 測量 stretched penile length（美國足月男嬰平均約 3.5 cm）。
+
+| Hypospadias + cryptorchidism | DSD 機率 |
+|---|---|
+| 單側，可觸及 | 15% |
+| 單側，不可觸及 | 50% |
+| 雙側，皆可觸及 | 16% |
+| 雙側，其中一側不可觸及 | 47% |
+| 尿道口位於 posterior | 65% |
+
+### 檢查
+
+1. **Karyotype**：新生兒期立即送檢。
+2. **Pelvic ultrasound**：看子宮、性腺與 adrenal。
+3. **17-hydroxyprogesterone**：升高提示 CAH。
+
+### 診斷流程
+
+| 性腺 | Müllerian structure | 17-OHP／karyotype | 主要考量 |
+|---|---|---|---|
+| 可觸及 | 無 | XY | Undermasculinized male |
+| 可觸及 | 有 | 正常 | Mixed 或 partial gonadal dysgenesis、ovotesticular DSD |
+| 不可觸及 | 有 | 升高，XX | **CAH** |
+| 不可觸及 | 有 | 正常 | Nonadrenal masculinized female、gonadal dysgenesis、ovotesticular DSD |
+
+---
+
+## CAH 的治療
+
+- 21-hydroxylase deficiency 的 classic form：75% salt wasting、25% simple virilizing。
+- **Hydrocortisone** 補充不足並抑制 ACTH；以早晨 17-OHP 追蹤。
+- Salt-losing form 另需 mineralocorticoid 與增加鹽分攝取。
+
+> **臨床重點**：疑似 CAH 的新生兒要追蹤電解質，salt-wasting crisis 可致命。
+
+---
+
+## 性腺腫瘤風險
+
+| 風險 | 疾病 |
+|---|---|
+| **High** | Gonadal dysgenesis（Y+、腹腔內）15%–35%；PAIS 非陰囊 50%；Frasier 60%；Denys-Drash（Y+）40% |
+| **Intermediate** | Turner（Y+）12%；17β-HSD deficiency 28% |
+| **Low** | CAIS 2%；ovotesticular DSD 3%；Turner（Y−）1% |
+
+性別養育決定須考量診斷、生育潛力、androgen 反應與解剖，由多專科團隊與家屬共同討論；這是仍有爭議的領域，本筆記不列固定建議。

@@ -210,3 +210,38 @@ Arnold-Chiari II型畸形與**水腦症（hydrocephalus）**及發育性腦部�
 > **臨床重點**
 > - 多專科聯合門診可顯著提升照護品質及家庭生活品質
 > - 父母的充分教育及參與是長期成功的關鍵
+
+---
+
+## 神經性膀胱的處置
+
+### 目標
+
+1. **保護腎功能**（首要）：盡量維持膀胱壓力 **<30 cm H₂O**，積極處理 VUR、避免 UTI。
+2. 尿與便的控制、性功能與生育。
+
+### 內科治療：CIC + antimuscarinic
+
+| 藥物 | 原書兒童劑量 |
+|---|---|
+| **Oxybutynin 口服** | 0.2 mg/kg/dose，最多每日 3 次 |
+| **Oxybutynin 貼片** | 3.9 mg/day；約 20% 因皮膚刺激停用 |
+| **Oxybutynin 膀胱內** | 全身副作用較少，但 9% 因副作用、22% 因不便等原因停用 |
+
+常見副作用：口乾、便秘、視力模糊、臉潮紅、頭暈。
+
+### VUR
+
+- Low-grade 且排空良好：預防性抗生素。
+- High-grade 或排空不良：加 CIC；compliance 差者加 antimuscarinic。
+- 有 reflux 者應**避免 Credé maneuver**，尤其 external sphincter 仍有反應者（會反射性升高尿道阻力與膀胱壓力）。
+
+### 進一步治療
+
+| 選項 | 重點 |
+|---|---|
+| **Intradetrusor botulinum toxin** | 保守治療失敗時使用，可改善 continence 與 urodynamics，部分可避免重建 |
+| **Enterocystoplasty** | 能有效保護上泌尿道，但併發症多（見 Chapter 145） |
+| **單獨 bladder neck 手術（AUS、sling）** | 出口阻力增加後可能顯現膀胱高壓、compliance 變差（見 Chapter 145），須追蹤 urodynamics 與上泌尿道 |
+
+> **臨床重點**：腎功能追蹤用 **cystatin C** 優於 creatinine，因這群兒童肌肉量少。生長期後新出現症狀要懷疑 **spinal cord tethering**。

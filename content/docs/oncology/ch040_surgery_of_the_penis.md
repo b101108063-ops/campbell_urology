@@ -140,3 +140,59 @@ description: "陰莖與尿道手術之組織移植技術、解剖構造與重建
 > - 淺層外陰部動脈之分枝於陰莖軸背外側及腹外側行走，並有跨中線之側枝循環
 > - 皮膚血液供應豐富，於Dartos筋膜游離後仍可存活
 > - 理解尿道六段分法對尿道創傷及重建之規劃至關重要
+
+---
+
+## 可用於尿道重建的 graft
+
+- **Oral mucosal graft**：具 panlaminar plexus，血管特性良好，可適度修薄。
+- Full-thickness skin graft、bladder epithelial graft、rectal mucosal graft 也曾成功使用；bladder epithelium 在遠端尿道易乾燥與增生。
+- Split-thickness skin graft 適合**覆蓋陰莖**，不是尿道重建首選。
+
+---
+
+## Anterior urethral stricture
+
+- **定義**：只指**前尿道**，為上皮與 corpus spongiosum 的疤痕（spongiofibrosis）。後尿道為 pelvic fracture urethral injury；bladder neck 為 contracture 或 stenosis。
+- **病因**：外傷最多（常為未察覺的 straddle injury）、醫源性、**lichen sclerosus**。
+- **表現**：阻塞性排尿症狀、反覆 UTI、prostatitis、epididymitis。
+- **評估**：長度、位置、深度與 spongiofibrosis 密度；用 **RUG + VCUG**、endoscopy、必要時超音波。
+
+### 治療選擇
+
+| 方法 | 適合 | 重點 |
+|---|---|---|
+| **Dilation** | 暫時緩解 | 很少治癒 |
+| **Internal urethrotomy** | **Bulbous、<1.5 cm、無緻密 spongiofibrosis** | 符合條件者中長期成功率 74%；整體約 20%–35% |
+| **Excision + primary anastomosis** | 較短的 bulbous stricture | **Gold standard** |
+| **Graft 或 flap onlay** | 較長或 penile urethra | 兩者成功率相當 |
+
+> **臨床重點**：第二次 urethrotomy 幾乎不提高成功率，**反覆 dilation／urethrotomy 會降低日後重建成功率**，應及早轉介重建。
+
+---
+
+## Pelvic fracture urethral injury
+
+- 約見於 10% 骨盆骨折，典型位置為 **bulbous 與 membranous urethra 交界**。
+- 急性期置放 aligning catheter 有爭議，但多認為不妨礙且可能簡化後續處理；導管只作導引，**不可牽引**。
+- 重建前以 contrast study + endoscopy 確認兩端與 bladder neck；標準為 perineal anastomotic urethroplasty。
+
+### Radical prostatectomy 後的 vesicourethral distraction
+
+選項包括長期 suprapubic tube、diversion 或經腹會陰重建。**曾放療者**須用健康組織 interposition，許多病人以 diversion 較安全。
+
+---
+
+## Penile amputation
+
+- 首選 **microvascular replantation**，無法施行時應轉院。
+- 斷肢清潔後以生理食鹽水濕紗布包裹，放入密封袋，再置於冰泥中；18–24 小時內仍可再植。
+- 自傷者不因精神疾病而排除再植。
+
+---
+
+## Penile curvature
+
+- **Congenital curvature**：多以 plication 或 excision + plication 矯正；**不建議 graft**，可能造成 veno-occlusive dysfunction。
+- **Chordee without hypospadias**：常合併腹側構造發育不良。
+- Peyronie disease 見 Chapter 31。

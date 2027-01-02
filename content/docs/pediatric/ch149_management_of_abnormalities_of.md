@@ -120,3 +120,31 @@ weight: 149
 
 > **臨床重點**
 > - 女童的**輸尿管囊腫**需排除是否與**雙套集合系統**及**上半腎功能**異常相關；術前建議以**DMSA腎掃描**評估上下腎極各自的功能。
+
+---
+
+## MRKH syndrome 的評估與治療
+
+- 46,XX、卵巢功能與第二性徵正常，最常以 **primary amenorrhea** 表現。
+- 約三分之一有上泌尿道異常，**幾乎都在 atypical form（type B）**，以單側 renal agenesis 或 ectopia 為主。
+- **MRI** 為 müllerian 解剖的 gold standard；同時以超音波篩檢腎臟。
+
+### 治療
+
+| 方法 | 重點 |
+|---|---|
+| **Progressive perineal dilation**（Frank、Ingram） | **第一線**；69 人系列成功率 88%，已有 vaginal dimple 者效果最好 |
+| **Vecchietti** | 以縫線逐步牽引，可腹腔鏡輔助 |
+| **McIndoe（split-thickness skin graft）** | 術後 vaginal stenosis 多於腸道重建 |
+| **Bowel neovagina** | 使用 ileum 的 stenosis 多於大腸 |
+
+> **臨床重點**：Cervical agenesis 者應避免把陰道重建直接接到子宮，有致命性上行感染風險。
+
+---
+
+## Lateral fusion 異常
+
+- 多數無症狀，不需手術。
+- **Uterus didelphys**：兩個子宮腔與子宮頸，最高 75% 合併 septate vagina；多數生育結果尚可。性交、陰道生產困難或需用兩個衛生棉條時，才切除 vaginal septum。
+- **Bicornuate uterus**：原書表示，除反覆流產外很少需要切開 uterine septum。
+- **合併單側阻塞**：側壁藍色膨出的腫塊，**常合併同側腎臟異常**，以超音波與 MRI 評估。

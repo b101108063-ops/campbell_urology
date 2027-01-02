@@ -15,7 +15,7 @@ description: "Male Infertility — 男性不孕症之評估流程、精液分析
 
 ### 自然受孕的機率本質
 
-正常夫婦每個月的自然受孕率約為 **20%–25%**。六個週期後約 **80%** 可成功受孕，仍有約 **20%** 的夫婦在六個週期後可能成功自然受孕，建議**六個月未成功即可啟動評估**，同時向病人說明生殖的機率本質。
+正常夫婦每個月的自然受孕率約為 **20%–25%**。六個月未受孕的夫婦仍可能自然受孕，但原書認為**六個月未成功即可啟動評估**，同時向病人說明生殖的機率本質。
 
 > **臨床重點**
 > - **禁慾時間並非越長越好**：精液參數於**禁慾1-2天後達高峰**，而後下降；建議精液分析受檢前等待1-2天
@@ -31,7 +31,7 @@ description: "Male Infertility — 男性不孕症之評估流程、精液分析
 | 字母 | 類別 | 涵蓋內容 |
 |---|---|---|
 | **T** | **Toxins（毒素）** | 藥物、化學物質、輻射 |
-| **I** | **Infectious Disease（感染性疾病）** | STIs、流行性腮腺炎、COVID-19 |
+| **I** | **Infectious Disease（感染性疾病）** | STIs、流行性腮腺炎等 |
 | **C** | **Childhood History（童年史）** | 隱睪症、睪丸創傷、陰囊手術 |
 | **S** | **Sexual History（性生活）** | 頻率、時機、勃起/射精功能 |
 
@@ -69,7 +69,7 @@ description: "Male Infertility — 男性不孕症之評估流程、精液分析
 
 > **臨床重點**
 > - **5α-還原酶抑制劑（Finasteride、Dutasteride）**對精子生成之抑制作用**證據有限**，如有影響，停藥後可能改善
-> - **鈣離子通道阻斷劑**：體外實驗顯示抑制曼nose-配體接受器表現，理論上影響精子與透明帶結合，但臨床 IVF 資料未能證實
+> - **鈣離子通道阻斷劑**：體外實驗顯示抑制mannose-ligand receptor表現，理論上影響精子與透明帶結合，但臨床 IVF 資料未能證實
 > - **ACE抑制劑**：有限對照試驗顯示每日2.5 mg Lisinopril 可**提升精子數、活動力與形態**，可能與精漿激肽系統有關
 
 ---
@@ -103,13 +103,90 @@ description: "Male Infertility — 男性不孕症之評估流程、精液分析
 > **臨床重點**
 > - **隱睪症**：睪丸溫度升至腹腔溫度時，精子生成**顯著受損**，是研究熱效應的重要疾病模型
 > - 衣物、運動強度、坐姿（雙腿是否交叉）皆會改變陰囊溫度，但對精子生成的臨床影響尚待證實
-> - **睪丸切片位置應選擇中央區域**（血管密度最低）以減少血管損傷風險
+> - 睪丸切片位置見 Chapter 21：應在上極的內側或外側表面
 
 ---
 
 ## 男性不孕症常見病因分布
 
-根據男性不孕症門診之最終診斷分布（TABLE 24-1），常見診斷涵蓋：**精索靜脈曲張（Varicocele）**、**無精子症（Azoospermia）**、**寡精子症（Oligospermia）**、**性腺功能減退（Hypogonadism）**、**阻塞性無精子症（Obstructive azoospermia）**、**逆行射精（Retrograde ejaculation）**、**勃起功能障礙（Erectile dysfunction）** 及不明原因不孕等類別。
+4710 人的門診最終診斷（TABLE 24-1）：
+
+| 診斷 | 比例 |
+|---|---|
+| Idiopathic | 32.6% |
+| **Varicocele** | 26.6% |
+| Obstruction | 15.3% |
+| 正常，為女性因素 | 10.7% |
+| Cryptorchidism | 2.7% |
+| Immunologic | 2.6% |
+| Ejaculatory failure | 2.0% |
+| 其他（內分泌、藥物、遺傳等） | 各 <2% |
+
+---
+
+## 身體檢查
+
+- **Testis size** 直接反映 spermatogenic mass。
+- **Vas deferens 是否可觸及**：雙側缺如（CBAVD）與 CFTR mutation 相關；單側缺如提示 wolffian duct 異常。兩者都可能合併 **renal agenesis**。
+- 檢查 varicocele 與副睪是否飽滿（提示阻塞）。
+
+---
+
+## 精液分析
+
+WHO 第 5 版參考下限（5th percentile）：
+
+| 參數 | 下限 |
+|---|---|
+| Volume | 1.5 mL |
+| Concentration | 15 million/mL |
+| Total number | 39 million/ejaculate |
+| Total motility | 40% |
+| Progressive motility | 32% |
+| Normal forms | 4% |
+| Vitality | 58% |
+
+> 除 azoospermia 外，沒有任何單一閾值可絕對區分能否生育。應至少做兩次，間隔 2–3 週。
+>
+> **外部補充**：WHO 第 6 版（2021）數值略有調整，請對照檢驗室採用的版本。
+
+**Volume <1.0 mL** 要想到：ejaculatory duct obstruction、retrograde ejaculation、CBAVD、採集不完全。
+
+---
+
+## Azoospermia 的鑑別
+
+| | Obstructive | Nonobstructive |
+|---|---|---|
+| **FSH** | ≤7.6 IU/L | >7.6 IU/L |
+| **Testis long axis** | >4.6 cm | ≤4.6 cm |
+| 準確性 | 96% 符合 | 89% 符合 |
+
+FSH 與睪丸長徑多可取代診斷性切片。
+
+### 遺傳檢查
+
+| 情況 | 檢查 |
+|---|---|
+| Nonobstructive azoospermia 或嚴重 oligospermia | **Karyotype**（Klinefelter 47,XXY 最常見）、**Y microdeletion** |
+| CBAVD | 本人與**伴侶**的 **CFTR** |
+
+- **AZFa、AZFb microdeletion**：手術取到精子的機會極低，**取精前應先檢驗**。
+- **AZFc**：仍可能找到精子。
+
+---
+
+## 治療重點
+
+| 病因 | 治療 |
+|---|---|
+| **Kallmann／嚴重 hypogonadotropic hypogonadism** | Gonadotropin，療程常需 ≥6 個月 |
+| **較輕微的內分泌異常** | Clomiphene 25 mg daily 或 50 mg 隔日起，依 testosterone 調整，最高 100 mg daily（off-label）；或 aromatase inhibitor |
+| **外源性 testosterone** | **停用** |
+| **Varicocele、obstruction** | 手術（見 Chapter 25） |
+| **Globozoospermia** | IVF + ICSI |
+
+**IUI** 每週期分娩率約 5%；加 clomiphene 8%，加 hMG 15%–18%。女性伴侶年齡高者應及早共同評估 ART。
 
 ---
 

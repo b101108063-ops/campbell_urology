@@ -56,7 +56,7 @@ Nd:YAG雷射光凝療法曾成功執行，但非標準治療選項（Franco de C
 積極局部切除後，無因陰囊腫瘤汙染而導致局部復發之報告（Johnson and Babaian, 1980; Boileau and Steers, 1984; Leibovitch et al, 1995）。
 
 > **臨床重點**
-> - 即使切片標本中發現腫瘤，積極局部切除聯合與否則化療均不增加局部或遠處復發率
+> - 即使切片標本中發現腫瘤，只要積極局部切除（不論是否合併化療），局部與遠處復發率並未增加
 > - 游離切片確認陰性邊緣為標準
 
 ### 全陰囊切除術（Total Scrotectomy）
@@ -199,3 +199,60 @@ Nd:YAG雷射光凝療法曾成功執行，但非標準治療選項（Franco de C
 | **於輸精管遠端（接近副睪）執行** | 逆轉手術更困難，併發更高之術後疼痛 |
 
 專家共識：於輸精管中段執行輸精管切除術，逆轉手術困難度最低。
+
+---
+
+## Vasectomy 術後追蹤
+
+- **結紮後不會立即避孕**，確認前須繼續使用其他避孕方法。
+- 術後 **8–16 週**做第一次 semen analysis；>80% 在 3 個月、20 次射精後達 azoospermia。
+- **Azoospermia 或 rare nonmotile sperm（≤100,000/mL）** 即可停止避孕。
+- 仍有 motile sperm，或 nonmotile sperm >100,000/mL，須重複檢查。
+- 併發症約 1%–2%。Vasectomy 與 prostate cancer 或心血管疾病**無關聯**。
+
+### Postvasectomy pain syndrome
+
+1. 保守治療至少 3 個月：陰囊支托、冷熱敷、NSAID；沒有感染證據不給抗生素。
+2. Spermatic cord block、疼痛科。
+3. 手術：epididymectomy、vasectomy reversal（69% 無痛）、cord denervation（76% 完全緩解）。
+
+---
+
+## Hydrocele
+
+- 先做陰囊超音波；**懷疑惡性時採 inguinal approach**。
+- Excision 復發少但 hematoma 較多；plication 相反。Hematoma 是最常見併發症。
+- **Sclerotherapy** 成功率較低，可影響生育，**想生育者避免**。
+
+---
+
+## Spermatocele 與 epididymis 手術
+
+- 30% 男性超音波可見，多無症狀，很少需手術。
+- Spermatocelectomy 有 17% 造成副睪損傷；**可能影響生育，雙側手術可致不孕**。
+
+---
+
+## Chronic orchialgia
+
+- 定義：≥3 個月、原因不明；**一定要做陰囊超音波**排除腫瘤。
+- 沒有感染證據**不給抗生素**。
+- 有可觸及 varicocele 者，varicocelectomy 約 50% 緩解。
+- **Cord block 有效者**可做 microsurgical denervation：完全緩解 71%、部分 17%。
+
+---
+
+## Nonpalpable intratesticular lesion
+
+- 良性多於惡性；約 20% 為惡性。
+- 有 GCT 病史、cryptorchidism、萎縮或不孕者風險較高。
+- 手術採 inguinal approach、術中超音波定位與 frozen section，盡可能 testis-sparing excision。
+
+---
+
+## Seminal vesicle
+
+- 分泌物占精液 50%–80%；正常時 DRE 摸不到。
+- **單側 agenesis** 可合併同側腎臟異常與 vas 缺如。
+- 可觸及異常：**TRUS + MRI**，懷疑惡性時切片。原發腫瘤極罕見。
+- 術式依病灶與醫師經驗選擇，robotic-assisted 漸多。

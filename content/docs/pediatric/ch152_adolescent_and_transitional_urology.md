@@ -171,3 +171,32 @@ description: "Chapter 152 青少年泌尿科之過渡歷程、長期共病管理
 > 2. 過渡障礙包括：**對變化的恐懼、青少年服務不足、經費匱乏、地理偏遠**
 > 3. **性與生育功能的討論**是過渡期最重要的課題之一
 > 4. **腎功能監控**（GFR、蛋白尿）與**血壓追蹤**應至少每年進行，嚴密監測 ESRF 風險
+
+---
+
+## 性功能、生育與懷孕
+
+- 轉銜後應及早主動討論；絕大多數病人仍可有某種形式的性生活。
+- **Exstrophy** 男性 75%–100% 可性交。Exstrophy、PUV、hypospadias、L1 以下 spina bifida 與單側 undescended testis 男性多具生育力，部分需輔助生殖。
+- **CAH** 女性即使生殖器正常，生育力仍可能下降。
+
+### 懷孕照護
+
+| 情況 | 重點 |
+|---|---|
+| **Spina bifida** | 女性病人與男性病人的伴侶，受孕前至少 3 個月補充 folic acid **5 mg/day** |
+| **Intestinal reservoir** | 尿液 hCG 驗孕**偽陽性率高**（約 56%），應改驗血清；約 10% 發生輸尿管阻塞 |
+| **Reservoir 病人的生產** | 風險在緊急 C-section 傷及 reservoir 或血管蒂；原書認為 **elective C-section 最安全** |
+| **Exstrophy** | 高風險：一系列 19 名女性 57 次懷孕，流產率 35% |
+
+Spina bifida 的 C-section 只應依產科適應症決定。所有病人均應由 urologist 與 obstetrician 共同照護。
+
+> **外部補充**：「驗血清」為一般臨床建議；原書強調的是告知偽陽性。
+
+---
+
+## Continent reconstruction 的長期追蹤
+
+- 以 CIC 排空者，>90% 可維持乾燥。
+- Artificial urinary sphincter 需更換或移除的比例高，尤其尿道曾重建者。
+- 所有重建都有長期問題，影像與生化檢查**至少每年一次**。

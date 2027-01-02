@@ -1,5 +1,5 @@
 ---
-title: "Chapter 146 Management of Abnormalities of the External Genitalia in Boys 3368.e1"
+title: "Chapter 146 Management of Abnormalities of the External Genitalia in Boys"
 section: "Pediatric Urology"
 description: "Chapter 146 男孩外生殖器異常的處理 (Management of Abnormalities of the External Genitalia in Boys)"
 weight: 146
@@ -104,3 +104,29 @@ weight: 146
 BXO可影響龜頭、尿道口與**尿道**（前尿道為主）。5歲以下少見，多於**青春期**出現。表現包括包皮無法後推、局部感染刺激、排尿疼痛，嚴重者可致**急性尿瀦留**。
 
 BXO的病因不明，目前無確認之病毒或細菌致病原。治療以**局部類固醇**為主，嚴重疤痕導致尿道狹窄者需進行**尿道重建**。
+
+---
+
+## Micropenis
+
+- **定義**：外形正常，但 stretched penile length 低於同齡平均 **≥2.5 SD**；足月新生兒至少應有 1.9 cm。
+- 測量時須把 suprapubic fat pad 完全壓下，並與 **buried** 或 **webbed penis** 區分（後兩者陰莖體正常）。
+
+| 病因 | 例子 |
+|---|---|
+| **Hypogonadotropic hypogonadism**（最常見） | Kallmann、Prader-Willi syndrome |
+| **Hypergonadotropic hypogonadism** | Gonadal dysgenesis、rudimentary testes |
+| **Idiopathic** | 軸線功能正常 |
+
+- **評估**：karyotype、hCG 刺激前後 testosterone、LH/FSH、glucose、電解質、cortisol、甲狀腺功能、腦部 MRI；會診兒童內分泌科。
+- **治療**：原書為短期 testosterone enanthate IM，共 3 個月，以測試 end-organ response。劑量依兒童內分泌科。
+
+> **臨床重點**：新生兒 micropenis 合併**低血糖**時，要懷疑 congenital hypopituitarism。
+
+---
+
+## Penile torsion
+
+- 陰莖體旋轉，多為**逆時針**（偏病人左側），多數 <60 度，常在包皮環切時才發現。
+- 可能合併 hypospadias、chordee 或 dorsal hood deformity。
+- 若考慮矯正，**先不要做新生兒包皮環切**，留待 detorsion 時一併處理。

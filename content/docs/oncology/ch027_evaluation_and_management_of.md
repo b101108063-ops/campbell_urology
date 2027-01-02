@@ -138,19 +138,31 @@ description: "Erectile Dysfunction — 流行病學、風險因子、診斷評�
 
 | 藥物 | 起始作用時間 | 特色 |
 |------|-------------|------|
-| **Sildenafil（威而鋼）** | 30-60 分鐘 | 短效，飲食影響吸收 |
-| **Tadalafil（犀利士）** | 30 分鐘 | 長效（可達 36 小時），不受飲食影響 |
-| **Vardenafil（樂軒那）** | 30 分鐘 | 效果強，起效快 |
-| **Avanafil（速效型）** | 15 分鐘 | 最新製劑，最快起效 |
+| **Sildenafil（威而鋼）** | 15–60 分鐘 | 半衰期 3–5 小時；高脂飲食降低吸收；25、50、100 mg |
+| **Tadalafil（犀利士）** | 15–120 分鐘 | 半衰期 17.5 小時；不受飲食影響；5、10、20 mg；較常背痛、肌痛 |
+| **Vardenafil（樂威壯）** | 15–60 分鐘 | 半衰期 4–5 小時；高脂飲食降低吸收；5、10、20 mg；**QT 延長或用 class 1A／3 antiarrhythmic 者避免** |
+| **Avanafil** | 15–60 分鐘 | Tmax 最短（0.3–0.5 小時）；50、100、200 mg |
 
 > **臨床重點**
 > - PDE5 抑制劑需有**性刺激**才能觸發勃起機制。
-> - 禁忌症：同時使用**硝酸化合物（nitrates）**（如心絞痛藥物）會導致危及生命的低血壓。
+> - **絕對禁忌：任何形式的 nitrate**（含 amyl nitrite「poppers」）。
+> - 服藥後發生心絞痛：停止活動並就醫、告知已服藥。**Sildenafil、vardenafil 後 24 小時內，tadalafil 後 48 小時內不可給 nitroglycerin**。
+> - 與 α-blocker 併用須謹慎，可能低血壓。
 > - 對**糖尿病患者**及**攝護腺手術後** ED 的效果較一般族群為低。
 
 ### 第二線：海綿體內注射（ICI）
 
-**前列腺素 E1（PGE1）** 或 combination therapy（常用三聯：PGE1 + Papaverine + Phentolamine）。
+| 藥物 | 有效率 |
+|---|---|
+| **Alprostadil（PGE1）** 單用 | 約 70% |
+| **Bimix**（兩藥合併） | 約 90% |
+| **Trimix**（alprostadil + papaverine + phentolamine） | 約 90% |
+
+- 由小劑量開始，**nonvasculogenic ED 尤須謹慎**；首次在診間施打與衛教。
+- Alprostadil 副作用：疼痛 11%、prolonged erection／priapism 1%–5%、fibrosis 2%。
+- **勃起持續 >4 小時須立即就醫**（見 Chapter 28）。
+
+其他非手術選擇：**intraurethral alprostadil** 與 **vacuum erection device**，適合口服藥無效或不願注射者。
 
 ### 第三線：陰莖假體植入（Penile Prosthesis）
 
@@ -169,6 +181,24 @@ description: "Erectile Dysfunction — 流行病學、風險因子、診斷評�
 | 疾病再評估 | 重新檢視影響 ED 的醫療或心理因素 |
 | 藥物不良反應 | 監測藥物交互作用 |
 | 健康教育 | 給予患者與伴侶持續的性健康指導 |
+
+---
+
+## Psychogenic 與 organic ED
+
+| 特徵 | Psychogenic | Organic |
+|---|---|---|
+| 發生 | 突然 | 漸進 |
+| 情境 | 情境性 | 所有情境 |
+| 晨間勃起 | 有 | 差或無 |
+
+### 特殊檢查
+
+- ICI test、**ICI + color duplex ultrasound** 為 grade B 建議；arteriography 為 grade C。
+- 用於年輕外傷、考慮血管重建、複雜或非典型病人。
+- **Arterial revascularization** 只限嚴格篩選的病人。
+
+> **臨床重點**：所有 ED 病人都應評估**心血管風險**，開始治療前確認能承受性活動。
 
 ---
 

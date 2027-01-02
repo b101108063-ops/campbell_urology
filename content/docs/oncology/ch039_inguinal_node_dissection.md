@@ -5,7 +5,7 @@ section: "Oncology"
 description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection — 陰莖癌腹股溝淋巴結廓清術之讀書筆記"
 ---
 
-# Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection
+# Chapter 39 腹股溝淋巴結廓清術
 
 ## 📖 導讀
 
@@ -20,7 +20,7 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 | 統計 | 數值 | 說明 |
 |------|------|------|
 | 臨床上無明顯淋巴結腫大的患者中存在隱匿性轉移 | **~20%** | 這意味著80%的患者接受常規雙側IFLND屬於過度治療 |
-| 前哨淋巴結陽性的發現率（有DSNB中心） | **14.6%** | 74/500 個腹股溝窩，59/264 患者 |
+| 前哨淋巴結陽性的發現率（有DSNB中心） | **14.6%** | 73/500 個腹股溝窩；59/264 名病人（22.3%） |
 
 > **臨床重點**：對所有陰莖癌患者常規執行**腹股溝淋巴結廓清術（IFLND）** 會使80%無轉移的患者承受不必要的併發症。前哨淋巴結評估是解決此臨床困境的關鍵。
 
@@ -45,7 +45,7 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 | 項目 | 說明 |
 |------|------|
 | **提出者** | Cabanas，經大量淋巴造影與解剖學研究 |
-| **切口位置** | 平行腹股溝皺褶，距恥骨結節兩指寬外側、下方5 cm |
+| **切口位置** | 5 cm 切口，平行腹股溝皺褶，中心在恥骨結節外側與下方各兩指寬處 |
 | **操作方法** | 手指由上瓣插入，向恥骨結節方向探查，即可觸及前哨淋巴結並切除 |
 | **前哨淋巴結（俗稱 Cabanas node）** | 陽性的預測價值：淋巴結陽性患者中100%存在此結；此結陰性者，其他腹股溝淋巴結無轉移 |
 | **重要發現** | 4%淋巴結臨床無可疑的患者中，此結為陽性 |
@@ -129,9 +129,10 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 
 | 超音波特徵 | 臨床意義 |
 |-----------|----------|
-| 皮質厚度增加 | 早期轉移徵象 |
+| Eccentric cortical hypertrophy | 早期轉移徵象 |
 | 淋巴結門結構消失 | 提示惡性侵犯 |
-| 形狀變圓（原本橢圓） | 高度懷疑惡性 |
+| 形狀變圓（長短軸比 <2） | 高度懷疑惡性 |
+| 變大、比鄰近肌肉 hypoechoic、壞死 | 提示轉移 |
 | 血流模式改變 | 腫瘤新生血管 |
 
 ---
@@ -140,7 +141,7 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 
 | 選項 | 說明 |
 |------|------|
-| **同步 DSNB** | 與初始確診切片（僅活檢）同期執行 |
+| **同步 DSNB** | 與原發腫瘤的確定性切除同時進行（先前只做過切片） |
 | **分期 DSNB** | 原發腫瘤治療完成後（部分/全部陰莖切除術或保守性切除）再執行 |
 | **分期 DSNB 的可行性** | 技術99m-nanocolloid 可注射於切除創口/疤痕周圍而非腫瘤周圍 |
 
@@ -198,7 +199,7 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 |--------|------|
 | **總計** | 4.7%（28/592 個腹股溝窩） |
 | 主要併發症 | 感染、**血清囊腫（seroma）**、**淋巴囊腫（lymphocele）**、延遲性出血 |
-| **後續 SGH 報告** | 7.6%（20/264 患者）併發症；半數輕微 |
+| **後續 SGH 報告** | 7.6%（20/264 患者）併發症；半數為 lymphocele |
 
 > **臨床重點**：相較於完整 IFLND，DSNB 的併發症率大幅降低，是其臨床價值的重要支撐。
 
@@ -225,7 +226,50 @@ description: "Chapter 39 Intraoperative Ultrasound and Inguinal Node Dissection 
 |--------|------|
 | **臨床明顯淋巴結腫大** | 觸診或影像學懷疑轉移 |
 | **DSNB 陽性** | 前哨淋巴結發現轉移 |
-| **高風險原發腫瘤** | T1G2 以上且 DSNB 不可用或不願執行 |
+| **高風險原發腫瘤、腹股溝陰性** | 先做 DSNB、superficial 或 modified complete dissection；**frozen section 陽性才轉為 radical IFLND** |
 | **DSNB 偽陰性復發** | DSNB 陰性後出現區域復發 |
 
 > **臨床重點**：IFLND 是陰莖癌淋巴結轉移的金標準治療，但具有相當的手術併發症率（尤其是**淋巴水腫**與**傷口問題**），應選擇性執行。
+
+---
+
+## 腹股溝解剖重點
+
+- **Superficial nodes**（4–25 顆）位於 fascia lata 淺層，以 saphenofemoral junction 為中心分五區。
+- **Deep nodes** 主要在 femoral vein **內側**；最上方為 **Cloquet node**。
+- 引流順序：superficial → deep inguinal → **同側** pelvic node。**腹股溝陰性時不會出現 pelvic metastasis**。
+- 因恥骨前淋巴交通，**對側**腹股溝也可能轉移。
+
+---
+
+## 手術方式比較
+
+| 術式 | 範圍 | 角色 |
+|---|---|---|
+| **Superficial dissection** | Fascia lata 淺層全部淋巴結，不打開 fascia lata | 腹股溝陰性的 staging |
+| **Modified complete（Catalona）** | Superficial + deep；不含 femoral artery 外側與 fossa ovalis 尾側；**保留 saphenous vein** | Staging，偽陰性 0%–5.5% |
+| **Radical IFLND** | 整個 femoral triangle，並可與 pelvic dissection 相連 | 可切除的淋巴結轉移 |
+| **Endoscopic／robotic** | 淋巴結數目與開放手術相近 | 傷口併發症可能較少，仍需更多資料 |
+
+### Radical IFLND 要點
+
+1. 皮瓣在 Scarpa fascia 下方剝離；皮膚受侵者一併切除。
+2. 界限：上至 inguinal ligament 上方 4 cm，外側 sartorius，內側 adductor longus，下至 femoral triangle 頂點。
+3. 只剝離 femoral vessel **前側**，不完全骨骼化、不暴露 femoral artery 外側，以保護 femoral nerve 與 profunda femoris artery。
+4. 轉移負荷小者可考慮保留 saphenous vein。
+5. 以 **sartorius muscle** 覆蓋 femoral vessel。
+6. 大面積缺損用 scrotal flap、abdominal advancement flap 或 myocutaneous flap。
+
+### 術後照護
+
+- 臥床 2–3 天、pneumatic compression、彈性襪。
+- 引流管 5–7 天後、每日 <30–40 mL 時拔除。
+- 原書作者使用抑制劑量 cephalosporin 1–2 個月至癒合。
+
+### 併發症（當代系列）
+
+| 類別 | 發生率 |
+|---|---|
+| 早期輕微：lymphocele、傷口感染或壞死、lymphedema | 40%–56% |
+| 嚴重：失能性 lymphedema、flap necrosis、需處置的 lymphocele | 5%–21% |
+| DVT／PE | 4%–7% |

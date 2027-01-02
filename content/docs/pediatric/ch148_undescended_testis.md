@@ -144,3 +144,41 @@ description: "隱睪症（Undescended Testis）"
 - 但即使早期手術，部分患者仍可能面臨**生精功能受損**
 
 > **臨床重點**：隱睪症的治療目標不僅是將睪丸降至陰囊，更重要的是**保護睪丸的生育能力**。手術時機越晚，睪丸組織的不可逆損傷越嚴重。
+
+---
+
+## Nonpalpable testis
+
+### 腹腔鏡所見與下一步
+
+| 所見 | 處置 |
+|---|---|
+| **Blind-ending spermatic vessels + vas**，internal ring 關閉 | Vanishing testis，結束手術 |
+| 血管進入 internal ring | Inguinal exploration |
+| 看到腹腔內睪丸 | Primary orchidopexy，或 one-/two-stage Fowler-Stephens |
+| 無法明確找到睪丸或血管盲端 | **不可停止**，須進一步探查 |
+
+### 腹腔內睪丸的成功率
+
+| 術式 | 成功率 |
+|---|---|
+| **Primary orchidopexy**（血管長度足夠） | 多數系列 >90%；單一中心：laparoscopic 97%、open 89% |
+| **Fowler-Stephens** | 60%–97%；同一中心 one-stage 63%、two-stage 68% |
+
+分離時應保留 vas 與 spermatic artery 之間的血流，以便必要時改做 Fowler-Stephens。
+
+### Orchiectomy 的角色
+
+- 明顯異常或萎縮的睪丸、vas 長度不足。
+- 青春期後，尤其腹腔內或難以移動者。
+
+> **Hormonal therapy 目前不建議**，缺乏嚴謹的療效證據。
+
+---
+
+## 長期癌症風險
+
+- 有 cryptorchidism 病史者，testicular cancer 風險增加 **2–5 倍**。
+- 10–11 歲後才手術者，相對風險為較早手術者的 5.8 倍（一項 meta-analysis）；人口資料結果不一。
+- 持續未下降者以 seminoma 為主（74%）；已固定於陰囊者以 nonseminoma 為主（63%）。
+- 對側已下降睪丸的風險可能輕度增加（OR 約 1.5–1.7）。

@@ -84,13 +84,13 @@ description: "Chapter 52 尿路結石的代謝評估、24小時尿液收集、�
 
 ---
 
-## 快速鈣負荷試驗（Fast and Calcium Load Test）
+## 禁食與鈣負荷試驗（Fast and Calcium Load Test）
 
 此試驗過去用於區分**吸收性高鈣尿症（Absorptive Hypercalciuria）**與**腎性高鈣尿症（Renal Hypercalciuria）**，但臨床上兩者治療原則相同，因此**目前大多數臨床醫師已不再執行此試驗**。
 
 | 吸收性高鈣尿症 I 型 | 吸收性高鈣尿症 II 型 | 腎性高鈣尿症 |
 |---|---|---|
-| 空腹尿鈣正常，鈣負荷後尿鈣過量 | 空腹與負荷後尿鈣均偏高 | 空腹尿鈣升高（腎小管鈣漏出） |
+| 空腹正常；鈣負荷後與限鈣飲食下皆升高 | 空腹正常；鈣負荷後升高，**限鈣飲食下恢復正常** | 空腹即升高（腎小管鈣漏出），PTH 次發性上升 |
 
 > **臨床重點**
 > - 過去的檢查區分在臨床上意義有限，因為兩種高鈣尿症的治療方式相同
@@ -103,3 +103,54 @@ description: "Chapter 52 尿路結石的代謝評估、24小時尿液收集、�
 - NCCT 是**腰痛患者確診結石的首選影像檢查**，敏感度與特異性極高
 - 復發性結石患者的追蹤：因考慮**輻射暴露與成本**，NCCT 不建議頻繁使用
 - **數位斷層合成（Digital Tomosynthesis）** 是新興技術，輻射劑量顯著低於 NCCT，敏感度較 KUB 高，可作為追蹤工具
+
+---
+
+## 保守治療（所有結石病人）
+
+| 項目 | 建議 |
+|---|---|
+| **水分** | 足夠飲水，使尿量 **≥2 L/day** |
+| **飲食鈣** | **維持適量，不要限制**；限鈣反而增加復發 |
+| **鈣補充** | 隨餐服用，calcium citrate 較佳 |
+| **鈉** | 限制，可降低尿鈣 |
+| **動物性蛋白** | 減少；增加蔬果 |
+| **Oxalate** | 避免過量 |
+| **Vitamin C** | <2 g/day |
+| **飲料** | 檸檬、柳橙汁可能有益；含 phosphoric acid 汽水可能增加風險 |
+
+保守治療 3–4 個月後重新評估代謝指標。
+
+---
+
+## 選擇性藥物治療
+
+| 代謝異常 | 首選 | 注意事項 |
+|---|---|---|
+| **Absorptive hypercalciuria type I** | Thiazide + potassium citrate，限鈉、限 oxalate | Thiazide 長期效果可能減弱 |
+| **Absorptive hypercalciuria type II** | 飲食與飲水，多不需特定藥物 | — |
+| **Renal hypercalciuria** | Thiazide | 矯正腎臟漏鈣 |
+| **Primary hyperparathyroidism** | **Parathyroid surgery** | 無確立的藥物治療 |
+| **Hyperuricosuric calcium stone** | 減少 purine；allopurinol 或 potassium citrate | 有痛風者適合 allopurinol |
+| **Enteric hyperoxaluria** | 大量飲水、隨餐補鈣、potassium citrate | 避免 slow-release citrate |
+| **Hypocitraturia、distal RTA** | Potassium citrate | 注意腸胃不適 |
+| **Uric acid stone** | Potassium citrate 鹼化尿液 | 尿液過酸是主因 |
+| **Cystinuria** | 大量飲水、鹼化、限鈉；無效則 α-mercaptopropionylglycine（Thiola） | D-penicillamine 副作用多 |
+| **Struvite** | **手術完全清除**，再預防感染 | Acetohydroxamic acid 副作用限制使用 |
+
+### 原書劑量（Table 52-9，成人）
+
+| 藥物 | 劑量 |
+|---|---|
+| Hydrochlorothiazide | 25 mg PO bid |
+| Chlorthalidone | 25–50 mg PO daily |
+| Indapamide | 2.5 mg PO daily |
+| Potassium citrate | 20 mEq PO bid–tid |
+| Allopurinol | 300 mg PO daily |
+| α-Mercaptopropionylglycine | 100 mg PO bid，依反應調整 |
+| Acetohydroxamic acid | 250 mg PO bid–tid |
+
+> **臨床重點**
+> - Thiazide 可造成 hypokalemia，進而 **hypocitraturia**，故常併用 potassium citrate。
+> - Potassium citrate 使用前應確認腎功能與血鉀；allopurinol 需依腎功能調整（**外部補充**）。
+> - 選擇性藥物治療的 remission rate 可 >80%，個人結石形成率降低 >90%。
