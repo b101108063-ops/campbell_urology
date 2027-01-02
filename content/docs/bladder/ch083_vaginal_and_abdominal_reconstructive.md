@@ -95,7 +95,7 @@ description: "第八十三章 骨盆器官脫垂（Pelvic Organ Prolapse, POP）
 | 位置 | 子宮與陰道上段2–3 cm |
 | 起源 | 坐骨大孔、薦髂區域、側薦骨 |
 | 方向 | 垂直走向（最長纖維） |
-| 功能 | 懸吊上段陰道與，子宮 |
+| 功能 | 懸吊上段陰道與子宮 |
 
 ### Level II 支撐（中段/側向型）
 
@@ -111,7 +111,7 @@ description: "第八十三章 骨盆器官脫垂（Pelvic Organ Prolapse, POP）
 
 | 項目 | 內容 |
 |------|------|
-| 位置 | 陰道口至陰道上段2–3 cm（處女膜環 level） |
+| 位置 | 自處女膜環起向上約 2–3 cm 的遠端陰道 |
 | 特徵 | 無paracolpium介入，陰道直接與尿道融合 |
 | 側向 | 融入LAM內側緣 |
 | 腹側 | 融入會陰膜 |
@@ -246,4 +246,41 @@ description: "第八十三章 骨盆器官脫垂（Pelvic Organ Prolapse, POP）
 
 > **臨床重點**
 > - 建議術前直接詢問患者：「您期望術後有什麼改變？」
-> - 患者常將術後常見暫時性現象（如疼痛、導尿管攜帶、便祕、急性尿失禁）視為手術併發症，術前應充分說明
+> - 患者常將術後常見暫時性現象（如疼痛、導尿管攜帶、便祕、暫時性尿失禁）視為手術併發症，術前應充分說明
+
+---
+
+## 各腔室手術
+
+### Anterior
+
+- **Anterior colporrhaphy**：中線摺縫，適合孤立的 central defect。RCT 的嚴格解剖標準下，單純摺縫成功率僅約 30–57%，遠低於早期回溯系列。
+- 合併 apical 或 lateral 缺損時，只做 anterior repair 容易復發；**同時恢復 apical support 是減少復發的關鍵**。
+- De novo DO 約 5–7%；避免過度摺縫造成尿道阻塞或輸尿管扭折，結束前以 cystoscopy 確認輸尿管噴尿。
+
+### Apical
+
+| 術式 | 重點 | 主要風險 |
+|---|---|---|
+| **Uterosacral ligament suspension** | 縫在韌帶**中段（intermediate portion）**，兼顧強度與安全距離 | 輸尿管扭折；縫太靠薦骨可傷 S1–S4，引起臀部與大腿後側疼痛 |
+| **Sacrospinous ligament fixation** | 縫在坐骨棘內側，避開 pudendal neurovascular bundle | 臀部痛、出血；陰道軸後偏，anterior wall 復發較多 |
+| **Abdominal／laparoscopic sacrocolpopexy** | 以永久性 graft 連接陰道與薦骨岬，最耐久 | Presacral 出血、mesh exposure、腸阻塞 |
+| **Colpocleisis** | 不再需要陰道性交功能的高齡或高風險病人 | 無法性交，術前須充分討論；研究中 12.9% 表示後悔 |
+
+Sacrocolpopexy 併發症（Nygaard 等回顧）：UTI 10.9%、傷口感染 4.6%、出血或輸血 4.4%、ileus 3.6%、DVT/PE 3.3%、膀胱損傷 3.1%、腸損傷 1.6%、小腸阻塞 1.1%、輸尿管損傷 1.0%。
+
+### Posterior
+
+- 中線摺縫 rectovaginal fascia 的復發低於 site-specific repair（二度後壁缺損復發 14% vs. 33%）。
+- **避免 levator plication**，容易造成 dyspareunia。
+
+## Occult SUI 與同時抗失禁手術
+
+- **CARE trial**：無 SUI 症狀的婦女於 sacrocolpopexy 同時做 Burch，可降低術後 SUI；追蹤至第 7 年，估計 SUI 機率仍為 62% vs. 77%。
+- 是否同時手術應討論「少一次 SUI」與「多一些排尿困難、出血與 UTI」的取捨。
+
+## Transvaginal Mesh
+
+- FDA 於 **2008 年 10 月**因超過 1,000 件併發症通報發出警告，**2011 年 7 月**更新，指出嚴重併發症並不少見。
+- 術中若發生**膀胱或直腸損傷，不應再放置 mesh**。
+- **外部補充**：FDA 於 2019 年要求停止販售用於經陰道前側／apical 脫垂修補的 mesh；此限制不包含 mid-urethral sling 與腹部 sacrocolpopexy mesh。

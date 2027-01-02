@@ -26,9 +26,9 @@ description: "第七十二章 男性尿失禁之評估與治療，含尿動力�
 | **無知覺性尿失禁（Insensible UI）** | 患者不知如何發生，僅察覺濕潤 |
 
 > **臨床重點**
-> - 排尿後滴尿常見於中老年男性，多因**骨盆底肌肉（Pelvic Floor Muscle）** 協調異常所致，非真正尿失禁
-> - Latch-key incontinence（開門漏尿）屬於情境性尿失禁，與開門時之腹壓增加有關
-> - 女性之**性交時尿失禁（Coital Incontinence）** 臨床上不可忽略，需主動詢問
+> - 排尿後滴尿常見於中老年男性，為殘留於球部尿道的尿液流出；主要治療為**骨盆底肌肉訓練**與排尿後擠壓球部尿道，沒有核准藥物
+> - Latch-key incontinence（開門漏尿）屬**急迫性**的情境誘發漏尿（如插鑰匙開門、天冷），並非腹壓造成
+> - 男性 UI 盛行率隨定義不同約 **1–39%**；包莖或外尿道口狹窄也可能以 overflow incontinence 表現
 
 ---
 
@@ -58,7 +58,7 @@ description: "第七十二章 男性尿失禁之評估與治療，含尿動力�
 
 **共病症與用藥**
 - 糖尿病（→ 糖尿病性膀胱病變）
-- 正在服用之藥物（具抗膽鹼作用之藥物可誘發UUI）
+- 正在服用之藥物（具抗膽鹼作用者可造成排空不良與 overflow）
 
 ### 身體檢查（患者平躺）
 
@@ -72,7 +72,7 @@ description: "第七十二章 男性尿失禁之評估與治療，含尿動力�
 | 咳嗽測試（Cough Test） | 平躺與站立時誘發漏尿與否 |
 
 > **臨床重點**
-> - 前列腺切除術後出現之尿失禁，首要排除**出口阻塞（Bladder Outlet Obstruction, BOO）**
+> - 前列腺切除術後出現之尿失禁，須分辨括約肌受損、DO 與**出口阻塞（如 anastomotic stricture）**
 > - 肛門張力降低提示**神經性膀胱（Neurogenic Bladder）** 可能性
 > - 咳嗽測試應同時在平躺與站立姿勢下執行，因部分患者僅在站立時顯現SUI
 
@@ -191,7 +191,7 @@ description: "第七十二章 男性尿失禁之評估與治療，含尿動力�
 
 - 患者須能並願意執行**間歇性導尿（Intermittent Catheterization, IC）**
 - 效果平均持續約9個月
-- 目前為唯一經許可之Botulinum Toxin A製劑
+- 原書出版時唯一取得此適應症許可的製劑；各國許可與健保給付以現行公告為準
 
 ### 薦神經刺激（Sacral Nerve Stimulation, SNS）
 
@@ -228,3 +228,27 @@ description: "第七十二章 男性尿失禁之評估與治療，含尿動力�
 > - Botox與SNS為目前最具實證基礎之第三線治療
 > - PTNS療效較不如前兩者，臨床使用有限
 > - 所有第三線治療前建議進行完整UDS確認逼尿肌功能狀態
+
+---
+
+## 依類型的治療路徑
+
+### UUI
+
+1. 行為治療、液體與咖啡因調整、bladder training，並處理便祕與體重。
+2. Antimuscarinic 或 β3-agonist；疑似 BOO 者評估後可加 α-blocker。
+3. 無效或無法耐受 → UDS 後選擇 botulinum toxin A、SNS 或 PTNS。
+4. 仍無效才考慮 augmentation cystoplasty 或尿路改道；不適合手術者以護墊或長期 suprapubic catheter 處理。
+
+### 前列腺術後 SUI
+
+| 時間／程度 | 處置 |
+|---|---|
+| 術後早期 | PFMT；penile clamp、condom catheter 或護墊過渡 |
+| 藥物 | Duloxetine 可試，但男性屬 **off-label**，證據有限 |
+| **術後至少 6–12 個月** | 仍有改善空間，此前不建議手術 |
+| 持續且困擾 | 完整評估後手術：**artificial urinary sphincter（AUS）為 gold standard**；輕至中度可考慮 male sling（見第 91 章） |
+
+> **臨床重點**
+> - SUI 手術前先處理 DO 與順應性差；高壓膀胱加上 AUS 會危及上泌尿道
+> - Radical cystectomy 後 neobladder 病人常只有夜間漏尿，以保守治療為主

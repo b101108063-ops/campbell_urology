@@ -20,7 +20,7 @@ description: "Chapter 69 Physiology and Pharmacology of the Bladder and Urethra"
 | 結構 | 功能 |
 |-----|------|
 | **Uroplakin plaques** | 組成六角形「鍊甲狀」超微結構粒子，支撐屏障功能 |
-| **Hinge region** | 板塊間的對稱區域，允許細胞擴張 |
+| **Hinge region** | plaques 之間的膜區，配合膀胱充盈時表面積改變 |
 | **AUM外葉** | 比內葉更厚，具保護作用 |
 
 > **臨床重點**
@@ -79,7 +79,8 @@ description: "Chapter 69 Physiology and Pharmacology of the Bladder and Urethra"
 
 | 受體類型 | 位置 | 功能 |
 |---------|-----|------|
-| **Muscarinic receptors（M3為主）** | 平滑肌細胞 | 接受ACh激活，引發收縮 |
+| **Muscarinic receptors** | 平滑肌細胞 | M2 數量較多，但收縮主要由 **M3** 介導 |
+| **β3-adrenoceptor** | 平滑肌細胞 | 人類逼尿肌鬆弛的主要 β 受體 |
 | **P2X purinergic receptors** | 平滑肌細胞 | 接受ATP激活，輔助收縮 |
 
 ---
@@ -108,4 +109,33 @@ description: "Chapter 69 Physiology and Pharmacology of the Bladder and Urethra"
 > **臨床重點**
 > - α-腎上腺素阻斷劑可降低尿道壓力約1/3
 > - Nicotinic neuromuscular blocking agents僅能使尿道張力降低不超過40%，顯示平滑肌之重要性
-> - 尿失禁是主動肌肉張力與被動解剖封閉共同作用的結果
+> - **禁尿（continence）** 是主動肌肉張力與被動解剖封閉共同作用的結果
+
+---
+
+## 神經調控
+
+| 階段 | 神經路徑 | 結果 |
+|---|---|---|
+| **儲尿** | 交感（hypogastric nerve）：β3 使膀胱體鬆弛、α1 使膀胱頸與尿道平滑肌收縮 | 低壓儲尿 |
+| **儲尿** | 體神經（pudendal nerve，來自 Onuf nucleus）：**guarding reflex** | 膀胱越脹，橫紋括約肌活性越高 |
+| **排尿** | 副交感（pelvic nerve，S2–S4）：ACh 作用於 M3 | 逼尿肌收縮 |
+| **排尿** | 抑制交感與體神經路徑；尿道由 nitric oxide 介導鬆弛 | 出口阻力下降 |
+
+- **Periaqueductal gray（PAG）** 接收膀胱充盈訊號並轉送 **pontine micturition center（PMC）**；PMC 決定由儲尿切換為排尿，前額葉提供抑制。
+- **Aδ fiber** 傳遞正常充盈感；**C-fiber** 平時大多靜默，於脊髓損傷或發炎後活化，成為反射性膀胱收縮的傳入路徑。
+
+> **臨床重點**
+> - PMC 與薦髓之間連線中斷（suprasacral SCI）→ 失去協同，出現 DO 合併 striated sphincter dyssynergia
+> - Urothelium 受牽張時釋放 ATP、ACh 等介質活化下方感覺神經；suburothelial interstitial cells 的 M2／M3 表現與 urgency 分數相關
+
+## 藥理對照
+
+| 標的 | 藥物 | 作用 |
+|---|---|---|
+| Muscarinic receptor | Oxybutynin、tolterodine、solifenacin 等 | 減少儲尿期不自主收縮與 urgency |
+| β3-adrenoceptor | Mirabegron | 促進儲尿期鬆弛 |
+| α1-adrenoceptor | Tamsulosin 等 | 降低出口阻力 |
+| 突觸前 ACh 釋放 | Botulinum toxin A | 抑制收縮，並影響感覺傳入 |
+
+各藥物劑量與副作用見第 79 章。

@@ -7,7 +7,7 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 
 ## 📖 導讀
 
-本章節系統性地闡述下泌尿道的儲尿與排尿功能之神經調控基礎。排尿反射的協調中樞位於**橋腦排尿中樞（pontine micturition center）**，其正常運作有賴完整的脊髓上行與下行路徑，以及大腦皮質的抑制與促進訊號。本章亦介紹**尿道順應性（urethral compliance）**、**內括約肌缺陷（intrinsic sphincter deficiency, ISD）** 與**應力性尿失禁（stress urinary incontinence, SUI）** 的病理機轉，並提供實用功能分類系統。
+本章節系統性地闡述下泌尿道的儲尿與排尿功能之神經調控基礎。排尿反射的協調中樞位於**橋腦排尿中樞（pontine micturition center）**，其正常運作有賴完整的脊髓上行與下行路徑，以及大腦皮質的抑制與促進訊號。本章亦介紹**壓力傳導（pressure transmission）**、**內在括約肌缺陷（intrinsic sphincter deficiency, ISD）** 與**應力性尿失禁（stress urinary incontinence, SUI）** 的病理機轉，並提供實用功能分類系統。
 
 ---
 
@@ -21,7 +21,7 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 - 抑制**副交感神經節**的活性，抑制**膀胱收縮力（detrusor contractility）**
 - 減少**膀胱體（bladder body）** 平滑肌的張力
 
-同時，**軀體神經（somatic nervous system）**的**外括約肌（striated sphincter）**透過** guarding reflex** 維持收縮，防止漏尿。
+同時，**軀體神經（somatic nervous system）**的**外括約肌（striated sphincter）** 透過 **guarding reflex** 維持收縮，防止漏尿。
 
 ### 排尿期（Voiding Phase）
 
@@ -60,7 +60,7 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 | **Hypogastric nerve** | 部分膀胱與尿道感覺輸入 | T11–L2 |
 | **Pudendal nerve** | 尿道與骨盆底橫紋肌本體感覺 | S2–S4 |
 
-**骨盆神經（pelvic nerve）**的輸入訊號傳遞至**薦髓（sacral spinal cord）**，並啟動**排尿反射（micturition reflex）**。在正常成年人，膀胱填充時會產生**填充感與擴張感**，但若此路徑受損或改變，會導致顯著的**感覺過敏（hypersensitivity）**或**膀胱疼痛（bladder pain）**，例如**膀胱疼痛症候群（bladder pain syndrome, BPS）**，又稱間質性膀胱炎。
+**骨盆神經（pelvic nerve）**的輸入訊號傳遞至**薦髓（sacral spinal cord）**，並啟動**排尿反射（micturition reflex）**。在正常成年人，膀胱填充時會產生**填充感與擴張感**，但若此路徑受損或改變，會導致顯著的**感覺過敏（hypersensitivity）**或**膀胱疼痛（bladder pain）**，例如**膀胱疼痛症候群（bladder pain syndrome／interstitial cystitis, BPS/IC）**。
 
 ---
 
@@ -80,15 +80,29 @@ description: "下泌尿道的儲尿與排尿神經肌肉調控機制，包括排
 |------|------|
 | **逼尿肌活動不足（Detrusor Underactivity）** | 神經病因、肌肉病變 |
 | **出口阻塞（Outlet Obstruction）** | 前列腺肥大、膀胱頸攣縮、尿道狹窄 |
-| **括約肌功能障礙** | 橫紋肌 sphincter 失弛緩（dyssynergia）、平滑肌 sphincter 功能障礙 |
+| **括約肌功能障礙** | 橫紋肌 sphincter 協同失調（dyssynergia）、平滑肌 sphincter 功能障礙 |
 
 ### 應力性尿失禁的解剖學基礎
 
 - **尿道過度移動（Urethral Hypermobility）**：骨盆底支撐結構薄弱，腹壓增加時膀胱頸與近端尿道下降旋轉
 - **內在括約肌缺陷（ISD）**：尿道關閉壓力不足，與**黏膜下血管叢（submucosal vascular plexus）**和**平滑肌功能**均有關聯
-- 女性尿道的**最高壓力傳導點（continence point）**多位於**中段尿道**，而非膀胱頸
+- 女性的 **continence point 不一定在膀胱頸**：約 50% 禁尿女性用力時尿液可進入近端尿道，於中段尿道才被擋住
 
 > **臨床重點**
 > - 膀胱頸功能對女性尿禁維持相當重要；即使尿道支撐正常，膀胱頸關閉功能受損仍可導致尿失禁
 > - 臨床上約 **50%** 的禁尿女性在腹壓增加時尿液會進入尿道，但因**中段尿道支撐良好**而仍能維持禁尿
 > - ISD 與單純的尿道移動度過大是兩個獨立的病理機制；兩者常見於同一患者，需同時評估
+
+---
+
+## 功能分類如何對應治療
+
+| 功能問題 | 膀胱端 | 出口端 |
+|---|---|---|
+| **Failure to store** | 抑制收縮、增加容量：行為治療、antimuscarinic、β3-agonist、botulinum toxin、neuromodulation、augmentation cystoplasty | 增加出口阻力：PFMT、bulking agent、sling、colposuspension、artificial urinary sphincter |
+| **Failure to empty** | 增加腹壓或膀胱壓力、neuromodulation（選擇性病人） | 降低出口阻力：α-blocker、解除解剖性阻塞、sphincter botulinum toxin／sphincterotomy |
+| **兩者皆可繞過** | 間歇性導尿、留置導尿、尿路改道 | 同左 |
+
+> **臨床重點**
+> - 先問三件事：問題在儲尿還是排空？在膀胱還是出口？上泌尿道是否有風險？
+> - 任何提高出口阻力的治療都可能讓排空變差；任何抑制膀胱的治療都可能增加 PVR，治療前後都要量 PVR
