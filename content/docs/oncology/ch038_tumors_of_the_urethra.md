@@ -42,7 +42,7 @@ description: "尿道腫瘤之手術治療、化學治療及多模式療法"
 
 ### 部分陰莖切除術（Partial Penectomy）
 
-**部分陰莖切除術保留2公分陰性邊緣**仍為浸潤**海綿體（corpus spongiosum）** 且腫瘤限於陰莖遠端一半患者之傳統治療。優異之局部控制率已有文獻記載（Kaplan et al, 1967; Ray et al, 1977; Anderson and McAninch, 1984; Hopkins et al, 1984; Dinney et al, 1994; Gheiler et al, 1998）。
+**部分陰莖切除術保留2公分陰性邊緣**仍為浸潤**尿道海綿體（corpus spongiosum）** 且腫瘤限於陰莖遠端一半患者之傳統治療。優異之局部控制率已有文獻記載（Kaplan et al, 1967; Ray et al, 1977; Anderson and McAninch, 1984; Hopkins et al, 1984; Dinney et al, 1994; Gheiler et al, 1998）。
 
 ### 全陰莖切除術（Total Penectomy）
 
@@ -58,9 +58,10 @@ description: "尿道腫瘤之手術治療、化學治療及多模式療法"
 ## 放射治療之角色
 
 部分早期前尿道病灶可考慮 **primary radiation therapy**。但整體而言，放射治療主要保留用於：
-- 早期（前尿道）病灶之姑息治療
-- 輔助治療（術後）
-- 無法手術之晚期病患
+- **拒絕手術的早期前尿道病灶**（優點是可能保留陰莖）
+- 晚期疾病的多模式治療（合併化療或手術）
+
+可能併發皮膚潰瘍或壞死、urethral stricture 與慢性水腫。
 
 ---
 
@@ -90,11 +91,11 @@ Dinney等人（1994）報告8名轉移性尿道癌患者接受以Cisplatin為基
 | 接受手術整合治療者（21名） | 平均整體存活25.6個月 |
 | 淋巴結陽性患者（9名） | 4名（44%）存活，追蹤超過3年 |
 
-結論：對於T3b及T4腫瘤，以及高風險T2腫瘤，可考慮**新輔助化學治療（neoadjuvant chemotherapy）**。
+結論：對於 T3b、T4，以及高風險 T2、T3a 腫瘤，可考慮**新輔助化學治療（neoadjuvant chemotherapy）**。
 
 > **臨床重點**
 > - 以Cisplatin為基礎之化療對晚期尿道癌顯示活性
-> - T3b/T4或高風險T2腫瘤建議新輔助化療後再評估手術可行性
+> - T3b／T4 或高風險 T2、T3a 腫瘤建議新輔助化療後再評估手術可行性
 > - 淋巴結陽性疾病預後仍然不佳，但部分患者可長期存活
 
 ---
@@ -158,3 +159,63 @@ Dinney等人（1994）報告8名轉移性尿道癌患者接受以Cisplatin為基
 > - 後尿道腫瘤單獨手術治療預後較差，多模式治療日益重要
 > - 化學治療與放射治療之結合在部分局部與轉移性尿道癌患者顯示成功
 > - 正位新膀胱手術後尿道復發率低，多數外科醫師可接受此術式（術中冷凍切片陰性前提下）
+
+---
+
+## 男性尿道癌：評估與分期
+
+- 危險因子：**urethral stricture（>50%）**、性傳染病、HPV-16。
+- 症狀：尿道出血、可觸及腫塊、阻塞性排尿症狀。**長期 stricture 症狀改變時要想到癌症**。
+- 部位：bulbomembranous 60%、penile 30%、prostatic 10%。
+
+| 部位 | 主要組織型態 | 淋巴引流 |
+|---|---|---|
+| **Penile** | Squamous 90% | 腹股溝 |
+| **Bulbomembranous** | Squamous 80% | Pelvic 為主 |
+| **Prostatic** | Urothelial 90% | Pelvic |
+
+較新的 SEER 資料整體以 urothelial carcinoma 最多（77.6%）。
+
+### TNM（男女共用）
+
+| T | 定義 |
+|---|---|
+| **Ta／Tis** | Noninvasive papillary／carcinoma in situ |
+| **T1** | Subepithelial connective tissue |
+| **T2** | Corpus spongiosum、prostate 或 periurethral muscle |
+| **T3** | Corpus cavernosum、超出 prostatic capsule、anterior vagina 或 bladder neck |
+| **T4** | 其他鄰近器官 |
+
+| N | 定義 |
+|---|---|
+| **N1** | 單一淋巴結 ≤2 cm |
+| **N2** | 單一 2–5 cm，或多發且皆 ≤5 cm |
+| **N3** | >5 cm |
+
+> **外部補充**：N 分期在 AJCC 第 8 版已改依淋巴結數目，臨床請用現行版本。
+
+- 評估：麻醉下 cystoscopy + bimanual examination、切片、CT；**MRI 評估局部侵犯最敏感**。
+- 可觸及的腹股溝淋巴結約 20%，且**幾乎都是轉移**（與陰莖癌不同）。
+- **預防性腹股溝淋巴廓清未證實有益**；可觸及者才考慮。
+
+### Bulbomembranous urethra
+
+- 早期病灶可 TUR 或 segmental excision，但很少見。
+- 多數需 radical cystoprostatectomy、pelvic lymphadenectomy 與 total penectomy，必要時加 inferior pubectomy。
+- 單純手術預後差，應考慮多模式治療。
+
+---
+
+## 女性尿道癌
+
+- 病因相關：慢性刺激、caruncle、HPV、**urethral diverticulum**（多為 adenocarcinoma）。
+- 組織型態：urothelial、squamous、adenocarcinoma 各約 30%。
+- 可觸及的腹股溝淋巴結最高 30%，其中約 90% 為轉移。
+
+| 部位 | 治療 | 預後 |
+|---|---|---|
+| **Distal（anterior）** | 經陰道局部切除；遠端三分之一可切除而保留 continence | 局部切除治癒率 70%–90% |
+| **Proximal／晚期** | 化療和／或放療，有反應後再做 anterior exenteration | 單獨 exenteration 5 年存活 10%–17%，局部復發 67% |
+
+- Radiotherapy 可作為手術會嚴重影響功能時的替代。
+- 化療依組織型態：squamous 用 5-FU + mitomycin C；urothelial 用 MVAC 或 gemcitabine-based。

@@ -7,7 +7,7 @@ description: "Molecular Genetics and Cancer Biology — DNA 結構、基因表�
 
 ## 📖 導讀
 
-本章節奠定泌尿科腫瘤學的分子基礎，從 **去氧核糖核酸（DNA）** 的結構與複製談起，逐步延伸至 **基因轉錄、蛋白質翻譛**，以及 **致癌基因（oncogene）** 與 **腫瘤抑制基因（tumor suppressor gene）** 的失衡如何驅動癌症發生。理解這些分子機制是掌握前列腺癌、膀胱癌及腎細胞癌等泌尿科惡性腫瘤發生原理的關鍵。
+本章節奠定泌尿科腫瘤學的分子基礎，從 **去氧核糖核酸（DNA）** 的結構與複製談起，逐步延伸至 **基因轉錄、蛋白質轉譯**，以及 **致癌基因（oncogene）** 與 **腫瘤抑制基因（tumor suppressor gene）** 的失衡如何驅動癌症發生。理解這些分子機制是掌握前列腺癌、膀胱癌及腎細胞癌等泌尿科惡性腫瘤發生原理的關鍵。
 
 ---
 
@@ -59,7 +59,7 @@ description: "Molecular Genetics and Cancer Biology — DNA 結構、基因表�
 
 mRNA 在細胞質的**核糖體（ribosome）** 上進行轉譯：
 
-- mRNA 以**三核苷酸為一組的密碼子（codon）** 読み取
+- mRNA 以**三核苷酸為一組的密碼子（codon）** 讀取
 - 64 種密碼子對應 20 種胺基酸，密碼子具有**簡併性（degeneracy）**（多個密碼子可編碼同一胺基酸）
 - 所有新蛋白質皆以**甲硫胺酸（methionine）** 開頭（起始密碼子為 **AUG**）
 
@@ -121,6 +121,50 @@ mRNA 在細胞質的**核糖體（ribosome）** 上進行轉譯：
 - pRb 正常情況下與 **E2F 轉錄因子** 結合並抑制其活性，阻止細胞進入 S 期
 - 當細胞收到增殖信號時，**細胞週期素依賴激酶（CDK）** 磷酸化 pRb，釋放 E2F，允許 DNA 合成基因表現
 - RB1 基因突變或功能喪失常見於**視網膜母細胞瘤**、**肺癌**及部分**膀胱癌**
+
+---
+
+## 表觀遺傳與 DNA 修復
+
+- **Promoter CpG island hypermethylation** 可使腫瘤抑制基因沉默。**GSTP1** 甲基化見於 >90% prostate cancer 與約 70% PIN，正常攝護腺組織則無。
+
+| 修復路徑 | 主要處理 |
+|---|---|
+| **NER** | 紫外線與化學物質損傷 |
+| **BER** | 自發性 deamination、oxidative stress、alkylation |
+| **MMR** | 複製時的錯配鹼基 |
+| **Double-strand break repair** | 游離輻射、自由基造成的雙股斷裂 |
+
+---
+
+## TP53、telomere 與 apoptosis
+
+- **TP53** 是癌症最常突變的基因：DNA 損傷時停止 cell cycle、啟動修復，無法修復則引發 apoptosis。
+- **Telomere** 縮短會引發 senescence 或 apoptosis；檢查點失效後造成染色體不穩定。多數癌細胞重新表現 **telomerase**。
+- **Apoptosis** 由 caspase 執行：intrinsic pathway 經粒線體釋出 cytochrome c（受 Bcl-2 family 調控），extrinsic pathway 經 death receptor。
+
+---
+
+## 泌尿腫瘤的代表性基因變化
+
+| 腫瘤 | 變化 |
+|---|---|
+| **Prostate cancer** | **TMPRSS2-ERG fusion**（40%–60%）、GSTP1 methylation |
+| **Urothelial carcinoma** | 表淺 pTa：**FGFR3**；muscle-invasive：**TP53、RB1**；>50% 有 chromosome 9 變化 |
+| **Clear cell RCC** | **VHL**（3p25） |
+| **Translocation RCC** | MiTF／TFE family，如 **TFE3**（Xp11.2） |
+| **Testicular GCT** | **i(12p)** |
+
+### 遺傳性症候群
+
+| 症候群 | 基因 | 泌尿腫瘤 |
+|---|---|---|
+| **von Hippel-Lindau** | VHL，3p25 | Clear cell RCC、pheochromocytoma |
+| **Hereditary papillary RCC** | MET，7q31 | Papillary RCC |
+| **Birt-Hogg-Dubé** | FLCN，17p11.2 | RCC、oncocytoma |
+| **MEN 2** | RET，10q11 | Pheochromocytoma |
+| **Wilms tumor** | WT1，11p13 | Wilms tumor |
+| **Beckwith-Wiedemann** | 11p15 | Wilms tumor |
 
 ---
 

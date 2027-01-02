@@ -53,7 +53,6 @@ description: "Peyronie Disease — 流行病學、病理生理、相關共病（
 > **臨床重點**
 > - 可能的解釋：糖尿病患者因 **ED** 而注意到原本未被發現的陰莖彎曲（因勃起硬度不足時不易察覺變形）。
 > - 糖尿病導致的**微血管病變與氧化壓力**可能加速白膜纖維化。
-> 相反地，PD 本身造成的陰莖局部發炎與纖維化，也可能通過全身性細胞激素（cytokine）釋放加劇糖尿病相關血管損傷。
 
 ### 其他共病
 
@@ -76,8 +75,8 @@ description: "Peyronie Disease — 流行病學、病理生理、相關共病（
 
 | 階段 | 變化 |
 |------|------|
-| **急性期** | 陰莖白膜局部**發炎與創傷**，扳機多為性交時的彎曲受力 |
-| **慢性期/纖維化期** | **膠原蛋白沉積與扳機斑塊（plaque）形成**，斑塊可鈣化或維持軟組織狀態 |
+| **急性期** | 陰莖白膜局部**發炎與創傷**，誘因多為性交時的彎曲受力 |
+| **慢性期/纖維化期** | **膠原蛋白沉積與斑塊（plaque）形成**，斑塊可鈣化或維持軟組織狀態 |
 | **斑塊特徵** | 主要為**順序紊亂的膠原纖維**與異常彈性纖維，破壞白膜均質結構 |
 
 > **臨床重點**
@@ -147,18 +146,24 @@ Rosen 等人（2008）發展出 **PDQ**，識別出四大核心困擾領域：
 
 | 治療方式 | 說明 |
 |----------|------|
-| **口服藥物** | 維生素 E（歷史使用）、秋水仙素（Colchicine）、他汀類藥物（爭議性） |
-| **病灶內注射** | 膠原酶（Collagenase Clostridium histolyticum, Xiaflex）— FDA 核准 |
-| **物理治療** | 陰莖牽引裝置（traction device）、負壓助勃器 |
-| **PDE5 抑制劑** | 目前研究顯示有**抗纖維化（antifibrotic）** 潛力（Ferrini et al, 2006），但非主要治療 |
+| **口服藥物** | **沒有任何口服藥**在 placebo-controlled trial 證實可改善彎曲；vitamin E、tamoxifen、colchicine 皆無效 |
+| **病灶內注射** | **Collagenase Clostridium histolyticum（CCH）**：第一個 FDA 核准藥物；平均改善 34%（17°），安慰劑 18.2%（9.3°）。Verapamil、interferon alfa-2b 也有部分證據 |
+| **物理治療** | Penile traction；**ESWT 可減痛但不改善彎曲** |
+| **PDE5 抑制劑** | 動物與基礎研究顯示抗纖維化潛力，非主要治療 |
 
 ### 手術治療（穩定期 / 慢性期）
 
 | 適應症 | 手術方式 |
 |--------|----------|
-| 嚴重彎曲（> 60-90 度）且保守治療無效 | **白膜摺疊術（Nesbit 術式）** |
-| 斑塊明顯且勃起功能尚可 | **斑塊切除與修補術（plication or plaque excision with graft）** |
-| 同時有嚴重 ED | **陰莖假體植入（penile prosthesis）** |
+| 勃起功能良好、**單純彎曲 <60–70°**、無 hourglass 或 hinge、預期縮短 <20% | **Tunica plication**（含 Nesbit 類術式） |
+| 勃起功能良好、**>60–70° 或複雜彎曲**、hourglass／hinge | **Plaque incision 或 partial excision + grafting** |
+| **藥物無效的 ED** | **Penile prosthesis**，術中加 manual modeling；殘餘彎曲 >30° 再做 tunical incision |
+
+### 手術前提
+
+- 症狀開始後疾病**穩定至少 6 個月**、彎曲造成無法滿意性交，或保守治療失敗。
+- 術前用 intracavernosal injection + duplex ultrasound 測量彎曲與血流。
+- 告知：plication 會**縮短**；grafting 的術後 **ED 風險較高**；兩者都可能殘餘彎曲或感覺改變。
 
 ---
 

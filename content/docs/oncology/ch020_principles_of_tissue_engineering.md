@@ -15,7 +15,7 @@ description: "Principles of Tissue Engineering — 胚胎幹細胞、體細胞�
 
 ### 基本特性
 
-人類胚胎幹細胞（human embryonic stem cell, **hESC**）於1981年首次從囊胚（blastocyst，受精後第5天胚胎）的**內細胞團（inner cell mass）** 分離而來。hESC 具備以下核心特性：
+人類胚胎幹細胞（human embryonic stem cell, **hESC**）由囊胚（blastocyst，受精後第5天胚胎）的**內細胞團（inner cell mass）** 分離而來（小鼠胚胎幹細胞 1981 年；人類 1998 年，Thomson 等）。hESC 具備以下核心特性：
 
 - **自我更新（Self-renewal）**：可於體外無限增殖，維持未分化狀態達80次以上傳代
 - **多潛能性（Pluripotency）**：可分化為**三個胚層**（外胚層、中胚層、內胚層）的所有細胞
@@ -59,7 +59,7 @@ description: "Principles of Tissue Engineering — 胚胎幹細胞、體細胞�
 
 ## 誘導性多功能幹細胞（iPSC）
 
-###  reprogramming 機制
+### Reprogramming 機制
 
 2006年 Takahashi 與 Yamanaka 首次報道可將成體細胞經由四個轉錄因子（Oct4、Sox2、Klf4、c-Myc，簡稱 **OSKM**）重新程式化為具有胚胎幹細胞特性之細胞，稱為**誘導性多功能幹細胞（induced pluripotent stem cell, iPSC）**。
 
@@ -89,3 +89,30 @@ iPSC 的臨床優勢：
 ## 間質幹細胞（MSC）
 
 間質幹細胞（Mesenchymal stem cell, **MSC**），又稱**多潛能成人前驅細胞（Multipotent adult progenitor cell, MAPC）**，源自骨髓間質，不僅可分化為骨、軟骨、脂肪等中胚層組織，亦可於體外分化為肝、胰等多胚層組織類型，被視為再生醫學的重要細胞來源。
+
+---
+
+## Biomaterial
+
+| 類型 | 例子 | 特點 |
+|---|---|---|
+| **天然材料** | Collagen、alginate | 生物辨識性佳 |
+| **Acellular tissue matrix** | Bladder submucosa、small intestinal submucosa（SIS） | 保留 extracellular matrix |
+| **合成聚合物** | PGA、PLA、PLGA | 可大量製造，強度與降解速率可控 |
+
+> **臨床重點**：不含細胞的 matrix 只適合距離正常組織邊緣 **≤1 cm** 的缺損；更大者需 cell-seeded matrix，否則易纖維化與攣縮。
+
+---
+
+## 泌尿科應用
+
+- **尿道**：collagen-based matrix 以 **onlay** 方式較成功；未植入細胞的 tubularized SIS 在 8 名病人中有 6 名 3 個月內狹窄復發。
+- **Stress urinary incontinence**：autologous myoblast 注射曾有試驗報告優於 collagen，但該論文**已撤稿**，療效未定。
+
+### 幹細胞選擇的取捨
+
+| 來源 | 優點 | 限制 |
+|---|---|---|
+| **Embryonic、iPSC** | 分化能力強 | 可能形成腫瘤、可能需免疫抑制 |
+| **Fetal（羊水、胎盤）** | 易增殖、不形成腫瘤 | 分化能力較有限 |
+| **Adult** | 不形成腫瘤、免疫相容 | 不易大量增殖 |

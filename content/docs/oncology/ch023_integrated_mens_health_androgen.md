@@ -39,7 +39,7 @@ description: "Integrated Men's Health — 雄性激素缺乏（AD）之病因學
 | **第一型（Type 1）** | 非生殖器皮膚、肝、腦、前列腺、睪丸 |
 | **第二型（Type 2）** | 副睪、陰莖、儲精囊、睪丸、前列腺（主要活性型） |
 
-DHT 負責正常男性發育與去男性化，並透過活化雄激素受體（AR）引發前列腺基因轉錄與生長。
+DHT 負責正常男性性發育與 virilization，並透過活化雄激素受體（AR）引發前列腺基因轉錄與生長。
 
 > **臨床重點**
 > - DHT 與 AR 之親和力高於睪固酮，但引發的生物反應各異
@@ -114,10 +114,10 @@ AR 基因位於 **Xq11-12**，其 N 端域含有 **CAG（胞嘧啶-腺嘌呤-鳥
 
 各國際學會對**性腺功能減退（Hypogonadism）** 之血清睪固酮診斷閾值尚未完全統一。
 
-| 學會 | 總睪固酮閾值 | 游離睪固酮閾值 |
-|---|---|---|
-| **ISA/ISSAM/ISSM/EAA/EAU/ES** | < 12.1 nmol/L（~350 ng/dL） | < 225 pmol/L |
-| **AACE** | < 200 ng/dL（次發性參考） | — |
+| 學會 | 總睪固酮閾值 |
+|---|---|
+| **EAA、ISA、ISSAM、EAU、ASA、ISSM** | Mild <12 nmol/L（約 340 ng/dL）；severe <8 nmol/L（約 231 ng/dL） |
+| **Endocrine Society（ES）** | <10.4 nmol/L（約 300 ng/dL） |
 
 | 其他參考閾值 | 說明 |
 |---|---|
@@ -128,10 +128,60 @@ AR 基因位於 **Xq11-12**，其 N 端域含有 **CAG（胞嘧啶-腺嘌呤-鳥
 > - 血清睪固酮具**日夜節律（Circadian rhythm）**：清晨最高，夜間最低
 > - 單次低值不足以確診，需重複檢測確認
 > - 年齡、目標組織與雄激素敏感性皆會影響睪固酮閾值
-- **骨質疏鬆症**為 AD 之重要後果：AD 是**骨質疏鬆與脊椎骨折**的顯著危險因子，亦為男性死亡率之預測因子
+> - **骨質疏鬆症**為 AD 之重要後果：AD 是**骨質疏鬆與脊椎骨折**的顯著危險因子，亦為男性死亡率之預測因子
 
 ---
 
 ## 心血管風險與代謝症候群
 
 AD 與代謝症候群及心血管事件之關聯日益受到重視。生物可用雌二醇與睪固酮皆與高骨質周轉、低骨質密度及骨質疏鬆性骨折風險密切相關。內皮功能障礙為慢性腎病患者中 AD 與心血管共病症之重要連結。
+
+---
+
+## Testosterone therapy（TT）
+
+### 開始治療前
+
+- 須同時有**症狀**與**重複的早晨低 testosterone**。
+- 測 LH／FSH；secondary hypogonadism 加測 prolactin，必要時 pituitary MRI。
+- **想生育者避免 TT**：會抑制內生性 testosterone 與精子生成。
+
+### 禁忌與高風險
+
+| 風險 | 情況 |
+|---|---|
+| **極高，不應使用** | Metastatic prostate cancer、breast cancer |
+| **中至高** | 未評估的 prostate nodule、**hematocrit >50%**、嚴重 LUTS（AUA-SS >19）、控制不良的心衰竭、未評估的 sleep apnea |
+
+### 製劑
+
+| 途徑 | 特點 |
+|---|---|
+| **Gel** | 起始 50 mg/day，濃度穩定；**外部補充**：須防轉移至女性與兒童 |
+| **Patch** | 常見皮膚刺激 |
+| **IM enanthate／cypionate** | 便宜，但濃度波動大，polycythemia 較多 |
+| **IM undecanoate** | 長效，約每 10–14 週一次 |
+| **Subcutaneous pellet** | 作用最長；注意感染與 extrusion |
+
+### 監測
+
+- 開始後 3–6 個月評估，之後每年；目標為 **mid-normal range**。
+- **Hematocrit**：基準、3–6 個月、之後每年；過高時減量、暫停或放血。
+- **PSA 與 DRE**：每次追蹤的一部分。
+
+---
+
+## TT 與 ED、心血管、攝護腺
+
+- PDE5 inhibitor 有效者，加 TT 無額外好處；無效且 testosterone <300 ng/dL 者，加 TT 可能改善反應。
+- 內生性 testosterone 低與心血管及整體死亡率較高相關，但**指引不建議為改善心臟預後而給 TT**。
+- 前瞻試驗未顯示 TT 增加 prostate cancer 發生率。
+
+> **外部補充**：TRAVERSE 試驗（2023）在心血管高風險男性中，TT 的重大心血管事件不劣於安慰劑，但 atrial fibrillation、pulmonary embolism 與急性腎損傷較多。
+
+---
+
+## Metabolic syndrome 與泌尿疾病
+
+- 相關疾病：BPE／LUTS、女性尿失禁、結石、ED、男性不孕、high-grade prostate cancer、kidney cancer、bladder cancer。
+- **減重**可改善肥胖女性的 SUI 與肥胖男性的 ED。

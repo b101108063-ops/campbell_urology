@@ -5,7 +5,7 @@ section: "Oncology"
 description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿男生殖器癌症治療併發症之讀書筆記"
 ---
 
-# Chapter 36 Complications of Urologic Cancer Treatment
+# Chapter 36 腹腔鏡與機器人輔助 RPLND
 
 ## 📖 導讀
 
@@ -21,7 +21,6 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 |----------|------|---------------|
 | **臨床分期 I（CSI）** | 無遠處轉移，僅有睪丸腫瘤 | 標準適應症 |
 | **臨床分期 IIA（CSIIA）** | 後腹腔淋巴結 < 2cm | 標準適應症 |
-| **臨床分期 IIB（CSIIB）** | 後腹腔淋巴結 2-5cm | 需評估 |
 | **化療後殘留病灶** | 化療後小型殘留腫瘤 | 有經驗中心可考慮 |
 
 > **臨床重點**：術前**血清腫瘤標記（serum tumor markers）** 陰性是必要條件。如標記升高，應優先考慮化療而非手術。
@@ -49,12 +48,12 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 
 | 原則 | 說明 |
 |------|------|
-| **廣泛模板（Wide template）** | 左右側均需廓清 |
+| **廣泛模板（Wide template）** | 完全比照開放手術的範圍，不為微創而縮小 |
 | **完整切除** | 包括主動脈後方與下腔靜脈後方組織 |
 | **雙側廓清** | 部分中心常規執行，部分中心僅在淋巴結陽性時執行 |
 | **腫瘤學原則優先** | 不因減少併發症或保留射精功能而犧牲腫瘤切除完整性 |
 
-> **臨床重點**：的手術模板應根據腫瘤側別與術中發現調整，切緣不應因技術限制而妥協。
+> **臨床重點**：手術模板應根據腫瘤側別與術中發現調整，切緣不應因技術限制而妥協。
 
 ---
 
@@ -117,12 +116,12 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 
 | 項目 | 建議 |
 |------|------|
-| **體位** | **仰臥位**（優於45度側臥位），便於中轉雙側廓清 |
-| **墊墊保護** | 所有受壓點充分墊墊，避免神經損傷或**橫紋肌溶解（rhabdomyolysis）** |
-| **カメラ孔** | 通常位於肚臍 |
-| **操作孔** | 8mm 機器人孔與 12mm 助手孔 |
+| **Laparoscopic 體位** | **仰臥位**，便於雙側廓清，靠傾斜手術床移開腸道 |
+| **襯墊保護** | 所有受壓點充分襯墊，避免神經損傷或**橫紋肌溶解（rhabdomyolysis）** |
+| **Laparoscopic port** | 中線四個 10/12 mm port，由 xiphoid 下 1 cm 起等距排列，不一定經過肚臍 |
+| **Robotic** | Modified flank position；8 mm 機器人孔與 12 mm 助手孔 |
 
-> **臨床重點**：的手術時間可能較長，**橫紋肌溶解**為已知併發症，術前應充分墊墊患者。
+> **臨床重點**：手術時間可能較長，**橫紋肌溶解**為已知併發症，術前應充分襯墊。
 
 ---
 
@@ -134,11 +133,11 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 | **剪刀、鈦夾施放器** | 切割與夾閉 |
 | **沖洗/吸引裝置** | 保持術野清晰 |
 | **腹腔鏡撐開器（paddle retractor）** | 內側牽拉腸道 |
-| **止血夾（Hem-o-lok）** | 不透射線，減少術後影像偽影 |
+| **Polymer clip（Hem-o-lok）** | **可透射線（radiolucent）**，減少術後影像偽影 |
 | **凝血酶膠（FLoSeal）** | 血管損傷輔助止血 |
 | **氧化纖維素（Surgicel）** | 淋巴管滲漏填塞 |
 
-> **臨床重點**：**超聲波超聲刀與雙極電燒**在密封大的淋巴管時可能不夠可靠，應謹慎使用。
+> **臨床重點**：**Ultrasonic shears 與 bipolar device**在密封大的淋巴管時可能不夠可靠，應謹慎使用。
 
 ---
 
@@ -191,7 +190,7 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 - **發出點恆定位於腰靜脈附近**，因此處理腰靜脈時需特別小心
 - 神經組織相較淋巴組織更緻密纖維化，有經驗者不難分辨
 
-> **臨床重點**：神經保留技術應在術前（前瞻性）而非術後（回顧性）規劃。術中應系統性辨識並保留這些結構，以維持術後**順行性射精（antegrade ejaculation）** 功能。
+> **臨床重點**：神經保留須採 prospective technique，即在清除淋巴組織**之前**先辨識並游離神經。術中應系統性辨識並保留這些結構，以維持術後**順行性射精（antegrade ejaculation）** 功能。
 
 ---
 
@@ -205,6 +204,21 @@ description: "Chapter 36 Complications of Urologic Cancer Treatment — 泌尿�
 | **飲食** | 部分外科醫師建議術後低脂飲食1-2週 |
 
 > **臨床重點**：術後**心動過速**可能因交感神經刺激所致，應注意排除其他原因（如出血、感染）。
+
+---
+
+## 成績與併發症
+
+| 項目 | 數據 |
+|---|---|
+| CS I 中病理淋巴結陽性 | 25%–30%，與開放手術一致 |
+| pN0 術後復發 | 0%–10% |
+| 順行性射精保留 | 早期系列 >95% |
+| 中轉開放 | 多數當代系列 <5%，最高 11.8% |
+| 最常見中轉原因 | **無法控制的出血** |
+
+- **主要爭議**：許多系列對所有 pN+ 病人給輔助化療，難以證明手術本身的療效；正確執行的 RPLND 可治癒約 70% 的 pN1。
+- Clinical stage IIA 的 primary L-RPLND 資料有限；化療後手術應限於有經驗的中心。
 
 ---
 
